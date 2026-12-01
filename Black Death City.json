@@ -5581,6 +5581,7 @@
           {"name": "Item", "id": "a68e-251c-b856-b853", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"},
           {"name": "Consumable", "id": "a264-7153-8420-e435", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
+        "costs": [{"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0}, {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}],
         "infoLinks": [
           {"name": "Scare", "id": "bf8f-93a8-a53f-bd2b", "hidden": false, "targetId": "2e54-c855-8f0c-e494", "type": "rule"},
           {"name": "Flame", "id": "fc4e-4a71-56d3-4711", "hidden": false, "targetId": "706f-83cc-37eb-0360", "type": "rule"}
@@ -8192,8 +8193,9 @@
             "constraints": [{"id": "8753-5b5a-8275-99a5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [{"name": "Injury Duration", "id": "57f9-655f-7e02-69be", "hidden": false, "import": true, "targetId": "b1ef-7bdc-579d-fb66", "type": "selectionEntryGroup"}],
             "modifiers": [
-              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "c149-c58e-1146-bf30", "scope": "parent", "type": "ceil", "value": ""},
-              {"affects": "profiles.Fighter Scroll", "field": "c149-c58e-1146-bf30", "scope": "parent", "type": "divide", "value": "2"}
+              {"affects": "profiles.Fighter Scroll", "field": "c149-c58e-1146-bf30", "scope": "parent", "type": "increment", "value": 1},
+              {"affects": "profiles.Fighter Scroll", "field": "c149-c58e-1146-bf30", "scope": "parent", "type": "divide", "value": "2"},
+              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "c149-c58e-1146-bf30", "scope": "parent", "type": "replace", "value": ""}
             ],
             "rules": [{"name": "Gut Wound", "id": "d091-324e-4d3d-9f07", "description": "Halve the fighter's Life value (rounding up).", "hidden": false}]
           },
@@ -8230,25 +8232,16 @@
             "modifierGroups": [
               {
                 "type": "and",
-                "conditions": [
-                  {
-                    "childId": "df52-d6a4-831e-ea7c",
-                    "childName": "Random Move",
-                    "field": "selections",
-                    "scope": "root-entry",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ],
+                "conditions": [{"childId": "df52-d6a4-831e-ea7c", "childName": "Random Move", "field": "selections", "scope": "parent", "shared": true, "type": "notInstanceOf", "value": 1}],
                 "modifiers": [
+                  {"affects": "profiles.Fighter Scroll", "field": "62c9-14c7-812c-5e90", "position": "", "scope": "parent", "type": "increment", "value": 1},
                   {"affects": "profiles.Fighter Scroll", "field": "62c9-14c7-812c-5e90", "scope": "parent", "type": "divide", "value": "2"},
-                  {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "62c9-14c7-812c-5e90", "scope": "parent", "type": "ceil", "value": ""}
+                  {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "62c9-14c7-812c-5e90", "scope": "parent", "type": "replace", "value": ""}
                 ]
               },
               {
                 "type": "and",
-                "conditions": [{"childId": "df52-d6a4-831e-ea7c", "childName": "Random Move", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}],
+                "conditions": [{"childId": "df52-d6a4-831e-ea7c", "childName": "Random Move", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}],
                 "modifiers": [{"affects": "profiles.Fighter Scroll", "field": "62c9-14c7-812c-5e90", "join": "÷", "scope": "parent", "type": "append", "value": "2"}]
               }
             ],
@@ -8263,8 +8256,9 @@
             "constraints": [{"id": "732b-3915-a6c6-0da8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [{"name": "Injury Duration", "id": "a62d-bbf7-628d-60fb", "hidden": false, "import": true, "targetId": "b1ef-7bdc-579d-fb66", "type": "selectionEntryGroup"}],
             "modifiers": [
+              {"affects": "profiles.Fighter Scroll", "field": "b562-c0a5-7d5d-39eb", "scope": "parent", "type": "increment", "value": 1},
               {"affects": "profiles.Fighter Scroll", "field": "b562-c0a5-7d5d-39eb", "scope": "parent", "type": "divide", "value": "2"},
-              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "b562-c0a5-7d5d-39eb", "scope": "parent", "type": "ceil", "value": ""}
+              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "b562-c0a5-7d5d-39eb", "scope": "parent", "type": "replace", "value": ""}
             ],
             "rules": [{"name": "Head Injury", "id": "9b0b-6e97-c44c-f55f", "description": "Halve the fighter's Initiative value (rounding up).", "hidden": false}]
           },
@@ -8277,8 +8271,9 @@
             "constraints": [{"id": "3d0a-8bde-87d0-28d9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [{"name": "Injury Duration", "id": "f786-b31e-c320-62b9", "hidden": false, "import": true, "targetId": "b1ef-7bdc-579d-fb66", "type": "selectionEntryGroup"}],
             "modifiers": [
+              {"affects": "profiles.Fighter Scroll", "field": "6512-20c9-bd6f-ace9", "scope": "parent", "type": "increment", "value": 1},
               {"affects": "profiles.Fighter Scroll", "field": "6512-20c9-bd6f-ace9", "scope": "parent", "type": "divide", "value": "2"},
-              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "6512-20c9-bd6f-ace9", "scope": "parent", "type": "ceil", "value": ""}
+              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "6512-20c9-bd6f-ace9", "scope": "parent", "type": "replace", "value": ""}
             ],
             "rules": [{"name": "Frayed Nerves", "id": "1ce6-45ef-20e5-e702", "description": "Halve the fighter's Willpower value (rounding up).", "hidden": false}]
           }
