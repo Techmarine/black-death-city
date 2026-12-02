@@ -1129,7 +1129,7 @@
       {
         "name": "Fear",
         "id": "5e97-de88-786f-e693",
-        "description": "This fighter *causes fear*. Enemy fighters that start their activation engaged in melee with a fighter that causes fear must pass a Willpower test. If they\nfail, their activation immediately ends.\nEnemy fighters that also cause fear can ignore this rule.",
+        "description": "This fighter *causes fear*. Enemy fighters that start their activation engaged in melee with a fighter that causes fear must pass a Willpower test. If they fail, their activation immediately ends.\nEnemy fighters that also cause fear can ignore this rule.",
         "hidden": false
       },
       {"name": "Demonic Wards", "id": "1ace-0653-7137-27fe", "description": "This fighter ignores Rend when making armour rolls.", "hidden": false}
@@ -2198,41 +2198,6 @@
             "targetId": "a50c-523a-17dc-a855",
             "type": "selectionEntryGroup",
             "constraints": [{"id": "c06b-1382-17f0-94ae", "field": "selections", "scope": "self", "shared": true, "type": "max", "value": 1}]
-          },
-          {
-            "name": "Demonic Rot Blade",
-            "id": "d36e-0499-23e5-e4ba",
-            "hidden": true,
-            "import": true,
-            "sortIndex": 2,
-            "targetId": "2034-ba91-01af-4f61",
-            "type": "selectionEntry",
-            "constraints": [
-              {"id": "96dc-b57e-bc5f-a71c-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": -1},
-              {"id": "96dc-b57e-bc5f-a71c-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": -1}
-            ],
-            "costs": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 0}],
-            "modifierGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {
-                    "childId": "5a89-2fa8-71ee-7b3b",
-                    "childName": "Demonic Rot-Herald",
-                    "field": "selections",
-                    "scope": "root-entry",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ],
-                "modifiers": [
-                  {"field": "96dc-b57e-bc5f-a71c-min", "type": "set", "value": 1},
-                  {"field": "96dc-b57e-bc5f-a71c-max", "type": "set", "value": 1},
-                  {"field": "hidden", "type": "set", "value": false}
-                ]
-              }
-            ]
           }
         ],
         "selectionEntryGroups": [
