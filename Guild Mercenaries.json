@@ -1983,7 +1983,15 @@
                 "hidden": false,
                 "import": true,
                 "targetId": "97e9-6b13-7c7a-ec1d",
-                "type": "selectionEntry"
+                "type": "selectionEntry",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "880f-776b-65f5-2023", "childName": "Noble", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
               }
             ]
           },

@@ -1919,7 +1919,6 @@
               {"id": "f436-394f-4565-5d5b", "field": "selections", "includeChildSelections": true, "scope": "6c09-3b06-898a-1ab4", "shared": true, "type": "max", "value": 1}
             ]
           },
-          {"name": "Dwarven Axe", "id": "1238-e157-5f02-42e9", "hidden": false, "import": true, "targetId": "06a2-6876-0927-1e03", "type": "selectionEntry"},
           {
             "name": "Relic One-handed Melee Weapons and Held Items",
             "id": "f7d5-3f69-14d4-626f",
@@ -2231,7 +2230,25 @@
                 "hidden": false,
                 "import": true,
                 "targetId": "97e9-6b13-7c7a-ec1d",
-                "type": "selectionEntry"
+                "type": "selectionEntry",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "5a89-2fa8-71ee-7b3b",
+                        "childName": "Demonic Rot-Herald",
+                        "field": "selections",
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -2320,6 +2337,45 @@
                         "value": 1
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "2nd Hand",
+            "id": "3ff1-bdf9-083a-5bcf",
+            "hidden": true,
+            "sortIndex": 2,
+            "entryLinks": [
+              {
+                "name": "Demonic Rot Blade",
+                "id": "d1f7-a7b6-a079-d9a6",
+                "hidden": false,
+                "import": true,
+                "targetId": "2034-ba91-01af-4f61",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "7a9b-43b4-2b53-e13b-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7a9b-43b4-2b53-e13b-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "costs": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 0}]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "5a89-2fa8-71ee-7b3b",
+                    "childName": "Demonic Rot-Herald",
+                    "field": "selections",
+                    "scope": "root-entry",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
