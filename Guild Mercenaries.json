@@ -15,9 +15,7 @@
       {"name": "Ogre List", "id": "368c-4513-dd81-71c4", "hidden": true},
       {"name": "Wizard List", "id": "3e88-5bc3-8d88-64ba", "hidden": true},
       {"name": "Main List", "id": "981a-4b36-e453-513e", "hidden": true},
-      {"name": "Champion List", "id": "362d-9d5f-822e-e655", "hidden": true},
-      {"name": "Mercenary", "id": "2f43-29de-09c4-ec4c", "hidden": false},
-      {"name": "Witch Hunter", "id": "370a-c285-e09a-c5c0", "hidden": false}
+      {"name": "Champion List", "id": "362d-9d5f-822e-e655", "hidden": true}
     ],
     "entryLinks": [
       {"name": "Noble", "id": "b8fa-4dff-f1f3-b198", "hidden": false, "import": true, "sortIndex": 2, "targetId": "880f-776b-65f5-2023", "type": "selectionEntry"},
@@ -1535,11 +1533,11 @@
             "categoryLinks": [{"name": "Main List", "id": "f062-0f34-1660-e944", "hidden": false, "primary": false, "targetId": "981a-4b36-e453-513e"}]
           },
           {
-            "name": "Warhammer",
+            "name": "Great Club/Warhammer",
             "id": "8770-b6ae-aabe-4ce0",
             "hidden": true,
             "import": true,
-            "targetId": "d907-9c1b-9e77-706a",
+            "targetId": "bb1e-5781-c695-f204",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "Main List", "id": "427a-0484-17ec-4109", "hidden": false, "primary": false, "targetId": "981a-4b36-e453-513e"}]
           },
@@ -1893,26 +1891,6 @@
           },
           {"name": "Repeater Crossbow", "id": "ed84-c366-358b-2008", "hidden": false, "import": true, "targetId": "f70e-6d88-bb21-6b19", "type": "selectionEntry"},
           {"name": "Relic Ranged Weapons", "id": "ff79-a5c3-1872-0350", "hidden": false, "import": true, "targetId": "41af-0e9e-7efa-be27", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "affects": "self.entries.0d9b-60d9-ad23-757a",
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "08f8-e0cc-9de3-6c2e",
-                "childName": "Held Item",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "root-entry",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {

@@ -3,6 +3,8 @@
     "name": "Black Death City",
     "id": "sys-b70a-fb57-3e2c-674f",
     "battleScribeVersion": "2.03",
+    "forceLabel": "Warband",
+    "library": false,
     "revision": 1,
     "type": "gameSystem",
     "categoryEntries": [
@@ -147,9 +149,12 @@
       {"name": "Relic", "id": "82f8-a4a6-f92b-e6cb", "hidden": false},
       {"name": "Can be equipped with a BPP", "id": "2486-9c96-91ec-de71", "hidden": true},
       {"name": "Can be equipped with a Ranged Weapon", "id": "a4f5-f5ff-d1ed-06bb", "hidden": true},
-      {"name": "Polearm", "id": "475a-8480-aa09-888b", "hidden": false},
+      {"name": "Polearm", "id": "475a-8480-aa09-888b", "hidden": true},
       {"name": "Missing Next Battle", "id": "2a0a-98b7-ff29-d924", "hidden": false},
-      {"name": "Random Move", "id": "df52-d6a4-831e-ea7c", "hidden": true}
+      {"name": "Random Move", "id": "df52-d6a4-831e-ea7c", "hidden": true},
+      {"name": "Mercenary", "id": "2f43-29de-09c4-ec4c", "hidden": false},
+      {"name": "Witch Hunter", "id": "370a-c285-e09a-c5c0", "hidden": false},
+      {"name": "Wraith", "id": "789f-c50d-0f39-81bf", "hidden": false}
     ],
     "costTypes": [
       {"name": "Silver", "id": "3892-0a24-b2ab-55d1", "defaultCostLimit": -1},
@@ -158,10 +163,20 @@
     ],
     "forceEntries": [
       {
-        "name": "Warband Roster",
+        "name": "Warband",
         "id": "6c09-3b06-898a-1ab4",
         "hidden": false,
         "categoryLinks": [
+          {
+            "name": "Warband Info",
+            "id": "a55a-6f03-e684-b4e4",
+            "hidden": false,
+            "targetId": "f530-d041-55c2-c05b",
+            "constraints": [
+              {"id": "34a0-bd9d-1c1a-4e94-min", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1},
+              {"id": "34a0-bd9d-1c1a-4e94-max", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}
+            ]
+          },
           {
             "name": "Leader",
             "id": "083a-c63e-d5a6-9403",
@@ -242,62 +257,24 @@
         ],
         "constraints": [
           {
-            "id": "cf92-1745-82ae-1b97-min",
+            "id": "30b9-068c-c3c9-2627-min",
             "field": "forces",
             "includeChildForces": true,
             "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
+            "traverseAssociationGroup": true,
             "type": "min",
             "value": 1
           },
           {
-            "id": "cf92-1745-82ae-1b97-max",
+            "id": "30b9-068c-c3c9-2627-max",
             "field": "forces",
             "includeChildForces": true,
             "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ]
-      },
-      {
-        "name": "Warband Info",
-        "id": "e388-3d1c-2c74-860a",
-        "hidden": false,
-        "readme": "\n",
-        "categoryLinks": [
-          {
-            "name": "Warband Info",
-            "id": "a55a-6f03-e684-b4e4",
-            "hidden": false,
-            "targetId": "f530-d041-55c2-c05b",
-            "constraints": [
-              {"id": "34a0-bd9d-1c1a-4e94-min", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1},
-              {"id": "34a0-bd9d-1c1a-4e94-max", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}
-            ]
-          }
-        ],
-        "constraints": [
-          {
-            "id": "8f20-1471-1c13-3aa7-min",
-            "field": "forces",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "8f20-1471-1c13-3aa7-max",
-            "field": "forces",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
+            "traverseAssociationGroup": true,
             "type": "max",
             "value": 1
           }
@@ -449,7 +426,7 @@
         "id": "c917-c2c5-c1ca-25ad",
         "hidden": false,
         "characteristicTypes": [
-          {"name": "Income", "id": "9131-8ccf-beb4-cf89"},
+          {"name": "Income", "id": "9131-8ccf-beb4-cf89", "defaultValue": "3d6x5"},
           {"name": "Ability", "id": "d47f-1ea2-d87f-a753", "kind": "longText"},
           {"name": "Level", "id": "02c7-ec87-4a97-e948", "defaultValue": "1"}
         ]
@@ -740,6 +717,12 @@
         "id": "2462-ad23-d927-fd26",
         "description": "*(Can be equipped with a Held Item, gains Unwieldy)*\nFighters equipped with this weapon can still be equipped with Held Items (eg. Shields). If they do so, this weapon gains the *Unwieldy* weapon trait.",
         "hidden": false
+      },
+      {
+        "name": "Sweep",
+        "id": "80fc-4601-7fa2-f002",
+        "description": "*(Critical hits also deal 1 damage to another enemy fighter within 2\" of the attacker)*\nIf a fighter suffers damage from a critical hit made with this weapon. The commanding player of the fighter making the attack can pick another enemy fighter within 2\" of their fighter. That enemy fighter suffers 1 damage.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -950,7 +933,6 @@
       {
         "name": "Axe",
         "id": "a9e8-d8ce-5473-38bd",
-        "collective": true,
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2451,6 +2433,33 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Spectral Armoury",
+                "id": "3ff2-cd08-2c45-1f83",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "targetId": "419d-a90f-a75d-4038",
+                "type": "selectionEntryGroup",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "d3b1-ffac-d1fb-7d96",
+                        "childName": "Nachtwraiths",
+                        "field": "selections",
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "selectionEntries": [
@@ -2482,7 +2491,7 @@
                   {"name": "Halberd", "id": "120f-3bca-dee3-083b", "hidden": false, "import": true, "targetId": "bc5f-c68b-77ff-69c4", "type": "selectionEntry"},
                   {"name": "Spear", "id": "1be9-4687-025d-890b", "hidden": false, "import": true, "targetId": "c61f-55b8-59d8-24bd", "type": "selectionEntry"},
                   {"name": "Sword", "id": "8ed9-d803-2bc2-1770", "hidden": false, "import": true, "targetId": "8f51-1154-e31d-ca39", "type": "selectionEntry"},
-                  {"name": "Great Mace", "id": "c558-d2a8-464c-a7a5", "hidden": false, "import": true, "targetId": "bb1e-5781-c695-f204", "type": "selectionEntry"},
+                  {"name": "Great Club/Warhammer", "id": "c558-d2a8-464c-a7a5", "hidden": false, "import": true, "targetId": "bb1e-5781-c695-f204", "type": "selectionEntry"},
                   {"name": "Heavy Axe", "id": "52c3-4b14-ce2f-4db8", "hidden": false, "import": true, "targetId": "4902-330b-b2c9-c777", "type": "selectionEntry"},
                   {"name": "Shield", "id": "72e2-d74e-6b35-eff0", "hidden": false, "import": true, "targetId": "826b-a740-1462-e197", "type": "selectionEntry"},
                   {"name": "Full-plate", "id": "cc41-56d1-53d9-61c2", "hidden": false, "import": true, "targetId": "9dd9-261c-b23b-9cbb", "type": "selectionEntry"},
@@ -3341,6 +3350,22 @@
           {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
         ],
         "infoLinks": [{"name": "Arcane", "id": "9b25-45ce-f4aa-51cb", "hidden": false, "targetId": "65d2-1de6-0139-3659", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {"childId": "69a7-1a88-d493-5847", "childName": "Leader", "field": "selections", "scope": "parent", "shared": true, "type": "notInstanceOf", "value": 1},
+                  {"childId": "f44d-d057-3822-ad30", "childName": "Champion", "field": "selections", "scope": "parent", "shared": true, "type": "notInstanceOf", "value": 1}
+                ]
+              }
+            ]
+          }
+        ],
         "profiles": [
           {
             "name": "Legendary Blade",
@@ -6403,7 +6428,7 @@
         ]
       },
       {
-        "name": "Great Mace",
+        "name": "Great Club/Warhammer",
         "id": "bb1e-5781-c695-f204",
         "hidden": false,
         "import": true,
@@ -6421,7 +6446,7 @@
         ],
         "profiles": [
           {
-            "name": "Great Mace",
+            "name": "Great Club/Warhammer",
             "id": "2bbc-8e74-071b-9378",
             "hidden": false,
             "typeId": "f98d-f3e1-8544-adfc",
@@ -6690,7 +6715,7 @@
         ]
       },
       {
-        "name": "Heavy-flail",
+        "name": "Heavy Flail",
         "id": "8487-2e59-573d-abdc",
         "hidden": false,
         "import": true,
@@ -6708,7 +6733,7 @@
         ],
         "profiles": [
           {
-            "name": "Heavy-flail",
+            "name": "Heavy Flail",
             "id": "5d1d-c782-6d9c-6f04",
             "hidden": false,
             "typeId": "f98d-f3e1-8544-adfc",
@@ -7732,40 +7757,6 @@
         ]
       },
       {
-        "name": "Warhammer",
-        "id": "d907-9c1b-9e77-706a",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "categoryLinks": [
-          {"name": "Two-handed Melee Weapon", "id": "435f-3491-1906-9e65", "hidden": false, "primary": false, "targetId": "439f-4735-b903-3387"},
-          {"name": "Melee Weapon/Held Item", "id": "9c27-3756-d5dc-f166", "hidden": false, "primary": false, "targetId": "6747-f5ba-107f-75f6"},
-          {"name": "Two-handed", "id": "bdd8-fd3b-fa34-341e", "hidden": false, "primary": false, "targetId": "2094-af30-3edb-cda3"}
-        ],
-        "costs": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 38}],
-        "infoLinks": [
-          {"name": "Bludgeon", "id": "6687-39c2-f322-6122", "hidden": false, "targetId": "e735-0c28-3ed6-3845", "type": "rule"},
-          {"name": "Two-handed", "id": "0137-65d0-1215-fc20", "hidden": false, "targetId": "8c44-e613-612e-a3c5", "type": "rule"},
-          {"name": "Unwieldy", "id": "9466-a796-a4b0-b928", "hidden": false, "targetId": "f067-7526-0e8a-79d5", "type": "rule"}
-        ],
-        "profiles": [
-          {
-            "name": "Warhammer",
-            "id": "59cf-df1f-415a-60c0",
-            "hidden": false,
-            "typeId": "f98d-f3e1-8544-adfc",
-            "typeName": "Melee Weapon",
-            "characteristics": [
-              {"name": "Attacks", "$text": "3", "typeId": "5b07-00a6-1754-048e"},
-              {"name": "Rend", "$text": "-1", "typeId": "f48c-351f-2957-da29"},
-              {"name": "Damage", "$text": "2", "typeId": "f457-d95e-2518-ddad"},
-              {"name": "Critical Damage", "$text": "d3+1", "typeId": "0b2a-1a62-9dad-e51f"},
-              {"name": "Weapon Traits", "$text": "Bludgeon, Two-handed, Unwieldy", "typeId": "2397-722e-6b58-da62"}
-            ]
-          }
-        ]
-      },
-      {
         "name": "Wooden Stakes",
         "id": "aa93-ff21-a5cb-edf6",
         "hidden": false,
@@ -8037,6 +8028,561 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Cursed Candelabra",
+        "id": "60b9-412d-333c-61cc",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Held Item", "id": "a9dd-2568-beff-fb9a", "hidden": false, "primary": false, "targetId": "08f8-e0cc-9de3-6c2e"},
+          {"name": "Melee Weapon/Held Item", "id": "4b17-7ed4-526d-bde4", "hidden": false, "primary": false, "targetId": "6747-f5ba-107f-75f6"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 15},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "infoLinks": [
+          {
+            "name": "Rare (0-[x])",
+            "id": "8d9a-db37-b15e-c116",
+            "hidden": false,
+            "targetId": "ba2d-a850-6dde-772e",
+            "type": "rule",
+            "modifiers": [{"arg": "[x]", "field": "name", "type": "replace", "value": "1"}]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Cursed Candelabra",
+            "id": "9862-e708-5525-c976",
+            "description": "*Human* and *Demi-human* fighters cannot heal while they are within 6\" of any fighters equipped with this item.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Cursed Crossbow",
+        "id": "6701-fd6b-ef50-9fa9",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Two-handed Ranged Weapon", "id": "fb63-bb39-dbcf-818a", "hidden": false, "primary": false, "targetId": "0d9b-60d9-ad23-757a"},
+          {"name": "Two-handed", "id": "02b9-00f8-5d5d-1910", "hidden": false, "primary": false, "targetId": "2094-af30-3edb-cda3"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 30},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "infoLinks": [
+          {"name": "Arcane", "id": "39d3-5ed3-9e9c-7b73", "hidden": false, "targetId": "65d2-1de6-0139-3659", "type": "rule"},
+          {
+            "name": "Rare (0-[x])",
+            "id": "7163-525d-ca91-e48d",
+            "hidden": false,
+            "targetId": "ba2d-a850-6dde-772e",
+            "type": "rule",
+            "modifiers": [{"arg": "[x]", "field": "name", "type": "replace", "value": "5"}]
+          },
+          {"name": "Reload", "id": "f16b-f630-e48a-0bb0", "hidden": false, "targetId": "abe8-eb2b-8cae-ff9c", "type": "rule"},
+          {"name": "Two-handed", "id": "9bf3-46e5-0f83-1107", "hidden": false, "targetId": "8c44-e613-612e-a3c5", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Cursed Crossbow",
+            "id": "cbfd-d65a-eb31-aeab",
+            "hidden": false,
+            "typeId": "e759-d91c-e4a6-8b61",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "20", "typeId": "f227-9a6c-ccc3-cd45"},
+              {"name": "Attacks", "$text": "1", "typeId": "c6c8-c109-b266-f754"},
+              {"name": "Rend", "$text": "-1", "typeId": "bcf7-cf90-2cae-088f"},
+              {"name": "Damage", "$text": "1", "typeId": "8490-6720-799a-d1e9"},
+              {"name": "Critical Damage", "$text": "d6", "typeId": "1cab-b575-f89b-7741"},
+              {"name": "Weapon Traits", "$text": "Arcane, Rare: 0-5, Reload, Two-handed", "typeId": "a727-f7da-c245-5268"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dark Hourglass",
+        "id": "69dd-c341-9787-603c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Item", "id": "22ec-176b-1345-f6e2", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"}],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 30},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "infoLinks": [
+          {
+            "name": "Rare (0-[x])",
+            "id": "2742-55c3-a016-bbc2",
+            "hidden": false,
+            "targetId": "ba2d-a850-6dde-772e",
+            "type": "rule",
+            "modifiers": [{"arg": "[x]", "field": "name", "type": "replace", "value": "1"}]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Dark Hourglass",
+            "id": "5c95-bb58-a420-1766",
+            "description": "Once per battle, this fighter can use this item during their activation. If they do so, they can make 1 additional move.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Scythe",
+        "id": "1eec-6d4b-b267-2887",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Two-handed Melee Weapon", "id": "e21c-2411-39a7-0e5f", "hidden": false, "primary": false, "targetId": "439f-4735-b903-3387"},
+          {"name": "Two-handed", "id": "56c3-ca7b-86ea-0b60", "hidden": false, "primary": false, "targetId": "2094-af30-3edb-cda3"},
+          {"name": "Melee Weapon/Held Item", "id": "29f4-f618-0d77-e2c6", "hidden": false, "primary": false, "targetId": "6747-f5ba-107f-75f6"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 22},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "infoLinks": [
+          {"name": "Two-handed", "id": "db97-f6c1-17ac-c56f", "hidden": false, "targetId": "8c44-e613-612e-a3c5", "type": "rule"},
+          {"name": "Sweep", "id": "b6ab-01a9-7f5a-8e90", "hidden": false, "targetId": "80fc-4601-7fa2-f002", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Scythe",
+            "id": "e501-7e83-632c-f3ed",
+            "hidden": false,
+            "typeId": "f98d-f3e1-8544-adfc",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "5b07-00a6-1754-048e"},
+              {"name": "Rend", "$text": "", "typeId": "f48c-351f-2957-da29"},
+              {"name": "Damage", "$text": "1", "typeId": "f457-d95e-2518-ddad"},
+              {"name": "Critical Damage", "$text": "d3+1", "typeId": "0b2a-1a62-9dad-e51f"},
+              {"name": "Weapon Traits", "$text": "Sweep, Two-handed", "typeId": "2397-722e-6b58-da62"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spectral Banner",
+        "id": "2c67-1045-9eff-798a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Held Item", "id": "0ad9-df01-d5e6-0200", "hidden": false, "primary": false, "targetId": "08f8-e0cc-9de3-6c2e"},
+          {"name": "Melee Weapon/Held Item", "id": "3c5b-6f3a-34e5-7162", "hidden": false, "primary": false, "targetId": "6747-f5ba-107f-75f6"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 25},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "infoLinks": [
+          {
+            "name": "Rare (0-[x])",
+            "id": "8435-bd6a-5d5a-43de",
+            "hidden": false,
+            "targetId": "ba2d-a850-6dde-772e",
+            "type": "rule",
+            "modifiers": [{"arg": "[x]", "field": "name", "type": "replace", "value": "1"}]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Spectral Banner",
+            "id": "4be1-cde6-a06f-ddd5",
+            "description": "While this fighter is on the battlefield, you can re-roll flee tests.\nYou can re-roll Willpower tests made by friendly fighters while they are within 12\" of this fighter and this fighter is visible to them.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Twilight Lantern",
+        "id": "4195-c7e6-8d3d-9d38",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Held Item", "id": "4f15-1053-35ab-a6b4", "hidden": false, "primary": false, "targetId": "08f8-e0cc-9de3-6c2e"},
+          {"name": "Melee Weapon/Held Item", "id": "d801-32b4-e1f6-1f20", "hidden": false, "primary": false, "targetId": "6747-f5ba-107f-75f6"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 4},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "rules": [
+          {
+            "name": "Twilight Lantern",
+            "id": "5116-2649-f274-2028",
+            "description": "Worsen the Armour value of enemy *Human* and *Demihuman* fighters by 1 while they are engaged with any fighters equipped with this item.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Warding Wisps",
+        "id": "583e-8086-f59f-248d",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Item", "id": "e78e-9981-8a4d-c7ab", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"}],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 10},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "rules": [
+          {
+            "name": "Warding Wisps",
+            "id": "86f6-e7dc-3cbe-5ab7",
+            "description": "Once per battle, you can re-roll an **armour roll** made for this fighter.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Spectral Summons",
+        "id": "aa5a-797d-10a2-c669",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Cantrip Spell", "id": "f2c6-8e05-96f6-9b27", "hidden": false, "primary": false, "targetId": "dc87-ec46-e9ec-57d9"}],
+        "profiles": [
+          {
+            "name": "Spectral Summons",
+            "id": "b977-9a40-be41-2035",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "7", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "9", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "You can pick up to d3 friendly *henchman* fighters in Reserve. Set up each fighter on the battlefield, within 3\" of the caster and more than 3\" from all enemy fighters.",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {"name": "Critical Effect", "$text": "You can pick up to 3 friendly *henchman* fighters instead of d3.", "typeId": "7fba-d9e0-5873-b1bc"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Phantom Blade",
+        "id": "3e7c-ec1a-fee4-bbd1",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Enchant Spell", "id": "c060-9fce-3570-9dd4", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "profiles": [
+          {
+            "name": "Phantom Blade",
+            "id": "8715-3853-3e98-5382",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "7", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "10", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "Pick a visible friendly fighter within 6\" of the caster to be the target, then pick 1 of the target’s melee weapons to be a *phantom blade* until the end of the round.\nWhile a weapon is a *phantom blade*:\n- It gains the *Arcane* Weapon Trait.\n- Subtract 1 from parry rolls made against its attacks.",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {"name": "Critical Effect", "$text": "Increase the range of the spell from 6\" to 12\".", "typeId": "7fba-d9e0-5873-b1bc"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Will o' Wisps",
+        "id": "d17b-78f3-ea42-f081",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Enchant Spell", "id": "5061-8a1a-7a23-167d", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "profiles": [
+          {
+            "name": "Will o' Wisps",
+            "id": "4054-e9d3-8d6e-b9a0",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "6", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "9", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "Pick a visible friendly fighter within 12\" of the caster to be the target. The target gains d3 *Will o' Wisps*. A fighter cannot have more than 3 Will o' Wisps at any time.\nEach time a fighter with Will o' Wisps activates, remove 1 Will o' Wisp.\nEach time a fighter with Will o' Wisps is hit by an attack, remove 1 Will o' Wisp and improve their Armour value by 1 for that attack.",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {"name": "Critical Effect", "$text": "The target gains 3 Will o' Wisps instead of d3.", "typeId": "7fba-d9e0-5873-b1bc"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fell Wind",
+        "id": "45ea-bad1-a2d1-746c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Aura Spell", "id": "e884-6d69-9959-71af", "hidden": false, "primary": false, "targetId": "7360-70b3-4075-6143"}],
+        "profiles": [
+          {
+            "name": "Fell Wind",
+            "id": "4a7a-923a-33fd-dd88",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "6", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "10", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "Until the end of the round, the caster has a 9\" aura of *fell wind*. Friendly fighters who begin a move while they are within the aura add 1\" to the maximum distance they can move.",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {"name": "Critical Effect", "$text": " Increase the range of the aura from 9\" to 12\".", "typeId": "7fba-d9e0-5873-b1bc"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Transference of Essence",
+        "id": "b4d2-e36c-8266-5d57",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Attack Spell", "id": "6b79-4cf7-990b-f029", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "profiles": [
+          {
+            "name": "Transference of Essence",
+            "id": "0378-510a-449d-c985",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "9", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "12", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "Place the blast template centred on a point within 12\" of the caster.\nEach enemy fighter in the template is targeted and suffers 1 damage. Record the total amount of damage suffered, this is the *transference amount*.\nThen, you can place a second blast template centred on a point within 12\" of the caster. You can heal friendly fighters in the template. Each time you do so, the fighter heals 1 life point and the transference amount is reduced by 1. The same friendly fighter can be healed multiple times. You can keep healing friendly fighters in the template until the transference amount is 0.",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {"name": "Critical Effect", "$text": " Increase the range of both templates from 12\" to 18\".", "typeId": "7fba-d9e0-5873-b1bc"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Infernal Flames",
+        "id": "5e3e-0cd6-769a-4751",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Attack Spell", "id": "56d3-60de-d3de-4932", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "profiles": [
+          {
+            "name": "Infernal Flames",
+            "id": "eab7-66ac-5eed-2b23",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "9", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "13", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "Place the flame template from the caster. Each fighter in the template is targeted and hit with the following attack:\n|Rend|Damage|\n|---|---|\n|-2|d3|",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {"name": "Critical Effect", "$text": "Add 1 to the Damage value.", "typeId": "7fba-d9e0-5873-b1bc"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pale Light Blessing",
+        "id": "9636-88f1-e810-8c01",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Healing Spell", "id": "7261-06b2-54bf-0505", "hidden": false, "primary": false, "targetId": "3fec-3970-09cb-4412"}],
+        "profiles": [
+          {
+            "name": "Pale Light Blessing",
+            "id": "3046-a868-45a1-faa1",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "6", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "9", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "Pick a visible friendly fighter within 15\" of the caster to be the target. Heal d3 life points to the target.",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {"name": "Critical Effect", "$text": "Heal 3 life points instead of d3.", "typeId": "7fba-d9e0-5873-b1bc"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chill To The Bone",
+        "id": "4e37-0d1c-0e3d-1226",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Hex Spell", "id": "ab74-dca4-cc78-077f", "hidden": false, "primary": false, "targetId": "c357-e647-ba26-1723"}],
+        "profiles": [
+          {
+            "name": "Chill To The Bone",
+            "id": "8da6-52d7-7291-d1ec",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "6", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "10", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "The closest visible enemy fighter within 3\" is targeted and are *chilled to the bone* until the end of the round.\nWhile a fighter is *chilled to the bone*, subtract 1 from their Attack and Parry rolls.",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {"name": "Critical Effect", "$text": "The target fighter is *chilled to the bone* for the rest of the battle.", "typeId": "7fba-d9e0-5873-b1bc"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Piercing Shard",
+        "id": "109a-9d5e-3f54-0241",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Attack Spell", "id": "d131-652a-2555-2d29", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "profiles": [
+          {
+            "name": "Piercing Shard",
+            "id": "cf34-897f-29ff-0290",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "8", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "10", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "Pick the closest visible enemy fighter within 12\" of the caster to be the target. That fighter is hit with the following attack:\n|Rend|Damage|\n|---|---|\n|-2|d3|",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {"name": "Critical Effect", "$text": "Add 1 to the Damage value.", "typeId": "7fba-d9e0-5873-b1bc"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Phantasmal Mist",
+        "id": "fd95-405a-bf16-0537",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Aura Spell", "id": "21d6-5d44-8bb2-8c1d", "hidden": false, "primary": false, "targetId": "7360-70b3-4075-6143"}],
+        "profiles": [
+          {
+            "name": "Phantasmal Mist",
+            "id": "dc0e-6ef2-6334-736c",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "8", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "10", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "Until the end of the round, the caster has a 3\" aura of *phantasmal mist*. Improve the Armour value of friendly fighters by 1 while they are within the aura.",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {"name": "Critical Effect", "$text": "Increase the range of the aura from 3\" to 6\".", "typeId": "7fba-d9e0-5873-b1bc"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Petrify",
+        "id": "06ab-fc81-7e6c-1a1f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Hex Spell", "id": "94f8-f7a1-0561-179e", "hidden": false, "primary": false, "targetId": "c357-e647-ba26-1723"}],
+        "profiles": [
+          {
+            "name": "Petrify",
+            "id": "c322-24e5-af71-6723",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "8", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "10", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "The closest enemy fighter within 12\" is targeted and is *petrified* until the end of the round.\nA fighter cannot make moves during their activation while they are petrified.",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {"name": "Critical Effect", "$text": "Increase the range from 12\" to 15\".", "typeId": "7fba-d9e0-5873-b1bc"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eldritch Moonlight",
+        "id": "3703-14eb-8d4c-34aa",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Aura Spell", "id": "957f-16a3-3d26-11dc", "hidden": false, "primary": false, "targetId": "7360-70b3-4075-6143"}],
+        "profiles": [
+          {
+            "name": "Eldritch Moonlight",
+            "id": "1298-56a9-c40c-4c03",
+            "hidden": false,
+            "typeId": "6e24-2b14-5ff8-de41",
+            "typeName": "Spell",
+            "characteristics": [
+              {"name": "Casting Value", "$text": "8", "typeId": "1538-b905-e373-4307"},
+              {"name": "Critical Cast", "$text": "12", "typeId": "dd5b-a428-2ecb-8342"},
+              {
+                "name": "Normal Effect",
+                "$text": "Pick a visible point on the battlefield floor within 12\" of the caster. While a friendly fighter is within 3\" of that point, add 1 to the Critical Damage value of their melee weapons.\nThe spell remains in play. While this spell is in play, the caster must pass a Willpower test at the start of their activation, else the spell ends. If they attempt to cast this spell again while it is still in play, the first instance of it ends (even if they fail to cast it again).\nIf the caster is taken down, the spell ends.",
+                "typeId": "365b-5938-66e2-d41d"
+              },
+              {
+                "name": "Critical Effect",
+                "$text": "While the spell is in play, friendly fighters are affected while they are within 6\" of that point, instead of 3\".",
+                "typeId": "7fba-d9e0-5873-b1bc"
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -8177,7 +8723,8 @@
                   {"childId": "054d-3052-d990-09f1", "childName": "Beast", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
                   {"childId": "e4c8-9391-97db-f80c", "childName": "Demon", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
                   {"childId": "5a65-7525-a4cd-d632", "childName": "Thrall", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
-                  {"childId": "3dcb-85f4-011d-ea82", "childName": "Skeleton", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}
+                  {"childId": "3dcb-85f4-011d-ea82", "childName": "Skeleton", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                  {"childId": "789f-c50d-0f39-81bf", "childName": "Wraith", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1}
                 ]
               }
             ]
@@ -8589,7 +9136,8 @@
           {"name": "Dwarven Axe", "id": "ea35-6704-1918-72ac", "hidden": false, "import": true, "targetId": "06a2-6876-0927-1e03", "type": "selectionEntry"},
           {"name": "Noble's Rapier", "id": "59c6-e0ad-94bd-30ae", "hidden": false, "import": true, "targetId": "e0af-988c-feca-7f1e", "type": "selectionEntry"},
           {"name": "Poison Needle", "id": "d346-b5ef-4d41-8c9a", "hidden": false, "import": true, "targetId": "780d-f553-78a6-0898", "type": "selectionEntry"},
-          {"name": "Legendary Blade", "id": "5112-4f68-ec37-a23f", "hidden": false, "import": true, "targetId": "4871-0311-116a-4a08", "type": "selectionEntry"}
+          {"name": "Legendary Blade", "id": "5112-4f68-ec37-a23f", "hidden": false, "import": true, "targetId": "4871-0311-116a-4a08", "type": "selectionEntry"},
+          {"name": "Shield of Thorns", "id": "2cb3-5189-49a7-e1a1", "hidden": false, "import": true, "targetId": "ff73-0b54-e5bb-2fb8", "type": "selectionEntry"}
         ]
       },
       {
@@ -8641,7 +9189,6 @@
               }
             ]
           },
-          {"name": "Shield of Thorns", "id": "2cb3-5189-49a7-e1a1", "hidden": false, "import": true, "targetId": "ff73-0b54-e5bb-2fb8", "type": "selectionEntry"},
           {"name": "Iron Ward", "id": "3044-5d4b-a6a5-8f99", "hidden": false, "import": true, "targetId": "4e22-f7ec-a33a-135c", "type": "selectionEntry"}
         ]
       },
@@ -9411,7 +9958,7 @@
           {"name": "Ensorcelled Weapon", "id": "5d77-d03f-3557-e21b", "hidden": false, "import": true, "targetId": "6f39-0474-ee95-8962", "type": "selectionEntry"},
           {"name": "Warded Robes", "id": "04e2-d111-06a8-10db", "hidden": false, "import": true, "targetId": "e3fd-323c-4a22-3dfc", "type": "selectionEntry"},
           {"name": "Grimoire", "id": "c7e4-30d4-0f0b-5b25", "hidden": false, "import": true, "targetId": "9b52-9a77-ac04-3645", "type": "selectionEntry"},
-          {"name": "Great Mace", "id": "b4fb-f3a0-959a-a01a", "hidden": false, "import": true, "targetId": "bb1e-5781-c695-f204", "type": "selectionEntry"}
+          {"name": "Great Club/Warhammer", "id": "b4fb-f3a0-959a-a01a", "hidden": false, "import": true, "targetId": "bb1e-5781-c695-f204", "type": "selectionEntry"}
         ]
       },
       {
@@ -9424,7 +9971,7 @@
           {"name": "Dagger/Punch Dagger", "id": "4d95-217d-aaeb-cab0", "hidden": false, "import": true, "targetId": "5593-d615-1cee-99ec", "type": "selectionEntry"},
           {"name": "Flail", "id": "e47a-e870-8181-77e7", "hidden": false, "import": true, "targetId": "401f-d006-7952-03af", "type": "selectionEntry"},
           {"name": "Halberd", "id": "f532-5f91-11ef-e06a", "hidden": false, "import": true, "targetId": "bc5f-c68b-77ff-69c4", "type": "selectionEntry"},
-          {"name": "Heavy-flail", "id": "3492-699e-925b-7244", "hidden": false, "import": true, "targetId": "8487-2e59-573d-abdc", "type": "selectionEntry"},
+          {"name": "Heavy Flail", "id": "3492-699e-925b-7244", "hidden": false, "import": true, "targetId": "8487-2e59-573d-abdc", "type": "selectionEntry"},
           {"name": "Iron Claw", "id": "8f2a-8014-c958-e4a0", "hidden": false, "import": true, "targetId": "92df-8cd3-6389-41df", "type": "selectionEntry"},
           {"name": "Spear", "id": "4c48-98b2-2fd8-0f24", "hidden": false, "import": true, "targetId": "c61f-55b8-59d8-24bd", "type": "selectionEntry"},
           {"name": "Sword", "id": "5ef5-ee33-4445-2946", "hidden": false, "import": true, "targetId": "8f51-1154-e31d-ca39", "type": "selectionEntry"},
@@ -9507,7 +10054,7 @@
           {"name": "Ogre Cannon", "id": "f22f-0e8c-9f6b-0437", "hidden": false, "import": true, "targetId": "beb4-9514-f76f-ce7c", "type": "selectionEntry"},
           {"name": "Ogre Pistol", "id": "2a04-4ac4-28cb-8b80", "hidden": false, "import": true, "targetId": "77ef-b992-b918-0446", "type": "selectionEntry"},
           {"name": "Ogre Armour", "id": "ef83-e18e-1d73-659a", "hidden": false, "import": true, "targetId": "fa8d-51b9-8573-ff8e", "type": "selectionEntry"},
-          {"name": "Warhammer", "id": "f39b-6aad-06b6-672b", "hidden": false, "import": true, "targetId": "d907-9c1b-9e77-706a", "type": "selectionEntry"},
+          {"name": "Great Club/Warhammer", "id": "f39b-6aad-06b6-672b", "hidden": false, "import": true, "targetId": "bb1e-5781-c695-f204", "type": "selectionEntry"},
           {"name": "Zweihander", "id": "5e50-1639-9359-3b11", "hidden": false, "import": true, "targetId": "e8f4-c949-5622-ddf7", "type": "selectionEntry"},
           {"name": "Wooden Stakes", "id": "e309-5566-6aa3-c741", "hidden": false, "import": true, "targetId": "aa93-ff21-a5cb-edf6", "type": "selectionEntry"},
           {"name": "Torchlight/Lantern", "id": "2c16-a1ad-4a2d-aeb7", "hidden": false, "import": true, "targetId": "a478-bc73-7fbf-888a", "type": "selectionEntry"}
@@ -9525,7 +10072,7 @@
           {"name": "Halberd", "id": "fdf2-44fd-0ada-e121", "hidden": false, "import": true, "targetId": "bc5f-c68b-77ff-69c4", "type": "selectionEntry"},
           {"name": "Spear", "id": "e6f5-1c00-011d-8015", "hidden": false, "import": true, "targetId": "c61f-55b8-59d8-24bd", "type": "selectionEntry"},
           {"name": "Sword", "id": "ce82-09f7-7f5f-5cfb", "hidden": false, "import": true, "targetId": "8f51-1154-e31d-ca39", "type": "selectionEntry"},
-          {"name": "Great Mace", "id": "a226-e979-1950-e294", "hidden": false, "import": true, "targetId": "bb1e-5781-c695-f204", "type": "selectionEntry"},
+          {"name": "Great Club/Warhammer", "id": "a226-e979-1950-e294", "hidden": false, "import": true, "targetId": "bb1e-5781-c695-f204", "type": "selectionEntry"},
           {"name": "Heavy Axe", "id": "a336-3257-2a82-66d9", "hidden": false, "import": true, "targetId": "4902-330b-b2c9-c777", "type": "selectionEntry"},
           {"name": "Shield", "id": "a7d8-236c-063b-2645", "hidden": false, "import": true, "targetId": "826b-a740-1462-e197", "type": "selectionEntry"},
           {"name": "Full-plate", "id": "5c8b-a8c6-d3b9-d622", "hidden": false, "import": true, "targetId": "9dd9-261c-b23b-9cbb", "type": "selectionEntry"},
@@ -9541,6 +10088,141 @@
           {"name": "Sling", "id": "9aab-94d5-35c3-f217", "hidden": false, "import": true, "targetId": "def7-05c6-6b12-f9ab", "type": "selectionEntry"},
           {"name": "Cauldron", "id": "fd61-af50-cec2-f499", "hidden": false, "import": true, "targetId": "a8c6-c056-8e88-ab94", "type": "selectionEntry"},
           {"name": "Demonic Familiar", "id": "934b-894b-e1b2-96c8", "hidden": false, "import": true, "targetId": "8bf8-1f9d-a738-499e", "type": "selectionEntry"}
+        ]
+      },
+      {
+        "name": "Spectral Armoury",
+        "id": "419d-a90f-a75d-4038",
+        "hidden": false,
+        "entryLinks": [
+          {"name": "Axe", "id": "0b5a-6474-106d-8f44", "hidden": false, "import": true, "targetId": "a9e8-d8ce-5473-38bd", "type": "selectionEntry"},
+          {"name": "Club/Mace/Hammer", "id": "4999-1b96-28fb-57e8", "hidden": false, "import": true, "targetId": "9715-66bd-8690-4ca7", "type": "selectionEntry"},
+          {"name": "Dagger", "id": "99f9-387e-c875-8178", "hidden": false, "import": true, "targetId": "8c84-835f-e961-5eb1", "type": "selectionEntry"},
+          {"name": "Flail", "id": "cbf5-ecad-04d7-743b", "hidden": false, "import": true, "targetId": "401f-d006-7952-03af", "type": "selectionEntry"},
+          {"name": "Great Club/Warhammer", "id": "8a39-7bba-1a2d-9d2a", "hidden": false, "import": true, "targetId": "bb1e-5781-c695-f204", "type": "selectionEntry"},
+          {"name": "Heavy Axe", "id": "b7d0-893c-d4e0-df4d", "hidden": false, "import": true, "targetId": "4902-330b-b2c9-c777", "type": "selectionEntry"},
+          {"name": "Heavy Flail", "id": "2b9f-259f-ad89-41f6", "hidden": false, "import": true, "targetId": "8487-2e59-573d-abdc", "type": "selectionEntry"},
+          {"name": "Scythe", "id": "3161-6d17-f869-5c5c", "hidden": false, "import": true, "targetId": "1eec-6d4b-b267-2887", "type": "selectionEntry"},
+          {"name": "Spear", "id": "9c87-7c3f-28b9-2922", "hidden": false, "import": true, "targetId": "c61f-55b8-59d8-24bd", "type": "selectionEntry"},
+          {"name": "Zweihander", "id": "ed8d-b932-278a-14f2", "hidden": false, "import": true, "targetId": "e8f4-c949-5622-ddf7", "type": "selectionEntry"},
+          {"name": "Cursed Crossbow", "id": "9f91-563f-d4b3-37db", "hidden": false, "import": true, "targetId": "6701-fd6b-ef50-9fa9", "type": "selectionEntry"},
+          {"name": "Spectral Banner", "id": "a06e-4407-7a62-38a3", "hidden": false, "import": true, "targetId": "2c67-1045-9eff-798a", "type": "selectionEntry"},
+          {"name": "Dark Hourglass", "id": "f02c-d608-49e6-7d80", "hidden": false, "import": true, "targetId": "69dd-c341-9787-603c", "type": "selectionEntry"},
+          {"name": "Ensorcelled Bell", "id": "113a-b723-eb85-b33b", "hidden": false, "import": true, "targetId": "0735-bd4e-fa0e-6795", "type": "selectionEntry"},
+          {"name": "Grimoire", "id": "8b41-e03d-428d-bf04", "hidden": false, "import": true, "targetId": "9b52-9a77-ac04-3645", "type": "selectionEntry"},
+          {"name": "Twilight Lantern", "id": "b1ae-32c3-28f9-744d", "hidden": false, "import": true, "targetId": "4195-c7e6-8d3d-9d38", "type": "selectionEntry"},
+          {"name": "Warding Wisps", "id": "c2f0-04be-84d2-162c", "hidden": false, "import": true, "targetId": "583e-8086-f59f-248d", "type": "selectionEntry"},
+          {"name": "Arcane Staff", "id": "97f4-b8a5-49c9-e54a", "hidden": false, "import": true, "targetId": "b011-e9e0-70a4-759c", "type": "selectionEntry"},
+          {"name": "Ensorcelled Weapon", "id": "be3b-4c63-cf78-108f", "hidden": false, "import": true, "targetId": "6f39-0474-ee95-8962", "type": "selectionEntry"},
+          {"name": "Sword", "id": "0ea4-0df5-ccf9-481a", "hidden": false, "import": true, "targetId": "8f51-1154-e31d-ca39", "type": "selectionEntry"}
+        ]
+      },
+      {
+        "name": "Lore of the Dark Moon",
+        "id": "45b7-9326-1c37-3c19",
+        "hidden": false,
+        "constraints": [{"id": "21d7-288a-6892-46ae", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Spectral Summons",
+            "id": "5adb-e268-f6b0-e880",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "aa5a-797d-10a2-c669",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Phantom Blade",
+            "id": "5906-2697-862e-2b58",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "3e7c-ec1a-fee4-bbd1",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Will o' Wisps",
+            "id": "85b6-8f71-0c1b-6e7a",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "d17b-78f3-ea42-f081",
+            "type": "selectionEntry"
+          },
+          {"name": "Fell Wind", "id": "fda5-17a5-ae1b-f121", "hidden": false, "import": true, "sortIndex": 4, "targetId": "45ea-bad1-a2d1-746c", "type": "selectionEntry"},
+          {
+            "name": "Transference of Essence",
+            "id": "98aa-2880-0ee0-6ac6",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 5,
+            "targetId": "b4d2-e36c-8266-5d57",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Infernal Flames",
+            "id": "cc33-e697-b8d9-e806",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 6,
+            "targetId": "5e3e-0cd6-769a-4751",
+            "type": "selectionEntry"
+          }
+        ]
+      },
+      {
+        "name": "Lore of the Pale Moon",
+        "id": "986d-fd9d-8b1b-46ed",
+        "hidden": false,
+        "constraints": [{"id": "6425-e0f4-1ec9-d9e3", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Pale Light Blessing",
+            "id": "8a84-81dc-2602-2794",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "9636-88f1-e810-8c01",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Piercing Shard",
+            "id": "82a1-f8ef-be85-f49a",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "109a-9d5e-3f54-0241",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Phantasmal Mist",
+            "id": "2683-a196-0af2-8745",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "fd95-405a-bf16-0537",
+            "type": "selectionEntry"
+          },
+          {"name": "Petrify", "id": "4c15-1192-ba9f-846c", "hidden": false, "import": true, "sortIndex": 5, "targetId": "06ab-fc81-7e6c-1a1f", "type": "selectionEntry"},
+          {
+            "name": "Eldritch Moonlight",
+            "id": "ced0-6001-c103-f421",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 6,
+            "targetId": "3703-14eb-8d4c-34aa",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Chill To The Bone",
+            "id": "0f9f-33c5-8272-323e",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "4e37-0d1c-0e3d-1226",
+            "type": "selectionEntry"
+          }
         ]
       }
     ]

@@ -2298,26 +2298,6 @@
           },
           {"name": "Repeater Crossbow", "id": "4c0a-740f-a736-bffe", "hidden": false, "import": true, "targetId": "f70e-6d88-bb21-6b19", "type": "selectionEntry"},
           {"name": "Relic Ranged Weapons", "id": "da4a-af70-2e4c-b6a8", "hidden": false, "import": true, "targetId": "41af-0e9e-7efa-be27", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "affects": "self.entries.0d9b-60d9-ad23-757a",
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "08f8-e0cc-9de3-6c2e",
-                "childName": "Held Item",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "root-entry",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {

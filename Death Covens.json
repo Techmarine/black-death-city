@@ -1108,7 +1108,7 @@
             "characteristics": [
               {"name": "Move", "$text": "4", "typeId": "62c9-14c7-812c-5e90"},
               {"name": "Blade", "$text": "4", "typeId": "f3fe-a222-9449-4019"},
-              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Bow", "$text": "4", "typeId": "d889-9da5-1795-03a3"},
               {"name": "Armour", "$text": "6", "typeId": "f4c3-01af-1566-67e5"},
               {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
               {"name": "Willpower", "$text": "2", "typeId": "6512-20c9-bd6f-ace9"},
@@ -1134,6 +1134,24 @@
         "costs": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 35}],
         "entryLinks": [{"name": "Campaign Entries", "id": "a9f5-5dbc-ccf6-5fa8", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}],
         "infoLinks": [{"name": "Unshakeable", "id": "da75-cf95-a3f0-f074", "hidden": false, "targetId": "117b-d26b-f4c1-6522", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Zombie",
+            "id": "f94f-13f2-8661-0159",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "4", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "5", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "6", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "1", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "2", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "4", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Zombie Bite",
@@ -2102,7 +2120,7 @@
             "type": "selectionEntryGroup"
           },
           {
-            "name": "Great Mace",
+            "name": "Great Club/Warhammer",
             "id": "1310-115a-67f5-d7c6",
             "hidden": false,
             "import": true,
@@ -2431,26 +2449,6 @@
           },
           {"name": "Relic Ranged Weapons", "id": "cf8e-46d2-5cac-3eeb", "hidden": false, "import": true, "targetId": "41af-0e9e-7efa-be27", "type": "selectionEntryGroup"},
           {"name": "Filters", "id": "c3fb-45af-571b-4f02", "hidden": false, "import": true, "targetId": "0eb6-a495-e1a2-31a8", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "affects": "self.entries.0d9b-60d9-ad23-757a",
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "08f8-e0cc-9de3-6c2e",
-                "childName": "Held Item",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "root-entry",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       }
     ]

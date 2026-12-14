@@ -1,0 +1,2291 @@
+{
+  "catalogue": {
+    "name": "Nachtwraiths",
+    "id": "d3b1-ffac-d1fb-7d96",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-b70a-fb57-3e2c-674f",
+    "gameSystemRevision": 1,
+    "library": false,
+    "revision": 1,
+    "type": "catalogue",
+    "categoryEntries": [
+      {"name": "Wretch List", "id": "df24-7b0c-0ce5-a4bd", "hidden": false},
+      {"name": "Horseman List", "id": "d491-16d7-7bd6-9e8a", "hidden": false},
+      {"name": "Champion List", "id": "394e-bedc-698f-5fa7", "hidden": false},
+      {"name": "Practitioner List", "id": "bb13-4758-b984-e263", "hidden": false},
+      {"name": "Wraith List", "id": "1fe0-6cf4-5223-4ead", "hidden": false}
+    ],
+    "entryLinks": [
+      {
+        "name": "Warband Info",
+        "id": "f5a1-d347-54f0-322e",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 0,
+        "targetId": "b736-8a1d-7bd8-8f1b",
+        "type": "selectionEntry",
+        "selectionEntryGroups": [
+          {
+            "name": "Origin and Stronghold",
+            "id": "1697-e0cc-48cf-b794",
+            "hidden": false,
+            "sortIndex": 1,
+            "constraints": [
+              {"id": "8d48-ca3e-8522-5198-min", "field": "selections", "scope": "self", "shared": true, "type": "min", "value": 1},
+              {"id": "8d48-ca3e-8522-5198-max", "field": "selections", "scope": "self", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Massacred Hamlet",
+                "id": "bfa9-b49b-d35e-3ec1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Massacred Hamlet",
+                    "id": "a2a6-5600-fb10-b2e1",
+                    "hidden": false,
+                    "typeId": "d530-27f7-854e-3a88",
+                    "typeName": "Origin",
+                    "characteristics": [
+                      {"name": "Leader", "$text": "You must recruit a **Wraith Lord** to lead your warband at the start of the campaign.", "typeId": "7d47-e888-6003-11c3"},
+                      {"name": "Stronghold", "$text": "You begin the campaign with the **Old Village Hall** stronghold.", "typeId": "c519-23f5-a727-b90e"},
+                      {"name": "Special Rules", "$text": "", "typeId": "d243-483c-36ae-4248"}
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Old Village Hall",
+                    "id": "5e1c-eba7-e0e0-bb71",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [
+                      {"id": "15a3-fbc4-6c2f-bff3-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "15a3-fbc4-6c2f-bff3-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Old Village Hall",
+                        "id": "a758-70e8-3145-96bd",
+                        "hidden": false,
+                        "typeId": "c917-c2c5-c1ca-25ad",
+                        "typeName": "Stronghold",
+                        "characteristics": [
+                          {"name": "Income", "$text": "3d6x5", "typeId": "9131-8ccf-beb4-cf89"},
+                          {
+                            "name": "Ability",
+                            "$text": "**Place of Gathering**: In step 6 of the aftermath sequence, roll 2 dice. If either result is a 6 you can recruit a Shade to your warband for 0 silver. If both results are a 6, you can recruit a Wraith to your warband for 0 silver.\n**Horde of Wraiths**: When determining if your warband must makes a flee test, you can ignore up to 3 Grave-wretches that are bloodied or taken down.",
+                            "typeId": "d47f-1ea2-d87f-a753"
+                          },
+                          {"name": "Level", "$text": "1", "typeId": "02c7-ec87-4a97-e948"}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Amethyst Scholars",
+                "id": "fcec-aab4-a4f6-af38",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Amethyst Scholars",
+                    "id": "ee7e-8a5e-67df-bdb4",
+                    "hidden": false,
+                    "typeId": "d530-27f7-854e-3a88",
+                    "typeName": "Origin",
+                    "characteristics": [
+                      {"name": "Leader", "$text": "You must recruit an **Amethyst High Mage** to lead your warband at the start of the campaign.", "typeId": "7d47-e888-6003-11c3"},
+                      {"name": "Stronghold", "$text": "You begin the campaign with the **Astronomer's Tower** stronghold.", "typeId": "c519-23f5-a727-b90e"},
+                      {"name": "Special Rules", "$text": "Your warband can recruit 0-2 Amethyst Mages.", "typeId": "d243-483c-36ae-4248"}
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Astronomer's Tower",
+                    "id": "9106-343f-ccc3-3244",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [
+                      {"id": "6756-84c6-8eac-4cb5-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "6756-84c6-8eac-4cb5-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Astronomer's Tower",
+                        "id": "7dd1-271c-1e46-db89",
+                        "hidden": false,
+                        "typeId": "c917-c2c5-c1ca-25ad",
+                        "typeName": "Stronghold",
+                        "characteristics": [
+                          {"name": "Income", "$text": "3d6x5", "typeId": "9131-8ccf-beb4-cf89"},
+                          {
+                            "name": "Ability",
+                            "$text": "**Scry the Firmament**: At the start of each battle, roll 4 dice. If you roll a double, a triple, a pair of doubles or a quadruple, resolve the following special rule:\n- **[Double] Clear Moon**: You can ignore the first miscast by a friendly *Wizard* this battle.\n- **[Triple] Veiled Moon**: In step 3 of the aftermath sequence, each friendly *Wizard* earns 10 bonus experience for each spell they critically cast this battle.\n- **[Pair of Doubles] Blood Moon**: Increase the Willpower value of each friendly *Wizard* by 1 for the rest of the campaign.\n- **[Quadruple] Lunar Eclipse**: Each friendly *Wizard* immediately learns a new signature spell.",
+                            "typeId": "d47f-1ea2-d87f-a753"
+                          },
+                          {"name": "Level", "$text": "1", "typeId": "02c7-ec87-4a97-e948"}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Condemned Souls",
+                "id": "44a3-7b13-1f36-4a58",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Condemned Souls",
+                    "id": "c575-a3d8-3d18-2bfb",
+                    "hidden": false,
+                    "typeId": "d530-27f7-854e-3a88",
+                    "typeName": "Origin",
+                    "characteristics": [
+                      {"name": "Leader", "$text": "You must recruit an **Executioner** to lead your warband at the start of the campaign.", "typeId": "7d47-e888-6003-11c3"},
+                      {"name": "Stronghold", "$text": "You begin the campaign with the **Abandoned Gaol** stronghold.", "typeId": "c519-23f5-a727-b90e"},
+                      {"name": "Special Rules", "$text": "", "typeId": "d243-483c-36ae-4248"}
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Abandoned Gaol",
+                    "id": "8a9f-61b9-dae7-8159",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [
+                      {"id": "0d85-f034-1cf8-0494-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "0d85-f034-1cf8-0494-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Abandoned Gaol",
+                        "id": "ce14-e0b8-3326-fd58",
+                        "hidden": false,
+                        "typeId": "c917-c2c5-c1ca-25ad",
+                        "typeName": "Stronghold",
+                        "characteristics": [
+                          {"name": "Income", "$text": "3d6x5", "typeId": "9131-8ccf-beb4-cf89"},
+                          {
+                            "name": "Ability",
+                            "$text": "**Death Sentence**: In step 6 of the aftermath sequence, if you lost the battle, you can *sentence* 1 fighter in the enemy warband. Record their name on your warband roster, you can have any number of *sentenced* enemy fighters recorded on your\nwarband roster.\nAdd 1 to hit rolls for melee attacks made by friendly fighters that target a *sentenced* enemy fighter. When a *sentenced* enemy fighter is taken down, they are no longer *sentenced*. Remove their record from your warband roster.",
+                            "typeId": "d47f-1ea2-d87f-a753"
+                          },
+                          {"name": "Level", "$text": "1", "typeId": "02c7-ec87-4a97-e948"}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Forsaken Convent",
+                "id": "34d0-1f22-577a-51bf",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Forsaken Convent",
+                    "id": "c925-8893-1094-35ed",
+                    "hidden": false,
+                    "typeId": "d530-27f7-854e-3a88",
+                    "typeName": "Origin",
+                    "characteristics": [
+                      {"name": "Leader", "$text": "You must recruit a **Banshee Matriarch** to lead your warband at the start of the campaign.", "typeId": "7d47-e888-6003-11c3"},
+                      {"name": "Stronghold", "$text": "You begin the campaign with the **House of Mercy** stronghold.", "typeId": "c519-23f5-a727-b90e"},
+                      {"name": "Special Rules", "$text": "Your warband can recruit 0-2 Banshee Witches.", "typeId": "d243-483c-36ae-4248"}
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "House of Mercy",
+                    "id": "7ece-fa02-3dba-0f2e",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [
+                      {"id": "6d70-83da-abe5-5552-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "6d70-83da-abe5-5552-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "profiles": [
+                      {
+                        "name": "House of Mercy",
+                        "id": "6f0c-79b3-6d27-c498",
+                        "hidden": false,
+                        "typeId": "c917-c2c5-c1ca-25ad",
+                        "typeName": "Stronghold",
+                        "characteristics": [
+                          {"name": "Income", "$text": "3d6x5", "typeId": "9131-8ccf-beb4-cf89"},
+                          {
+                            "name": "Ability",
+                            "$text": "**Wailing Lamentations**: Each time a fighter in this warband is killed, every Banshee in this warband earns 10 additional bonus experience in step 3 of the aftermath sequence.",
+                            "typeId": "d47f-1ea2-d87f-a753"
+                          },
+                          {"name": "Level", "$text": "1", "typeId": "02c7-ec87-4a97-e948"}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Stronghold Upgrades",
+            "id": "0107-5349-01f9-0028",
+            "hidden": false,
+            "sortIndex": 2,
+            "selectionEntries": [
+              {
+                "name": "Oubliette",
+                "id": "6da9-c633-b154-2fb3",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "a6cc-e46f-84c6-563c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "rules": [
+                  {
+                    "name": "The Oubliette's Prisoner",
+                    "id": "003e-3442-566f-a1e6",
+                    "description": "In step 6 of the aftermath sequence, if your warband has fewer than 2 *Brutes*, roll a dice and add the result to an ongoing tally recorded on your warband roster. When the tally reaches 10 or more, the Oubliette's Prisoner clambers free, and you can recruit a Revenant Host to your warband for 0 silver. Once the prisoner clambers free, stop recording the tally.",
+                    "hidden": false
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "The Oubliette's Prisoner Tally",
+                    "id": "7674-4d3d-577c-7d11",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "49af-a3f8-d4ee-11a5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}]
+                  }
+                ]
+              },
+              {
+                "name": "Warden Chambers",
+                "id": "4c1c-cfa8-5edc-f88a",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "0bdc-4e12-1a10-f497", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "rules": [
+                  {
+                    "name": "Wardens",
+                    "id": "9ff1-6e50-7a17-9ab3",
+                    "description": "In step 6 of the aftermath sequence, you can pick 1 friendly Grave-wretch to become a warden. Your warband can have up to 3 wardens at any time.\nWardens have the following profile:\n|Move|Blade|Bow|Armour|Initiative|Willpower|Life|\n|---|---|---|---|---|---|---|\n|5\"|4+|6+|5+|3|3|4|",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Amethyst Lodestone",
+                "id": "bc0b-b34a-d271-249a",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "2f0b-2f18-9e41-6f18", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "rules": [
+                  {
+                    "name": "Anchored Spirit",
+                    "id": "0fe2-04b6-6cac-fd6f",
+                    "description": "In step 2 of the aftermath sequence you can re-roll 1 injury roll made for a friendly fighter.",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Chandlery",
+                "id": "7b16-ccfb-24b5-eba0",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "4185-da7c-2238-dc38", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "rules": [
+                  {
+                    "name": "The Candlemaker's Work",
+                    "id": "2d7c-00ee-87cf-3ee0",
+                    "description": "In step 6 of the aftermath sequence, you receive 1 Mortuary Candle. *Leaders* and *Champions* can be equipped with it. It is a consumable\nitem.",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Ferryman",
+                "id": "a0dc-8ea2-b4ae-a4dd",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "1f04-931a-0f59-0837", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "rules": [{"name": "Waterway Passage", "id": "1b02-14a0-ce85-7e6e", "description": "Each aftermath sequence, you gain 1 **exploration re-roll**.", "hidden": false}]
+              },
+              {
+                "name": "Disenchantment Hall",
+                "id": "0f3b-8f18-e818-a4c4",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "b615-99bf-0541-1534", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "rules": [
+                  {
+                    "name": "Arcane Extraction",
+                    "id": "0996-725b-f713-8f8b",
+                    "description": "Keep a tally on your warband roster of how many Curiosities you sell. In step 6 of the aftermath sequence, if the tally is 5 or more, you can pick 1 of the following items, then reset the tally to 0:\n- 3 Vials of Poison\n- Book of Funeral Rites\n- Writ of Sorcery\n- Ivory Memento Mori",
+                    "hidden": false
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Sold Curiousities Tally",
+                    "id": "9ea1-1731-c804-b543",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "ec53-c003-10d8-3cd4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Executioner",
+        "id": "40a6-7b3f-b874-eb27",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 2,
+        "targetId": "4882-6b5b-76d1-140d",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Banshee Matriach",
+        "id": "02e9-c3fb-71a9-56cf",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 4,
+        "targetId": "d766-68a4-daf7-5fa6",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Banshee Witch",
+        "id": "4c10-9b05-4ecb-bacc",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 6,
+        "targetId": "c1e8-69a1-5970-fa17",
+        "type": "selectionEntry"
+      }
+    ],
+    "selectionEntries": [
+      {
+        "name": "Wraith Lord",
+        "id": "dfad-4b39-f7b4-e671",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 1,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Leader", "id": "9761-23f7-2f4c-2663", "hidden": false, "primary": true, "targetId": "69a7-1a88-d493-5847"},
+          {"name": "Wraith", "id": "ee47-7d8d-08de-dc19", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "4c18-394b-edee-43db", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Fly", "id": "8efd-753e-198b-57d4", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Can be equipped with a Ranged Weapon", "id": "9883-a7e1-e94d-0a65", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"},
+          {"name": "Wraith List", "id": "8fe0-698f-5942-234b", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
+          {"name": "Champion List", "id": "48cf-8035-73d3-9d2c", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 145},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Wargear",
+            "id": "b13c-5b30-613c-324d",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c4d3-2015-9c70-7931",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Skills",
+            "id": "7827-4fca-32f9-8bc1",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eac2-2840-87f7-a4dc",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Campaign Entries", "id": "7f17-aac2-92b6-dbda", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [{"name": "Ethereal", "id": "9421-758c-05d4-6611", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Wraith Lord",
+            "id": "ed4a-3cb8-7246-58b3",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "3", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "4", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "4", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "6", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ],
+        "rules": [{"name": "Immortal Lord", "id": "292f-1df1-5458-72c6", "description": "When this fighter is recruited, pick 2 skills for them.", "hidden": false}]
+      },
+      {
+        "name": "Amethyst High Mage",
+        "id": "ca4c-cd5e-d1a6-bfc3",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Leader", "id": "0778-15df-4291-40e3", "hidden": false, "primary": true, "targetId": "69a7-1a88-d493-5847"},
+          {"name": "Champion List", "id": "8749-737d-5f81-c6fa", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
+          {"name": "Practitioner List", "id": "1ccb-eb65-865c-e5d0", "hidden": false, "primary": false, "targetId": "bb13-4758-b984-e263"},
+          {"name": "Wraith", "id": "fc6f-2b08-8da8-693b", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "0e96-1fd9-53e9-981c", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Wizard", "id": "a801-284c-177b-d9b4", "hidden": false, "primary": false, "targetId": "7a14-b9e5-8753-9d26"},
+          {"name": "Fly", "id": "3556-6c2f-ac14-8924", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 165},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Wargear",
+            "id": "00d0-2343-a462-dcdd",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c4d3-2015-9c70-7931",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Skills",
+            "id": "9666-844b-056d-5908",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eac2-2840-87f7-a4dc",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Lore of the Dark Moon",
+            "id": "b8b9-30e6-1c73-c2b6",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "45b7-9326-1c37-3c19",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Campaign Entries", "id": "5a04-e862-e369-e404", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [{"name": "Ethereal", "id": "5863-e49d-b5e1-fe14", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Amethyst High Mage",
+            "id": "fbe7-7ebe-9ee6-2242",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "4", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "5", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "5", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Master of Dark Magic",
+            "id": "89ed-74bf-0d96-d676",
+            "description": "This fighter knows the **Lore of the Dark Moon**. When they are recruited, pick 2 spells from it to be their signature spells. In addition, at the start of each battle they prepare 1 random spell from it.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Amethyst Mage",
+        "id": "b564-9ed2-28f2-a8c0",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 5,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Champion", "id": "7363-f61c-c694-f6fa", "hidden": false, "primary": true, "targetId": "f44d-d057-3822-ad30"},
+          {"name": "Wraith", "id": "6af8-6a82-5896-d8a1", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "f23a-5fc2-fa19-acf5", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Wizard", "id": "d5a1-4838-60cf-805d", "hidden": false, "primary": false, "targetId": "7a14-b9e5-8753-9d26"},
+          {"name": "Fly", "id": "7f93-09eb-ebbc-b55d", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Champion List", "id": "abcf-f919-59ca-10c0", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
+          {"name": "Practitioner List", "id": "a56d-2619-6dca-b753", "hidden": false, "primary": false, "targetId": "bb13-4758-b984-e263"}
+        ],
+        "constraints": [{"id": "b990-3fa2-5e79-2d32", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 120},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Wargear",
+            "id": "4a46-4c0e-8c6c-e6cf",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c4d3-2015-9c70-7931",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Skills",
+            "id": "382c-7a0d-2764-69d0",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eac2-2840-87f7-a4dc",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Lore of the Dark Moon",
+            "id": "b63f-5eb7-494b-bfc4",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "45b7-9326-1c37-3c19",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Campaign Entries", "id": "9691-15a4-3985-88ac", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [{"name": "Ethereal", "id": "1f25-3792-fcba-cea4", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "b990-3fa2-5e79-2d32",
+            "type": "increment",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "fcec-aab4-a4f6-af38",
+                "childName": "Amethyst Scholars",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Amethyst Mage",
+            "id": "0b50-b509-ea23-0773",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "4", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "4", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "4", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Dark Magic",
+            "id": "3fec-bec5-73d2-9aff",
+            "description": "This fighter knows the **Lore of the Dark Moon**. When they are recruited, pick 1 spell from it to be their signature spell. In addition, at the start of each battle they prepare 1 random spell from it.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Wraith",
+        "id": "5f5d-80f3-bd7c-6fb5",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 8,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Henchman", "id": "d91d-ff4d-6efd-aa0d", "hidden": false, "primary": true, "targetId": "2594-e088-657e-98c8"},
+          {"name": "Wraith", "id": "eb88-73b9-ae02-a63a", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "d43b-ba09-4c9f-80b0", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Fly", "id": "2898-4b7a-746f-a2c2", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Starting Experience 20+d6", "id": "e132-9d9c-0f66-78a9", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"},
+          {"name": "Wraith List", "id": "9fcd-2b81-d352-e4c4", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
+          {"name": "Can be equipped with a Ranged Weapon", "id": "747c-83a3-9eee-22a1", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 70},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Wargear",
+            "id": "9f1d-37a7-fc09-caab",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c4d3-2015-9c70-7931",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Skills",
+            "id": "76c9-ecba-10dc-89ec",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eac2-2840-87f7-a4dc",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Campaign Entries", "id": "9a46-54a3-adf3-fa86", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [{"name": "Ethereal", "id": "5353-cda4-4648-479e", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Wraith",
+            "id": "c0ad-3bc4-890b-6fcd",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "4", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "4", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "3", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "4", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grave Wretch",
+        "id": "e6b3-92fb-f2a9-4df3",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 10,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Henchman", "id": "3a31-2adf-d876-3e51", "hidden": false, "primary": true, "targetId": "2594-e088-657e-98c8"},
+          {"name": "Wraith", "id": "365e-ac9c-93c4-02c5", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "e749-8f72-71fc-6002", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Fly", "id": "8f62-1f79-6ad2-2662", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Wretch List", "id": "db39-6721-8dbd-8cc4", "hidden": false, "primary": false, "targetId": "df24-7b0c-0ce5-a4bd"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 30},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Wargear",
+            "id": "d26b-d0ee-06da-5087",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c4d3-2015-9c70-7931",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Campaign Entries", "id": "1a0a-12de-bc9f-b063", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [{"name": "Ethereal", "id": "ca58-9db7-74be-3458", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"}],
+        "modifiers": [
+          {"affects": "self.entries.0bed-4f34-c3d1-d2dd", "field": "hidden", "type": "set", "value": true},
+          {"affects": "self.entries.1103-3596-3327-433b", "field": "hidden", "type": "set", "value": true}
+        ],
+        "profiles": [
+          {
+            "name": "Grave Wretch",
+            "id": "dda4-e6fe-2cbd-5180",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "5", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "6", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "2", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "2", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "3", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ],
+        "rules": [
+          {"name": "Hollow Existence", "id": "f7e9-369c-69a5-27f7", "description": "This fighter cannot:\n- Earn experience.\n- Make off-hand attacks.", "hidden": false}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Warden",
+            "id": "a5d6-508c-e6c8-e662",
+            "hidden": true,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "4bdd-9439-c2d1-36b9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
+              {"id": "b009-738e-f931-207e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "4c1c-cfa8-5edc-f88a",
+                    "childName": "Warden Chambers",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {"affects": "profiles.Fighter Scroll", "field": "name", "scope": "root-entry", "type": "set", "value": "Warden"},
+              {"field": "name", "scope": "root-entry", "type": "set", "value": "Warden"},
+              {"affects": "profiles.Fighter Scroll", "field": "f3fe-a222-9449-4019", "scope": "root-entry", "type": "decrement", "value": 1},
+              {"affects": "profiles.Fighter Scroll", "field": "f4c3-01af-1566-67e5", "scope": "root-entry", "type": "decrement", "value": 1},
+              {"affects": "profiles.Fighter Scroll", "field": "b562-c0a5-7d5d-39eb", "scope": "root-entry", "type": "increment", "value": 1},
+              {"affects": "profiles.Fighter Scroll", "field": "6512-20c9-bd6f-ace9", "scope": "root-entry", "type": "increment", "value": 1},
+              {"affects": "profiles.Fighter Scroll", "field": "c149-c58e-1146-bf30", "scope": "root-entry", "type": "increment", "value": 1}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Revenant Host",
+        "id": "47fe-809c-ce1a-2972",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 11,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Brute", "id": "db39-8f2a-f7cf-b825", "hidden": false, "primary": true, "targetId": "eea3-65a8-e483-ad71"},
+          {"name": "Wraith", "id": "cbf4-2a23-23f5-a087", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "2cbe-74c2-ea76-c1ce", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Fly", "id": "abb3-6ee0-ec01-8e05", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Starting Experience 20+d6", "id": "2152-5fad-845c-ae21", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 145},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Skills",
+            "id": "ef13-cd46-4c1b-ad10",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eac2-2840-87f7-a4dc",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Campaign Entries", "id": "03bf-c678-2713-222a", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [{"name": "Ethereal", "id": "7b81-bb06-b51a-6964", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Revenant Host",
+            "id": "0cc8-fcaf-167e-a321",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "4", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "3", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "8", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spectral Claws",
+            "id": "ff63-7a69-8f21-ba9c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "b297-31a4-3b3f-b92f-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "b297-31a4-3b3f-b92f-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "infoLinks": [
+              {"name": "Arcane", "id": "9ca2-5bd8-7cb8-b887", "hidden": false, "targetId": "65d2-1de6-0139-3659", "type": "rule"},
+              {"name": "Natural Weapon", "id": "d695-f2ef-2ab2-140f", "hidden": false, "targetId": "ef32-930b-5649-ea01", "type": "rule"},
+              {"name": "Poison", "id": "b02f-7d9b-edb7-6726", "hidden": false, "targetId": "a705-5389-de52-9d30", "type": "rule"}
+            ],
+            "profiles": [
+              {
+                "name": "Spectral Claws",
+                "id": "45a7-d707-658a-b3cb",
+                "hidden": false,
+                "typeId": "f98d-f3e1-8544-adfc",
+                "typeName": "Melee Weapon",
+                "characteristics": [
+                  {"name": "Attacks", "$text": "5", "typeId": "5b07-00a6-1754-048e"},
+                  {"name": "Rend", "$text": "", "typeId": "f48c-351f-2957-da29"},
+                  {"name": "Damage", "$text": "1", "typeId": "f457-d95e-2518-ddad"},
+                  {"name": "Critical Damage", "$text": "d3", "typeId": "0b2a-1a62-9dad-e51f"},
+                  {"name": "Weapon Traits", "$text": "Arcane, Natural Weapon, Poison", "typeId": "2397-722e-6b58-da62"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spectral Horseman",
+        "id": "8bd9-7814-6d3d-be7c",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 12,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Brute", "id": "86c6-0c6d-cc23-e21f", "hidden": false, "primary": true, "targetId": "eea3-65a8-e483-ad71"},
+          {"name": "Wraith", "id": "b274-bc6f-adf4-c23b", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "2459-8d35-63d4-ef0d", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Fly", "id": "e3d7-d65c-9256-f6c0", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Horseman List", "id": "89b9-9852-e970-6ef1", "hidden": false, "primary": false, "targetId": "d491-16d7-7bd6-9e8a"},
+          {"name": "Starting Experience 20+d6", "id": "a178-d946-50d9-eb48", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 130},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Wargear",
+            "id": "d8ff-53ed-fe24-1a5f",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c4d3-2015-9c70-7931",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Skills",
+            "id": "b8bb-5fa5-a0a3-61db",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eac2-2840-87f7-a4dc",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Campaign Entries", "id": "ea48-f10d-fc57-3583", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [
+          {"name": "Ethereal", "id": "713b-adae-d771-d20b", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"},
+          {"name": "Natural Weapon", "id": "afb4-a3d2-0fb0-9c4b", "hidden": false, "targetId": "ef32-930b-5649-ea01", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Spectral Horseman",
+            "id": "73d5-9ebf-678e-757c",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "8", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "4", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "3", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "6", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          },
+          {
+            "name": "Trampling Hooves",
+            "id": "219c-b330-10fe-79eb",
+            "hidden": false,
+            "typeId": "f98d-f3e1-8544-adfc",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "5b07-00a6-1754-048e"},
+              {"name": "Rend", "$text": "", "typeId": "f48c-351f-2957-da29"},
+              {"name": "Damage", "$text": "1", "typeId": "f457-d95e-2518-ddad"},
+              {"name": "Critical Damage", "$text": "d3", "typeId": "0b2a-1a62-9dad-e51f"},
+              {"name": "Weapon Traits", "$text": "Natural Weapon", "typeId": "2397-722e-6b58-da62"}
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Ride Them Down",
+            "id": "3abf-e082-648c-4522",
+            "description": "When this fighter makes a melee attack action, if it charged this activation, it attacks with its Trampling Hooves, in addition to any other weapons.\n|Name|Attacks|Rend|Damage|Critical Damage|Weapon Traits|\n|---|---|---|---|---|:--|\n|Trampling Hooves|2|-|1|d3|Natural Weapon|",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Wraith Champion",
+        "id": "db5d-fda6-09db-93e9",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 7,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Champion", "id": "288a-58ee-9ed5-52f1", "hidden": false, "primary": true, "targetId": "f44d-d057-3822-ad30"},
+          {"name": "Wraith List", "id": "5012-6566-6658-ed43", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
+          {"name": "Champion List", "id": "16fc-4f3d-61c2-9f38", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
+          {"name": "Can be equipped with a Ranged Weapon", "id": "964f-d766-8fc1-8e09", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"},
+          {"name": "Mercenary", "id": "d95b-fc99-112e-d3fe", "hidden": false, "primary": false, "targetId": "2f43-29de-09c4-ec4c"},
+          {"name": "Human", "id": "07cf-1017-f372-c2be", "hidden": false, "primary": false, "targetId": "ff34-5a7f-0dde-1f4b"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 110},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Wargear",
+            "id": "eaec-74d4-7e98-3040",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c4d3-2015-9c70-7931",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Skills",
+            "id": "5cfb-b99b-e80e-dc24",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eac2-2840-87f7-a4dc",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Campaign Entries", "id": "48f8-a2b7-f64b-3676", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [{"name": "Ethereal", "id": "a049-c1a9-1d68-ae37", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Wraith Champion",
+            "id": "4a94-6842-a666-d2b8",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "3", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "3", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "5", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ],
+        "rules": [{"name": "Immortal Champion", "id": "1c1d-5c2c-b673-fd18", "description": "When this fighter is recruited, pick 1 skill for them.", "hidden": false}]
+      },
+      {
+        "name": "Banshee",
+        "id": "d098-6a99-abdf-b427",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 9,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Henchman", "id": "7416-2feb-a433-9a24", "hidden": false, "primary": true, "targetId": "2594-e088-657e-98c8"},
+          {"name": "Wraith", "id": "b070-1edd-6a79-b405", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "5f56-c597-4d3d-c8d2", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Fly", "id": "7f1f-19ac-c7d4-92ab", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Starting Experience 20+d6", "id": "fdaa-7b54-cfb2-cbef", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 90},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Spectral Touch",
+            "id": "742b-cb96-d75d-7139",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "618f-9781-1762-d08f",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "bb53-4cfc-49e2-f430-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "bb53-4cfc-49e2-f430-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Skills",
+            "id": "82fc-3999-9175-f3e7",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eac2-2840-87f7-a4dc",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Campaign Entries", "id": "43e2-4577-0654-cb73", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [
+          {"name": "Ethereal", "id": "9365-6078-2b88-1432", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"},
+          {"name": "Banshee Scream [Action]", "id": "1d53-0521-679a-38ec", "hidden": false, "targetId": "5eb0-b2ce-2892-3506", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Banshee",
+            "id": "5e37-4e03-4ecd-34c4",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "4", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "3", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "4", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedRules": [
+      {
+        "name": "Ethereal",
+        "id": "da24-2963-c3d7-4a30",
+        "description": "Ignore the Rend value for attacks that target this fighter unless the weapon has the *Arcane* weapon trait.",
+        "hidden": false
+      },
+      {
+        "name": "Banshee Scream [Action]",
+        "id": "5eb0-b2ce-2892-3506",
+        "description": "The closest visible enemy fighter within 9\" is the target. Roll a dice for this fighter and add its Willpower value to the result. The commanding player of the target does the same for their fighter. If the result for this fighter is equal or higher than the result for the target, the target suffers d3 damage.",
+        "hidden": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Executioner's Axe",
+        "id": "1514-6ab3-ccdc-27e3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [
+          {"name": "Two-handed Melee Weapon", "id": "f8c0-b9bb-61ad-a78f", "hidden": false, "primary": false, "targetId": "439f-4735-b903-3387"},
+          {"name": "Two-handed", "id": "7b1c-1ad8-9883-ec86", "hidden": false, "primary": false, "targetId": "2094-af30-3edb-cda3"},
+          {"name": "Melee Weapon/Held Item", "id": "7566-d189-0a1e-6b39", "hidden": false, "primary": false, "targetId": "6747-f5ba-107f-75f6"}
+        ],
+        "infoLinks": [
+          {"name": "Two-handed", "id": "e61a-cc22-e820-88ad", "hidden": false, "targetId": "8c44-e613-612e-a3c5", "type": "rule"},
+          {"name": "Unwieldy", "id": "409a-1d8e-c179-adb5", "hidden": false, "targetId": "f067-7526-0e8a-79d5", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Executioner's Axe",
+            "id": "e2c1-6e2c-85b5-c541",
+            "hidden": false,
+            "typeId": "f98d-f3e1-8544-adfc",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "5b07-00a6-1754-048e"},
+              {"name": "Rend", "$text": "-2", "typeId": "f48c-351f-2957-da29"},
+              {"name": "Damage", "$text": "2", "typeId": "f457-d95e-2518-ddad"},
+              {"name": "Critical Damage", "$text": "d3+2", "typeId": "0b2a-1a62-9dad-e51f"},
+              {"name": "Weapon Traits", "$text": "Two-handed, Unwieldy", "typeId": "2397-722e-6b58-da62"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Executioner",
+        "id": "4882-6b5b-76d1-140d",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Leader", "id": "51f8-65f4-45f3-98bc", "hidden": false, "primary": true, "targetId": "69a7-1a88-d493-5847"},
+          {"name": "Mercenary", "id": "43f7-985e-ec31-a30a", "hidden": false, "primary": false, "targetId": "2f43-29de-09c4-ec4c"},
+          {"name": "Human", "id": "22a9-1242-e111-cb88", "hidden": false, "primary": false, "targetId": "ff34-5a7f-0dde-1f4b"},
+          {"name": "Witch Hunter", "id": "a61a-4f40-fefe-f9ad", "hidden": false, "primary": false, "targetId": "370a-c285-e09a-c5c0"},
+          {"name": "Can be equipped with a Ranged Weapon", "id": "00fe-857b-6aba-46f1", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"},
+          {"name": "Wraith List", "id": "f88a-5143-bf13-6519", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
+          {"name": "Champion List", "id": "2c7c-aad0-0b3a-bee9", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 165},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Wargear",
+            "id": "258d-b800-99a8-d734",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c4d3-2015-9c70-7931",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Skills",
+            "id": "c26e-2306-c978-4c80",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eac2-2840-87f7-a4dc",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Campaign Entries",
+            "id": "ba05-6b54-37f0-dc9b",
+            "hidden": false,
+            "import": true,
+            "targetId": "cf00-8410-fa92-bc1e",
+            "type": "selectionEntryGroup",
+            "infoLinks": [{"name": "Ethereal", "id": "2711-95ed-6962-4478", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"}],
+            "rules": [{"name": "Immortal Champion", "id": "82d7-901c-dada-a1fd", "description": "When this fighter is recruited, pick 1 skill for them.", "hidden": false}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Executioner",
+            "id": "720c-ab9c-4ccb-f3a8",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "3", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "3", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "6", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Banshee Matriach",
+        "id": "d766-68a4-daf7-5fa6",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Leader", "id": "6b9b-7ce3-b0ed-d84e", "hidden": false, "primary": true, "targetId": "69a7-1a88-d493-5847"},
+          {"name": "Wraith", "id": "ca81-78b4-ad08-8204", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "6ac3-61fc-940e-28ae", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Wizard", "id": "e0ff-e2ae-156b-d005", "hidden": false, "primary": false, "targetId": "7a14-b9e5-8753-9d26"},
+          {"name": "Fly", "id": "6fc2-1284-2a13-dda8", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Champion List", "id": "79f8-4f74-0794-e81d", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
+          {"name": "Practitioner List", "id": "6456-45ca-71cd-3df8", "hidden": false, "primary": false, "targetId": "bb13-4758-b984-e263"}
+        ],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 185},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Wargear",
+            "id": "4cde-e2ba-73f5-f26c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c4d3-2015-9c70-7931",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Skills",
+            "id": "0670-d032-599c-6898",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eac2-2840-87f7-a4dc",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Campaign Entries", "id": "6ea7-5d07-512c-65d2", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
+          {
+            "name": "Lore of the Pale Moon",
+            "id": "a947-f748-dc86-458e",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "986d-fd9d-8b1b-46ed",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Ethereal", "id": "ba23-adf4-617d-5976", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"},
+          {"name": "Banshee Scream [Action]", "id": "e3e9-db21-b69c-93a5", "hidden": false, "targetId": "5eb0-b2ce-2892-3506", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Banshee Matriach",
+            "id": "3e87-8b32-01de-895b",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "4", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "5", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "6", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Master of Pale Magic",
+            "id": "5e47-7b2d-7a48-a8da",
+            "description": "This fighter knows the **Lore of the Pale Moon**. When they are recruited, pick 2 spells from it to be their signature spells. In addition, at the start of each battle they prepare 1 random spell from it.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Spectral Touch",
+        "id": "618f-9781-1762-d08f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {"name": "Arcane", "id": "fc40-c775-d27e-3ad9", "hidden": false, "targetId": "65d2-1de6-0139-3659", "type": "rule"},
+          {"name": "Natural Weapon", "id": "b53d-e4be-1efe-bffb", "hidden": false, "targetId": "ef32-930b-5649-ea01", "type": "rule"},
+          {"name": "Poison", "id": "60cd-ca17-5eab-9e3e", "hidden": false, "targetId": "a705-5389-de52-9d30", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Spectral Touch",
+            "id": "7605-fb10-2cde-1803",
+            "hidden": false,
+            "typeId": "f98d-f3e1-8544-adfc",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "5b07-00a6-1754-048e"},
+              {"name": "Rend", "$text": "", "typeId": "f48c-351f-2957-da29"},
+              {"name": "Damage", "$text": "1", "typeId": "f457-d95e-2518-ddad"},
+              {"name": "Critical Damage", "$text": "d3", "typeId": "0b2a-1a62-9dad-e51f"},
+              {"name": "Weapon Traits", "$text": "Arcane, Natural Weapon, Poison", "typeId": "2397-722e-6b58-da62"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Banshee Witch",
+        "id": "c1e8-69a1-5970-fa17",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Champion", "id": "12a3-d51e-31b8-3551", "hidden": false, "primary": true, "targetId": "f44d-d057-3822-ad30"},
+          {"name": "Champion List", "id": "0fd4-a08b-5c14-e7d9", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
+          {"name": "Practitioner List", "id": "151c-182c-7702-0144", "hidden": false, "primary": false, "targetId": "bb13-4758-b984-e263"},
+          {"name": "Wraith", "id": "8bca-60d7-cd79-94ce", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "95d2-7d72-343b-f63a", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Wizard", "id": "24b0-1324-f7ab-fb78", "hidden": false, "primary": false, "targetId": "7a14-b9e5-8753-9d26"},
+          {"name": "Fly", "id": "a3c5-403d-abf8-ed76", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"}
+        ],
+        "constraints": [{"id": "af70-40b1-5fea-b92d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 145},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "entryLinks": [
+          {
+            "name": "Wargear",
+            "id": "986c-775e-2e8c-4391",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c4d3-2015-9c70-7931",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Skills",
+            "id": "53e4-2b2e-43de-db44",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eac2-2840-87f7-a4dc",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Lore of the Pale Moon",
+            "id": "5b67-2e72-dbe6-f67f",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "986d-fd9d-8b1b-46ed",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Campaign Entries", "id": "acc3-2de1-372b-4166", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
+        ],
+        "infoLinks": [
+          {"name": "Ethereal", "id": "5037-60a5-e12e-e932", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"},
+          {"name": "Banshee Scream [Action]", "id": "596a-2ab8-c288-469f", "hidden": false, "targetId": "5eb0-b2ce-2892-3506", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "af70-40b1-5fea-b92d",
+            "type": "increment",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "34d0-1f22-577a-51bf",
+                "childName": "Forsaken Convent",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Banshee Witch",
+            "id": "f799-0aea-98c0-2cc0",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "3", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "4", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "5", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Pale Magic",
+            "id": "92de-dd21-1765-53c5",
+            "description": "This fighter knows the **Lore of the Pale Moon**. When they are recruited, pick 1 spell from it to be their signature spell. In addition, at the start of each battle they prepare 1 random spell from it.",
+            "hidden": false
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "name": "Wargear",
+        "id": "c4d3-2015-9c70-7931",
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Ranged Weapons",
+            "id": "ec44-7d7b-8433-4cb6",
+            "collapsible": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "de2d-dfeb-54db-6c3e",
+            "type": "selectionEntryGroup",
+            "constraints": [{"id": "2856-03de-d31a-f565", "field": "selections", "scope": "self", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "Non-held Items",
+            "id": "0521-8092-17c5-0437",
+            "collapsible": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "05bf-b60e-f162-e6d3",
+            "type": "selectionEntryGroup",
+            "constraints": [{"id": "afd9-bf08-4c65-30ba", "field": "selections", "scope": "self", "shared": true, "type": "max", "value": 2}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "1st Hand",
+            "id": "181b-2ab6-44ad-c368",
+            "collapsible": true,
+            "defaultSelectionEntryId": "9f63-e349-a836-c3cc",
+            "hidden": false,
+            "sortIndex": 1,
+            "constraints": [{"id": "b98f-9027-bb26-6f80", "field": "selections", "scope": "self", "shared": true, "type": "max", "value": 1}],
+            "entryLinks": [
+              {
+                "name": "Unarmed Strike",
+                "id": "9f63-e349-a836-c3cc",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "97e9-6b13-7c7a-ec1d",
+                "type": "selectionEntry",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "d766-68a4-daf7-5fa6",
+                            "childName": "Banshee Matriach",
+                            "field": "selections",
+                            "scope": "root-entry",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {"childId": "c1e8-69a1-5970-fa17", "childName": "Banshee Witch", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Two-handed Melee Weapons",
+                "id": "6e78-bc77-19d8-fdc2",
+                "hidden": false,
+                "import": true,
+                "targetId": "7eef-6e2b-66fa-4e5d",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "One-handed Melee Weapons and Held Items",
+                "id": "aa77-79f1-c868-7d86",
+                "hidden": false,
+                "import": true,
+                "targetId": "838b-e44d-1ee8-0fa4",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "4882-6b5b-76d1-140d", "childName": "Executioner", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "2nd Hand",
+            "id": "b1f9-5f42-69e1-541c",
+            "collapsible": true,
+            "hidden": false,
+            "sortIndex": 2,
+            "constraints": [{"id": "562b-7876-ccc0-52c7", "field": "selections", "scope": "self", "shared": true, "type": "max", "value": 1}],
+            "entryLinks": [
+              {
+                "name": "One-handed Melee Weapons and Held Items",
+                "id": "7e7a-90b9-9c48-a770",
+                "hidden": false,
+                "import": true,
+                "targetId": "838b-e44d-1ee8-0fa4",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "d766-68a4-daf7-5fa6",
+                        "childName": "Banshee Matriach",
+                        "field": "selections",
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {"childId": "c1e8-69a1-5970-fa17", "childName": "Banshee Witch", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "1st Hand",
+            "id": "08c1-47d7-c791-8ff0",
+            "hidden": true,
+            "sortIndex": 1,
+            "entryLinks": [
+              {
+                "name": "Executioner's Axe",
+                "id": "3166-53e6-5bdf-1c68",
+                "hidden": false,
+                "import": true,
+                "targetId": "1514-6ab3-ccdc-27e3",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "3230-df97-a764-12a4-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                  {"id": "3230-df97-a764-12a4-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}
+                ],
+                "modifiers": [
+                  {
+                    "field": "3230-df97-a764-12a4-min",
+                    "type": "set",
+                    "value": 1,
+                    "conditions": [{"childId": "4882-6b5b-76d1-140d", "childName": "Executioner", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+                  },
+                  {
+                    "field": "3230-df97-a764-12a4-max",
+                    "type": "set",
+                    "value": 1,
+                    "conditions": [{"childId": "4882-6b5b-76d1-140d", "childName": "Executioner", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [{"childId": "4882-6b5b-76d1-140d", "childName": "Executioner", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "2nd Hand",
+            "id": "c424-2fb9-6ef6-8709",
+            "hidden": true,
+            "sortIndex": 2,
+            "entryLinks": [
+              {
+                "name": "Spectral Touch",
+                "id": "d934-9968-c610-d893",
+                "hidden": false,
+                "import": true,
+                "targetId": "618f-9781-1762-d08f",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "8f29-d421-3761-0ed8-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                  {"id": "8f29-d421-3761-0ed8-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}
+                ],
+                "modifiers": [
+                  {
+                    "field": "8f29-d421-3761-0ed8-min",
+                    "type": "set",
+                    "value": 1,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "d766-68a4-daf7-5fa6",
+                            "childName": "Banshee Matriach",
+                            "field": "selections",
+                            "scope": "root-entry",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {"childId": "c1e8-69a1-5970-fa17", "childName": "Banshee Witch", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "field": "8f29-d421-3761-0ed8-max",
+                    "type": "set",
+                    "value": 1,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "d766-68a4-daf7-5fa6",
+                            "childName": "Banshee Matriach",
+                            "field": "selections",
+                            "scope": "root-entry",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {"childId": "c1e8-69a1-5970-fa17", "childName": "Banshee Witch", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "d766-68a4-daf7-5fa6",
+                        "childName": "Banshee Matriach",
+                        "field": "selections",
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {"childId": "c1e8-69a1-5970-fa17", "childName": "Banshee Witch", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "One-handed Melee Weapons and Held Items",
+        "id": "838b-e44d-1ee8-0fa4",
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Axe",
+            "id": "ff87-585e-13e9-169d",
+            "hidden": true,
+            "import": true,
+            "targetId": "a9e8-d8ce-5473-38bd",
+            "type": "selectionEntry",
+            "categoryLinks": [
+              {"name": "Wraith List", "id": "2af1-b0bf-1c82-687d", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
+              {"name": "Wretch List", "id": "dcd8-22ff-e6ef-bebc", "hidden": false, "primary": false, "targetId": "df24-7b0c-0ce5-a4bd"}
+            ]
+          },
+          {
+            "name": "Club/Mace/Hammer",
+            "id": "e9ac-18ee-4fa4-537b",
+            "hidden": true,
+            "import": true,
+            "targetId": "9715-66bd-8690-4ca7",
+            "type": "selectionEntry",
+            "categoryLinks": [
+              {"name": "Wretch List", "id": "909e-653f-869d-3ca1", "hidden": false, "primary": false, "targetId": "df24-7b0c-0ce5-a4bd"},
+              {"name": "Wraith List", "id": "e452-5955-0dd4-1648", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"}
+            ]
+          },
+          {
+            "name": "Dagger",
+            "id": "4e01-4e17-43b1-a78f",
+            "hidden": true,
+            "import": true,
+            "targetId": "8c84-835f-e961-5eb1",
+            "type": "selectionEntry",
+            "categoryLinks": [
+              {"name": "Wraith List", "id": "0a23-6c62-89d0-ef3f", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
+              {"name": "Wretch List", "id": "8fd6-d112-bfc2-8b7b", "hidden": false, "primary": false, "targetId": "df24-7b0c-0ce5-a4bd"}
+            ]
+          },
+          {
+            "name": "Flail",
+            "id": "52b6-5f92-be2d-90e5",
+            "hidden": true,
+            "import": true,
+            "targetId": "401f-d006-7952-03af",
+            "type": "selectionEntry",
+            "categoryLinks": [
+              {"name": "Wraith List", "id": "cf14-ce02-4120-0f13", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
+              {"name": "Wretch List", "id": "c83d-f402-8988-4c9f", "hidden": false, "primary": false, "targetId": "df24-7b0c-0ce5-a4bd"}
+            ]
+          },
+          {
+            "name": "Spear",
+            "id": "24b7-5b5a-de6b-0b55",
+            "hidden": true,
+            "import": true,
+            "targetId": "c61f-55b8-59d8-24bd",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Wraith List", "id": "cd37-24f2-9a60-f8b0", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"}]
+          },
+          {
+            "name": "Sword",
+            "id": "d481-187d-682c-f77f",
+            "hidden": true,
+            "import": true,
+            "targetId": "8f51-1154-e31d-ca39",
+            "type": "selectionEntry",
+            "categoryLinks": [
+              {"name": "Wraith List", "id": "419b-e315-28c3-f807", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
+              {"name": "Wretch List", "id": "79ee-6458-74c6-461b", "hidden": false, "primary": false, "targetId": "df24-7b0c-0ce5-a4bd"}
+            ]
+          },
+          {
+            "name": "Relic One-handed Melee Weapons and Held Items",
+            "id": "e460-a9ff-51d3-0a5f",
+            "hidden": false,
+            "import": true,
+            "targetId": "6c26-ab9d-ecd3-b052",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Arcane Staff",
+            "id": "cdc0-5426-87f5-c521",
+            "hidden": true,
+            "import": true,
+            "targetId": "b011-e9e0-70a4-759c",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Practitioner List", "id": "8475-d4d1-7183-7a96", "hidden": false, "primary": false, "targetId": "bb13-4758-b984-e263"}]
+          },
+          {
+            "name": "Ensorcelled Weapon",
+            "id": "1589-2e95-779d-8ecf",
+            "hidden": true,
+            "import": true,
+            "targetId": "6f39-0474-ee95-8962",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Practitioner List", "id": "2763-9290-a23a-5a1d", "hidden": false, "primary": false, "targetId": "bb13-4758-b984-e263"}]
+          },
+          {
+            "name": "Spectral Banner",
+            "id": "af57-1b53-7a76-6a50",
+            "hidden": true,
+            "import": true,
+            "targetId": "2c67-1045-9eff-798a",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Wraith List", "id": "f1d5-20db-8741-23b7", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"}],
+            "constraints": [{"id": "f061-228b-b97c-aaa8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "Cursed Candelabra",
+            "id": "3665-1c48-710f-b9ec",
+            "hidden": true,
+            "import": true,
+            "targetId": "60b9-412d-333c-61cc",
+            "type": "selectionEntry",
+            "categoryLinks": [
+              {"name": "Wretch List", "id": "7090-4f8b-aae5-5b88", "hidden": false, "primary": false, "targetId": "df24-7b0c-0ce5-a4bd"},
+              {"name": "Champion List", "id": "588c-d162-7da1-1a23", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"}
+            ],
+            "constraints": [{"id": "7b71-34f9-b0cc-a956", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "Twilight Lantern",
+            "id": "e738-b276-b897-468a",
+            "hidden": true,
+            "import": true,
+            "targetId": "4195-c7e6-8d3d-9d38",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Champion List", "id": "f1d4-5d96-2e0b-8094", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"}]
+          },
+          {"name": "Filters", "id": "c7ae-2cd4-18b6-8e92", "hidden": false, "import": true, "targetId": "634b-a002-c8c3-19fe", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Two-handed Melee Weapons",
+        "id": "7eef-6e2b-66fa-4e5d",
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Great Club/Warhammer",
+            "id": "d875-df7c-de62-c145",
+            "hidden": true,
+            "import": true,
+            "targetId": "bb1e-5781-c695-f204",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Wraith List", "id": "3e0a-da0b-4fc7-b101", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"}]
+          },
+          {
+            "name": "Heavy Axe",
+            "id": "b49a-7d45-e27a-7160",
+            "hidden": true,
+            "import": true,
+            "targetId": "4902-330b-b2c9-c777",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Wraith List", "id": "5117-9515-2b90-e0f7", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"}]
+          },
+          {
+            "name": "Heavy Flail",
+            "id": "2d33-357c-019b-3217",
+            "hidden": true,
+            "import": true,
+            "targetId": "8487-2e59-573d-abdc",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Wraith List", "id": "9673-67da-891e-b4a8", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"}]
+          },
+          {
+            "name": "Scythe",
+            "id": "87e2-2489-a44d-904f",
+            "hidden": true,
+            "import": true,
+            "targetId": "1eec-6d4b-b267-2887",
+            "type": "selectionEntry",
+            "categoryLinks": [
+              {"name": "Wraith List", "id": "1599-cfee-96d8-b5ea", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
+              {"name": "Horseman List", "id": "7d6a-5736-8680-61c5", "hidden": false, "primary": false, "targetId": "d491-16d7-7bd6-9e8a"}
+            ]
+          },
+          {
+            "name": "Zweihander",
+            "id": "142e-0d22-6373-6d8a",
+            "hidden": true,
+            "import": true,
+            "targetId": "e8f4-c949-5622-ddf7",
+            "type": "selectionEntry",
+            "categoryLinks": [
+              {"name": "Wraith List", "id": "ebb0-b621-c89a-fa9b", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
+              {"name": "Horseman List", "id": "8c18-f193-4f26-fef4", "hidden": false, "primary": false, "targetId": "d491-16d7-7bd6-9e8a"}
+            ]
+          },
+          {
+            "name": "Relic Two-handed Melee Weapons",
+            "id": "bdab-a47f-30ba-ea0b",
+            "hidden": false,
+            "import": true,
+            "targetId": "e786-2ecc-b278-e346",
+            "type": "selectionEntryGroup"
+          },
+          {"name": "Filters", "id": "1526-f004-0a22-178b", "hidden": false, "import": true, "targetId": "634b-a002-c8c3-19fe", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Ranged Weapons",
+        "id": "de2d-dfeb-54db-6c3e",
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Cursed Crossbow",
+            "id": "4976-0ac8-81f1-d597",
+            "hidden": true,
+            "import": true,
+            "targetId": "6701-fd6b-ef50-9fa9",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Wraith List", "id": "4b80-00d0-47b1-1719", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"}],
+            "constraints": [{"id": "1cdf-b443-214c-67b9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 5}]
+          },
+          {"name": "Relic Ranged Weapons", "id": "afad-8d41-2303-5405", "hidden": false, "import": true, "targetId": "41af-0e9e-7efa-be27", "type": "selectionEntryGroup"},
+          {"name": "Filters", "id": "30b0-dc01-a1d0-748c", "hidden": false, "import": true, "targetId": "634b-a002-c8c3-19fe", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Non-held Items",
+        "id": "05bf-b60e-f162-e6d3",
+        "hidden": false,
+        "entryLinks": [
+          {"name": "Relic Non-held Items", "id": "0ad6-e3f0-2c42-1e1a", "hidden": false, "import": true, "targetId": "a2ba-f7ca-1cb2-162e", "type": "selectionEntryGroup"},
+          {
+            "name": "Dark Hourglass",
+            "id": "c395-44ac-823e-cfae",
+            "hidden": true,
+            "import": true,
+            "targetId": "69dd-c341-9787-603c",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Champion List", "id": "9d84-f403-f329-2090", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"}],
+            "constraints": [{"id": "525e-ce17-3844-fdd6", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "Ensorcelled Bell",
+            "id": "8c5f-0586-21f0-f345",
+            "hidden": true,
+            "import": true,
+            "targetId": "0735-bd4e-fa0e-6795",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Champion List", "id": "79cf-5854-ba4a-dd65", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"}],
+            "constraints": [{"id": "6c89-6850-7475-9de6", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "Grimoire",
+            "id": "9209-feb6-08a3-bf40",
+            "hidden": true,
+            "import": true,
+            "targetId": "9b52-9a77-ac04-3645",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Champion List", "id": "f50d-628e-fd43-bc0d", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"}],
+            "constraints": [{"id": "d8fb-df48-dcb2-f0af", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "Warding Wisps",
+            "id": "9af9-33db-8b3d-f679",
+            "hidden": true,
+            "import": true,
+            "targetId": "583e-8086-f59f-248d",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Champion List", "id": "4b06-0e57-a5f8-cb8a", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"}]
+          },
+          {"name": "Filters", "id": "751e-934f-d97d-6578", "hidden": false, "import": true, "targetId": "634b-a002-c8c3-19fe", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Filters",
+        "id": "634b-a002-c8c3-19fe",
+        "hidden": false,
+        "modifiers": [
+          {
+            "affects": "entries.1fe0-6cf4-5223-4ead",
+            "field": "hidden",
+            "scope": "parent",
+            "type": "set",
+            "value": false,
+            "conditions": [{"childId": "1fe0-6cf4-5223-4ead", "childName": "Main List", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {
+            "affects": "entries.df24-7b0c-0ce5-a4bd",
+            "field": "hidden",
+            "scope": "parent",
+            "type": "set",
+            "value": false,
+            "conditions": [{"childId": "df24-7b0c-0ce5-a4bd", "childName": "Wretch List", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {
+            "affects": "entries.d491-16d7-7bd6-9e8a",
+            "field": "hidden",
+            "scope": "parent",
+            "type": "set",
+            "value": false,
+            "conditions": [
+              {"childId": "d491-16d7-7bd6-9e8a", "childName": "Horseman List", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}
+            ]
+          },
+          {
+            "affects": "entries.394e-bedc-698f-5fa7",
+            "field": "hidden",
+            "scope": "parent",
+            "type": "set",
+            "value": false,
+            "conditions": [
+              {"childId": "394e-bedc-698f-5fa7", "childName": "Champion List", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}
+            ]
+          },
+          {
+            "affects": "entries.bb13-4758-b984-e263",
+            "field": "hidden",
+            "scope": "parent",
+            "type": "set",
+            "value": false,
+            "conditions": [
+              {
+                "childId": "bb13-4758-b984-e263",
+                "childName": "Practitioner List",
+                "field": "selections",
+                "scope": "root-entry",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skills",
+        "id": "eac2-2840-87f7-a4dc",
+        "hidden": false,
+        "constraints": [{"id": "d23a-4aeb-5d17-192c", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Mighty Apperations",
+            "id": "602c-05d4-ea88-3bd1",
+            "hidden": true,
+            "import": true,
+            "targetId": "03de-173a-5507-42d7",
+            "type": "selectionEntryGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {"childId": "f44d-d057-3822-ad30", "childName": "Champion", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "69a7-1a88-d493-5847", "childName": "Leader", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}
+                        ]
+                      }
+                    ],
+                    "conditions": [{"childId": "789f-c50d-0f39-81bf", "childName": "Wraith", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Gifts Beyond the Grave",
+            "id": "d1f6-38e1-ec59-45c4",
+            "hidden": true,
+            "import": true,
+            "targetId": "75a2-8502-9811-5988",
+            "type": "selectionEntryGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [{"childId": "789f-c50d-0f39-81bf", "childName": "Wraith", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
+          },
+          {"name": "Veteran Skills", "id": "03fb-f801-50e3-4cf3", "hidden": false, "import": true, "targetId": "d23f-4752-4e2a-bfc6", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Mighty Apperations",
+        "id": "03de-173a-5507-42d7",
+        "collapsible": true,
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "Phantom Strike",
+            "id": "d3d9-45be-6a81-cd59",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "rules": [
+              {
+                "name": "Phantom Strike",
+                "id": "b9e1-b3cb-21a1-a17b",
+                "description": "Once per battle, while this fighter is making melee attacks, after making the attack rolls, you can pick 1 of their critical hits. That critical hit cannot be parried.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Shepherd the Lost",
+            "id": "7f3d-acce-5e8f-1a0b",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "rules": [
+              {
+                "name": "Shepherd the Lost",
+                "id": "59b5-b143-551c-6008",
+                "description": "Once per battle, if this fighter is not engaged, this fighter can use the following bonus action:\n**Shepherd the Lost [Bonus Action]**: Make a willpower test for this fighter. If passed, pick a friendly *Henchman* fighter that is taken down. Set up that friendly fighter within 1\" of this fighter, not engaged in melee. That fighter is healed d3 life.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Feed on Pain",
+            "id": "ebb3-ff16-89ea-033f",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "rules": [
+              {
+                "name": "Feed on Pain",
+                "id": "cdca-1cda-187a-a85d",
+                "description": "Each time another fighter is taken down within 6\" of this fighter, this fighter can heal 1 life point.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Ghastly Visage",
+            "id": "bcf9-1899-d7ab-2f0a",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "rules": [
+              {
+                "name": "Ghastly Visage",
+                "id": "f458-fa05-a4ef-7239",
+                "description": "This fighter causes *fear*. Enemy fighters that start their activation engaged in melee with a fighter that causes fear must pass a Willpower test. If they fail, their activation immediately ends.\nEnemy fighters that also cause fear can ignore this rule.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Impervious to Steel",
+            "id": "bb23-28ae-f304-4394",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "modifiers": [{"affects": "profiles.Fighter Scroll", "field": "f4c3-01af-1566-67e5", "scope": "root-entry", "type": "set", "value": "4"}],
+            "rules": [{"name": "Impervious to Steel", "id": "2aea-60cd-a494-f63d", "description": "This fighter has an Armour value of 4+.", "hidden": false}]
+          },
+          {
+            "name": "Lead the Procession",
+            "id": "5304-390a-eecf-d003",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "rules": [
+              {
+                "name": "Lead the Procession",
+                "id": "25a9-2c08-3e18-e341",
+                "description": "You can re-roll run rolls made for this fighter and for friendly *Henchman* while they are within 12\" of this fighter.",
+                "hidden": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gifts Beyond the Grave",
+        "id": "75a2-8502-9811-5988",
+        "collapsible": true,
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "Lingering Essence",
+            "id": "4ec7-1268-848b-f917",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "rules": [
+              {
+                "name": "Lingering Essence",
+                "id": "f7cc-1016-ff5b-a2d1",
+                "description": "Each time this fighter activates, if it has suffered any damage, roll a dice. On a 4+, they heal 1 life point.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Rise from Below",
+            "id": "1588-f1fc-f884-3f29",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "rules": [
+              {
+                "name": "Rise from Below",
+                "id": "106d-32bb-141e-85a0",
+                "description": "When making a reinforcement roll for this fighter, they automatically Outflank (do not roll a dice). In addition, you can set them up anywhere on the battlefield floor, more than 6\" away from all enemy fighters.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Reaper",
+            "id": "556c-70d4-f8eb-99c7",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "modifiers": [
+              {"affects": "self.entries.1eec-6d4b-b267-2887.profiles.Melee Weapon", "field": "5b07-00a6-1754-048e", "scope": "root-entry", "type": "increment", "value": 1},
+              {"affects": "self.entries.6f39-0474-ee95-8962.profiles.Melee Weapon", "field": "5b07-00a6-1754-048e", "scope": "root-entry", "type": "increment", "value": 1}
+            ],
+            "rules": [
+              {
+                "name": "Reaper",
+                "id": "a346-d312-5ef4-4e47",
+                "description": "If this fighter is equipped with a Scythe or an Ensorcelled Scythe, add 1 to its Attacks value.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Fade from Existence",
+            "id": "ea74-ed6d-7899-8b79",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "rules": [
+              {
+                "name": "Fade from Existence",
+                "id": "f7e8-dcde-a1a8-f692",
+                "description": "Once per battle, this fighter can use the following bonus action:\n**Fade from Existence [Bonus Action]**: This fighter's activation ends. Mark their location with a token and remove them from the battlefield. At the start of the next round, set them up on the battlefield, in their previous location or as close to it as possible.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Spectral Guardian",
+            "id": "acb9-cdd2-d325-b997",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "69a7-1a88-d493-5847", "childName": "Leader", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ],
+            "rules": [
+              {
+                "name": "Spectral Guardian",
+                "id": "cb47-35e9-c4d0-ce3c",
+                "description": "This skill cannot be picked for a *Leader*.\nAdd 1 to the Attacks value of this fighter's melee weapons while they are within 3\" of your warband's Leader.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Incorporeal",
+            "id": "2fd2-0b33-3ec1-e2fe",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "rules": [
+              {
+                "name": "Incorporeal",
+                "id": "9d2d-9a5a-fe8a-4a9a",
+                "description": "This fighter can move through terrain features as if they were not there. It cannot end its move in a terrain feature.",
+                "hidden": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
