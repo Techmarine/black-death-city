@@ -15,7 +15,8 @@
       {"name": "Ogre List", "id": "368c-4513-dd81-71c4", "hidden": true},
       {"name": "Wizard List", "id": "3e88-5bc3-8d88-64ba", "hidden": true},
       {"name": "Main List", "id": "981a-4b36-e453-513e", "hidden": true},
-      {"name": "Champion List", "id": "362d-9d5f-822e-e655", "hidden": true}
+      {"name": "Champion List", "id": "362d-9d5f-822e-e655", "hidden": true},
+      {"name": "Mercenary", "id": "2f43-29de-09c4-ec4c", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Noble", "id": "b8fa-4dff-f1f3-b198", "hidden": false, "import": true, "sortIndex": 2, "targetId": "880f-776b-65f5-2023", "type": "selectionEntry"},
@@ -82,7 +83,7 @@
                           {"name": "Income", "$text": "3d6x5", "typeId": "9131-8ccf-beb4-cf89"},
                           {
                             "name": "Ability",
-                            "$text": "**Vintage Wines**: When this holding is first added to a warband roster, it has 2d6 bottles of **vintage wine**. Make a note on your warband roster.\nEach time you collect income from this holding, after rolling the dice, you can choose to sell a bottle of vintage wine. If you do so, reduce the count by 1 and re-roll the dice. You must accept the second result.\n**Add to the Collection**: Each time your warband *ransacks* a holding, roll a dice. On a 4+ they find d3 bottles of vintage wine.",
+                            "$text": "**Vintage Wines**: When this holding is first added to a warband roster, it has 2d6 bottles of **vintage wine**. Make a note on your warband roster.\nEach time you collect income from this holding, after rolling the dice, you can choose to sell 1 bottle of vintage wine. If you do so, reduce the count by 1 and re-roll the dice. You must accept the second result.\n**Add to the Collection**: Each time your warband *ransacks* a holding, roll a dice. On a 4+ they find d3 bottles of vintage wine.",
                             "typeId": "d47f-1ea2-d87f-a753"
                           },
                           {"name": "Level", "$text": "1", "typeId": "02c7-ec87-4a97-e948"}
@@ -302,10 +303,20 @@
                 "constraints": [{"id": "8bb2-5388-d583-d46a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "rules": [
                   {
-                    "name": "Raised Canine",
+                    "name": "Raised Canines",
                     "id": "3e96-fdb6-eacb-b2d8",
-                    "description": "In step 6 of the aftermath sequence, you can roll a dice. On a 5+, you can recruit 1 Hunting Dog to your warband for 0 silver.",
+                    "description": "Keep a **kennels tally** on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 5 or more, you can recruit 1 Hunting Dog to your warband for 0 silver and reset the tally to zero.",
                     "hidden": false
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Kennels Tally",
+                    "id": "ee81-deb2-26bd-0546",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "b3e6-a748-981d-55e1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}]
                   }
                 ]
               },
@@ -368,8 +379,18 @@
                   {
                     "name": "Heavy Infantry",
                     "id": "7b90-864d-cb0d-204d",
-                    "description": "Up to 3 *Henchmen* in your warband can be equipped with Full-plate Armour.",
+                    "description": "Up to 3 *Henchmen* in your warband can be equipped with Full-plate Armour.\nIn addition, keep an **armourer tally** on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 10 or more, you can add a set of Full-plate armour to your stash and reset the tally to zero.",
                     "hidden": false
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Armourer Tally",
+                    "id": "81a9-c504-9485-24bb",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "14eb-d431-5255-3842", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 10}]
                   }
                 ]
               }
@@ -1320,7 +1341,7 @@
             "import": true,
             "targetId": "b188-774f-1b7a-7e92",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "Champion List", "id": "cabf-63b7-e8d5-dc95", "hidden": false, "primary": false, "targetId": "362d-9d5f-822e-e655"}],
+            "categoryLinks": [{"name": "Main List", "id": "3b9a-09a7-611a-745a", "hidden": false, "primary": false, "targetId": "981a-4b36-e453-513e"}],
             "constraints": [
               {
                 "id": "73e6-4a4b-bef3-8f59",
@@ -1409,7 +1430,7 @@
               {
                 "name": "Rallying Cry",
                 "id": "c6bf-d0bf-ca03-a942",
-                "description": "Once per battle, this fighter can use the following bonus action:\n**Rallying Cry [Bonus Action]**: This fighter heals 1 damage. In addition, at the end of the round, if this fighter is still on the battlefield, the commanding player does not need to take a Flee test for their warband.",
+                "description": "Once per battle, this fighter can use the following bonus action:\n**Rallying Cry [Bonus Action]**: Each friendly fighter within 6\" of this fighter heals 1 life. In addition, at the end of the round, if this fighter is still on the battlefield, the commanding player does not need to take a Flee test for their warband.",
                 "hidden": false
               }
             ]
@@ -1653,6 +1674,15 @@
             "import": true,
             "targetId": "657d-8d96-befa-6486",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Silver Bullets",
+            "id": "1f06-24b0-c985-63ec",
+            "hidden": false,
+            "import": true,
+            "targetId": "a31e-9e72-45ff-95d5",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Witch Hunter List", "id": "7f98-2439-1684-6446", "hidden": false, "primary": false, "targetId": "04ce-3300-ed38-c04b"}]
           }
         ]
       },
@@ -1907,7 +1937,45 @@
             "sortIndex": 4,
             "targetId": "b96f-4150-d589-bd55",
             "type": "selectionEntryGroup",
-            "constraints": [{"id": "4159-d462-e145-b256", "field": "selections", "scope": "self", "shared": true, "type": "max", "value": 1}]
+            "constraints": [{"id": "4159-d462-e145-b256", "field": "selections", "scope": "self", "shared": true, "type": "max", "value": 1}],
+            "entryLinks": [
+              {
+                "name": "Full-plate",
+                "id": "bb25-e906-4a2e-a48a",
+                "comment": "Armourer",
+                "hidden": true,
+                "import": true,
+                "targetId": "9dd9-261c-b23b-9cbb",
+                "type": "selectionEntry",
+                "constraints": [{"id": "76ef-e7ab-db7f-b7d2", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {"childId": "2594-e088-657e-98c8", "childName": "Henchman", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1},
+                          {
+                            "childId": "e736-b20c-8446-3cd8",
+                            "childName": "Armourer",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Non-held Items",
@@ -2207,7 +2275,7 @@
               {
                 "name": "Fight Till the End",
                 "id": "c1c3-d011-6e71-ead7",
-                "description": "While this fighter is bloodied, add 1 to the Damage and Critical Damage value of their melee weapons.",
+                "description": "If this fighter is taken down during a melee attack action, they are not taken down until the action ends and can continue to make attacks and parry.",
                 "hidden": false
               }
             ]

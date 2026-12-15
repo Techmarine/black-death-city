@@ -342,8 +342,18 @@
                   {
                     "name": "Hive-spawn",
                     "id": "1e82-b784-d5fd-e607",
-                    "description": "In step 6 of the aftermath sequence, you can roll a dice. On a 5+, you can recruit 1 Bloat Fly to your warband for 0 silver.",
+                    "description": "Keep a **hive tally** on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 7 or more, you can recruit 1 Bloat Fly to your warband for 0 silver and reset the tally to zero.",
                     "hidden": false
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Hive Tally",
+                    "id": "631c-48ae-ba75-a955",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "e286-4ad0-391f-21ab", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 7}]
                   }
                 ]
               },
@@ -723,7 +733,11 @@
           {"name": "Campaign Entries", "id": "21f7-a580-6ae9-0b2e", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
           {"name": "Assume Command", "id": "2130-defe-1ed3-ee48", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
         ],
-        "infoLinks": [{"name": "Ram Horns", "id": "a3ea-f060-9572-85d2", "hidden": false, "targetId": "c672-654d-ade9-6405", "type": "profile"}],
+        "infoLinks": [
+          {"name": "Ram Horns", "id": "a3ea-f060-9572-85d2", "hidden": false, "targetId": "c672-654d-ade9-6405", "type": "profile"},
+          {"name": "Natural Weapon", "id": "353f-191f-849e-90b1", "hidden": false, "targetId": "ef32-930b-5649-ea01", "type": "rule"},
+          {"name": "Ram Horns", "id": "d065-06c3-d660-c502", "hidden": false, "targetId": "cf32-efaf-243f-9b0a", "type": "rule"}
+        ],
         "profiles": [
           {
             "name": "Darkcloven Shaman",
@@ -809,7 +823,7 @@
         ]
       },
       {
-        "name": "Darkcloven Beastmen",
+        "name": "Darkcloven Beastman",
         "id": "db9e-5435-fdfc-fbf9",
         "hidden": false,
         "import": true,
@@ -847,7 +861,8 @@
         ],
         "infoLinks": [
           {"name": "Ram Horns", "id": "17cf-c37c-88c1-c59e", "hidden": false, "targetId": "c672-654d-ade9-6405", "type": "profile"},
-          {"name": "Ram Horns", "id": "786d-2883-adc2-53b6", "hidden": false, "targetId": "cf32-efaf-243f-9b0a", "type": "rule"}
+          {"name": "Ram Horns", "id": "786d-2883-adc2-53b6", "hidden": false, "targetId": "cf32-efaf-243f-9b0a", "type": "rule"},
+          {"name": "Natural Weapon", "id": "93be-7b5e-024f-d0c8", "hidden": false, "targetId": "ef32-930b-5649-ea01", "type": "rule"}
         ],
         "profiles": [
           {
@@ -1111,11 +1126,11 @@
         "typeId": "f98d-f3e1-8544-adfc",
         "typeName": "Melee Weapon",
         "characteristics": [
-          {"name": "Attacks", "$text": "2", "typeId": "5b07-00a6-1754-048e"},
+          {"name": "Attacks", "$text": "1", "typeId": "5b07-00a6-1754-048e"},
           {"name": "Rend", "$text": "-1", "typeId": "f48c-351f-2957-da29"},
           {"name": "Damage", "$text": "1", "typeId": "f457-d95e-2518-ddad"},
-          {"name": "Critical Damage", "$text": "", "typeId": "0b2a-1a62-9dad-e51f"},
-          {"name": "Weapon Traits", "$text": "", "typeId": "2397-722e-6b58-da62"}
+          {"name": "Critical Damage", "$text": "d3", "typeId": "0b2a-1a62-9dad-e51f"},
+          {"name": "Weapon Traits", "$text": "Natural Weapon", "typeId": "2397-722e-6b58-da62"}
         ]
       }
     ],
@@ -1123,7 +1138,7 @@
       {
         "name": "Ram Horns",
         "id": "cf32-efaf-243f-9b0a",
-        "description": "After this fighter finishes a Charge Move, pick 1 enemy fighter engaged in melee with them to be the target. The target is hit by 2 attacks as follows:\n|Rend|Damage|\n|---|---|\n|-1|1|",
+        "description": "When this fighter makes a melee attack action, if it charged this activation, it attacks with its Ram Horns7, in addition to any other weapons.\nName|Attacks|Rend|Damage|Critical Damage|Weapon Traits|\n|---|---|---|---|---|:--|\n|Ram Horns|1|-1|1|d3|Natural Weapon|",
         "hidden": false
       },
       {
@@ -1599,7 +1614,14 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "rules": [{"name": "Black Blood", "id": "5f6f-1d8f-e18c-781f", "description": "This fighter cannot be *poisoned*.", "hidden": false}]
+            "rules": [
+              {
+                "name": "Black Blood",
+                "id": "5f6f-1d8f-e18c-781f",
+                "description": "In addition, when this fighter is taken down, roll a dice for each enemy fighter within 6\". On a 4+, they become *poisoned* (see *Poison* weapon trait).",
+                "hidden": false
+              }
+            ]
           },
           {
             "name": "Toxic Miasma",
@@ -1634,7 +1656,7 @@
               {
                 "name": "Vessel of Black Rot",
                 "id": "bfbe-3ef5-18db-9093",
-                "description": "When this fighter is taken down, roll a dice for each enemy fighter within 6\". On a 4+ they become *poisoned* (see *Poison* weapon trait).",
+                "description": "This fighter cannot be killed by the black rot. After they have gained a 3rd level of Black Rot, they cannot gain any more levels of Black Rot.\nIn addition, each battle, you can re-roll one attack roll for a melee attack made by this fighter for each level of Black Rot they have.\nFor example, if this fighter has 3 levels of Black Rot, you can re-roll 3 such attack rolls over the course of the battle.",
                 "hidden": false
               }
             ]
@@ -2082,7 +2104,7 @@
           },
           {"name": "Filters", "id": "1c31-d891-79ce-84da", "hidden": false, "import": true, "targetId": "2639-08bf-ea92-18a7", "type": "selectionEntryGroup"},
           {
-            "name": "Great Mace",
+            "name": "Great Club/Warhammer",
             "id": "6966-da7e-c189-57eb",
             "hidden": true,
             "import": true,

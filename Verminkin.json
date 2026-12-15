@@ -18,7 +18,8 @@
       {"name": "Assassin", "id": "ad69-11e6-e601-40b0", "hidden": false},
       {"name": "Contraption", "id": "69ca-bb14-e790-efec", "hidden": false},
       {"name": "Rat", "id": "b7aa-a5a5-c1bd-8b5c", "hidden": false},
-      {"name": "Verminkin", "id": "1c33-6e56-bef5-9992", "hidden": false}
+      {"name": "Verminkin", "id": "1c33-6e56-bef5-9992", "hidden": false},
+      {"name": "Assassin List", "id": "6642-498c-554e-ca45", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -173,7 +174,7 @@
                           {"name": "Income", "$text": "3d6x5", "typeId": "9131-8ccf-beb4-cf89"},
                           {
                             "name": "Ability",
-                            "$text": "**Fighting Pits**: After each battle, before the aftermath sequence, you can pick 2 friendly Champion or Henchmen fighters that were not taken down during the battle to fight in the pits. Resolve the fight as follows:\nPick 1 of the fighters to command and let your opponent command the other. The 2 fighters are placed engaged in melee. Roll-off and start alternating melee attack actions starting with the winner. The fighters cannot make any other actions or moves. Alternate making melee attack actions until 1 fighter is taken down. That fighter suffers an injury as normal. The other fighter is the winner and earns 10 bonus experience.",
+                            "$text": "**Fighting Pits**: After each battle, before the aftermath sequence, you can pick 2 friendly Champion or Henchmen fighters that were not taken down during the battle to fight in the pits. Resolve the fight as follows:\nPick 1 of the fighters to command and let your opponent command the other. The 2 fighters are placed engaged in melee. Roll-off and start alternating melee attack actions starting with the winner. The fighters cannot make any other actions, (including bonus actions), or moves. Alternate making melee attack actions until 1 fighter is taken down. That fighter suffers an injury as normal. The other fighter is the winner and earns 10 bonus experience.",
                             "typeId": "d47f-1ea2-d87f-a753"
                           },
                           {"name": "Level", "$text": "1", "typeId": "02c7-ec87-4a97-e948"}
@@ -225,7 +226,7 @@
                           {"name": "Income", "$text": "3d6x5", "typeId": "9131-8ccf-beb4-cf89"},
                           {
                             "name": "Ability",
-                            "$text": "**Run the Roofs**: If the scenario instructs you to set up fighters near an entry point (for example, wholly within 6\" of an entry point) you can pick up to d3 of those fighters to instead be set up on the\nroofs. If you do so, these fighters can be set up anywhere on the battlefield that is wholly within 12\" horizontally of the centre of the battlefield, is more than 9\" from all enemy fighters, and isn’t on the battlefield floor.",
+                            "$text": "**Run the Roofs**:  Each time a friendly fighter gets the 'Outflank' result on the reinforcement table, you can set up the fighter anywhere on the battlefield that is 3\" or more vertically above the\nbattlefield floor and more than 6\" from all enemy fighters.",
                             "typeId": "d47f-1ea2-d87f-a753"
                           },
                           {"name": "Level", "$text": "1", "typeId": "02c7-ec87-4a97-e948"}
@@ -350,7 +351,7 @@
                 "import": true,
                 "type": "upgrade",
                 "constraints": [{"id": "f91b-c886-8723-20e2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                "rules": [{"name": "Scour the City", "id": "87d0-fc98-4bfc-cf00", "description": "Each aftermath sequence, you gain 1 exploration re-roll.", "hidden": false}]
+                "rules": [{"name": "Scour the City", "id": "87d0-fc98-4bfc-cf00", "description": "Each aftermath sequence, you gain 1 **exploration re-roll**.", "hidden": false}]
               },
               {
                 "name": "Breeding Pens",
@@ -363,8 +364,18 @@
                   {
                     "name": "Raised Rat",
                     "id": "e7bf-a3b7-c9fc-774b",
-                    "description": "In step 6 of the aftermath sequence, you can roll a dice. On a 5+, you can recruit 1 Giant Rat to your warband for 0 silver.",
+                    "description": "Keep a **breeding tally** on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 5 or more, \nyou can recruit 1 Giant Rat to your warband for 0 silver and reset the tally to zero.",
                     "hidden": false
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Breeding Tally",
+                    "id": "a302-a13a-6f8d-5e33",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "1dbc-ab82-c1a6-5e3a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}]
                   }
                 ]
               },
@@ -379,13 +390,13 @@
                   {
                     "name": "Stitch and Splice",
                     "id": "e0c8-4a5d-3834-c4c9",
-                    "description": " In step 6 of the aftermath sequence, for each friendly *non-Beast* fighter that was killed in the same aftermath sequence you can pick 1 of the following:\n- *Stitched-limbs*: Pick a friendly Rat Mutant, remove an injury from it (temporary or permanent).\n- *Spliced-brains*: Pick a friendly Rat Mutant, it earns 5 bonus experience.",
+                    "description": " In step 6 of the aftermath sequence, for each friendly *non-Beast* fighter that was killed in the same aftermath sequence you can pick 1 of the following:\n- *Spare Organs*: In step 2 of the same aftermath sequence, when making an injury roll for a friendly Rat-Mutant, roll twice and pick either result.\n- *Stitched-limbs*: In step 6 of the same aftermath sequence, pick a friendly Rat-Mutant and remove an injury from it (temporary or permanent).\n- *Spliced-brains*: In step 3 of the same aftermath sequence, pick a friendly Rat-Mutant, it earns 5 bonus experience.",
                     "hidden": false
                   }
                 ]
               },
               {
-                "name": "Smuggler's Den",
+                "name": "Scrap-heap Armourer",
                 "id": "64fa-3675-95c3-713c",
                 "hidden": false,
                 "import": true,
@@ -393,10 +404,20 @@
                 "constraints": [{"id": "8521-c77d-6e17-4255", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "rules": [
                   {
-                    "name": "Black Market Wares",
+                    "name": "Armoured Vermin",
                     "id": "6b3a-079a-aa31-f0a1",
-                    "description": "In step 6 of the aftermath sequence, roll a dice. On a 4+, you can roll once on the Curiosity table",
+                    "description": "Up to 3 Henchmen in your warband can be equipped with Cuirass Armour.\nIn addition, keep an **armourer tally** on your warband roster. In step 6 of the aftermath sequence roll a dice and add it to the tally. Then, if the tally is 5 or more, you can add a Cuirass to your stash and reset the tally to zero.",
                     "hidden": false
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Armourer Tally",
+                    "id": "fcba-4657-95c1-34c0",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [{"id": "f7ee-02df-de7b-4a91", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 5}]
                   }
                 ]
               }
@@ -489,11 +510,11 @@
           {"name": "Leader", "id": "28ad-cd52-f21a-b23c", "hidden": false, "primary": true, "targetId": "69a7-1a88-d493-5847"},
           {"name": "Verminkin", "id": "9877-26e7-1e6d-bf2b", "hidden": false, "primary": false, "targetId": "1c33-6e56-bef5-9992"},
           {"name": "Main List", "id": "309b-b6a8-6913-b2f1", "hidden": false, "primary": false, "targetId": "2d70-9611-df01-b420"},
-          {"name": "Champion List", "id": "fe7e-6fc9-9eb4-e687", "hidden": false, "primary": false, "targetId": "7411-39ac-6a65-4baf"},
           {"name": "Assassin", "id": "4a5c-8704-4fa7-a4a4", "hidden": false, "primary": false, "targetId": "ad69-11e6-e601-40b0"},
           {"name": "Fighter", "id": "0a29-e2cd-fc37-8a2c", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"},
           {"name": "Can be equipped with a BPP", "id": "d12b-7fcb-db04-32c1", "hidden": false, "primary": false, "targetId": "2486-9c96-91ec-de71"},
-          {"name": "Can be equipped with a Ranged Weapon", "id": "52dd-f059-8e9d-aa83", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"}
+          {"name": "Can be equipped with a Ranged Weapon", "id": "52dd-f059-8e9d-aa83", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"},
+          {"name": "Assassin List", "id": "69ff-7fc1-20a2-35e6", "hidden": false, "primary": false, "targetId": "6642-498c-554e-ca45"}
         ],
         "costs": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 140}],
         "entryLinks": [
@@ -613,7 +634,11 @@
           {"name": "Can be equipped with a BPP", "id": "b10a-f55c-4f31-395e", "hidden": false, "primary": false, "targetId": "2486-9c96-91ec-de71"},
           {"name": "Can be equipped with a Ranged Weapon", "id": "31aa-ba90-bbde-4f1b", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"}
         ],
-        "costs": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 130}],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 125},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
         "entryLinks": [
           {
             "name": "Wargear",
@@ -854,13 +879,17 @@
           {"name": "Champion", "id": "30b0-debb-4a9d-3d9a", "hidden": false, "primary": true, "targetId": "f44d-d057-3822-ad30"},
           {"name": "Verminkin", "id": "1add-4e00-fb3b-0bd5", "hidden": false, "primary": false, "targetId": "1c33-6e56-bef5-9992"},
           {"name": "Main List", "id": "3784-9966-d3de-a1af", "hidden": false, "primary": false, "targetId": "2d70-9611-df01-b420"},
-          {"name": "Champion List", "id": "a774-6be0-fd48-b31d", "hidden": false, "primary": false, "targetId": "7411-39ac-6a65-4baf"},
           {"name": "Assassin", "id": "e22b-e1e9-3acf-5749", "hidden": false, "primary": false, "targetId": "ad69-11e6-e601-40b0"},
           {"name": "Fighter", "id": "d5ac-2e89-dd5e-5804", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"},
           {"name": "Can be equipped with a BPP", "id": "e434-399c-b4ac-8d4c", "hidden": false, "primary": false, "targetId": "2486-9c96-91ec-de71"},
-          {"name": "Can be equipped with a Ranged Weapon", "id": "0405-e59f-e32f-1098", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"}
+          {"name": "Can be equipped with a Ranged Weapon", "id": "0405-e59f-e32f-1098", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"},
+          {"name": "Assassin List", "id": "5a33-8e2b-c684-7c3a", "hidden": false, "primary": false, "targetId": "6642-498c-554e-ca45"}
         ],
-        "costs": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 90}],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 95},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
         "entryLinks": [
           {
             "name": "Wargear",
@@ -980,7 +1009,11 @@
           {"name": "Can be equipped with a Ranged Weapon", "id": "7409-dc3a-e51a-4000", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"}
         ],
         "constraints": [{"id": "5399-dae6-be0e-0daf", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2}],
-        "costs": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 85}],
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 80},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
         "entryLinks": [
           {
             "name": "Wargear",
@@ -1130,15 +1163,15 @@
     ],
     "sharedRules": [
       {
-        "name": "One-cut, One-kill",
+        "name": "Uncanny Dodge",
         "id": "63b0-a860-3540-41b5",
-        "description": "While this fighter has made a Charge Move in the same activation, its melee attack rolls score a critical hit on a natural roll of a 5 or 6.",
+        "description": "Ignore the Rend value for attacks that target this fighter unless the weapon has the *Blast* or *Flame* weapon trait.",
         "hidden": false
       },
       {
         "name": "Mad Engineering",
         "id": "95e0-3235-2269-96e0",
-        "description": "This fighter begins the battle with **d3 engineering points**. Once per activation, if this fighter is not engaged in melee, they can spend one of their engineering points to make the following bonus action:\n**Engineer [Bonus Action]**: Pick a friendly fighter within 1\" of this fighter, that is not engaged in melee, to be the target and then pick one of the following options:\n- Patch-up: If the target is a Contraption, it heals d3 life.\n- Soup-up: Pick 1 of the target’s ranged weapons to be *souped-up* until the end of the round. While a weapon is *souped-up*, increase it’s Rend value by 1. However if it misfires, treat the result as ‘backfire’ (do not roll on the table)",
+        "description": "This fighter begins the battle with **d3 engineering points**. Once per activation, if this fighter is not engaged in melee, they can spend one of their engineering points to make the following bonus action:\n**Engineer [Bonus Action]**: Pick a friendly fighter within 3\" of this fighter, that is not engaged in melee, to be the target and then pick one of the following options:\n- Patch-up: If the target is a Contraption, it heals d3 life.\n- Soup-up: Pick 1 of the target’s ranged weapons to be *souped-up* until the end of the round. While a weapon is *souped-up*, increase it’s Rend value by 1. However if it misfires, treat the result as ‘backfire’ (do not roll on the table)",
         "hidden": false
       }
     ],
@@ -1412,7 +1445,7 @@
               {
                 "name": "Too Cunning to Die",
                 "id": "0d74-f7c4-a3d3-45a7",
-                "description": "Each time you roll on the injury table for this fighter, you can roll twice and pick either result.",
+                "description": "Each time you make an **injury roll** for this fighter, roll twice and pick either result.",
                 "hidden": false
               }
             ]
@@ -1461,14 +1494,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "rules": [
-              {
-                "name": "Impetuous",
-                "id": "5819-5c19-83b9-044b",
-                "description": "The first time this fighter makes a Move in battle, it can move an additional d6\".",
-                "hidden": false
-              }
-            ]
+            "rules": [{"name": "Impetuous", "id": "5819-5c19-83b9-044b", "description": "You can re-roll **charge rolls** made for this fighter.", "hidden": false}]
           },
           {
             "name": "Wall Scrambler",
@@ -1807,6 +1833,51 @@
             "targetId": "e3fd-323c-4a22-3dfc",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "Practitioner List", "id": "f0f8-41ef-850a-ce47", "hidden": false, "primary": false, "targetId": "914e-0a0d-16cc-13eb"}]
+          },
+          {
+            "name": "Cuirass",
+            "id": "a20e-8738-447f-3f04",
+            "comment": "Armourer",
+            "hidden": true,
+            "import": true,
+            "targetId": "64a0-2594-b94e-fa0d",
+            "type": "selectionEntry",
+            "constraints": [{"id": "fb53-84f9-1bbd-7f77", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "64fa-3675-95c3-713c",
+                        "childName": "Scrap-heap Armourer",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {"childId": "2594-e088-657e-98c8", "childName": "Henchman", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cuirass",
+            "id": "a8a0-2811-1cc0-a84f",
+            "hidden": true,
+            "import": true,
+            "targetId": "64a0-2594-b94e-fa0d",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Champion List", "id": "c0ae-76d3-7113-8ad8", "hidden": false, "primary": false, "targetId": "7411-39ac-6a65-4baf"}]
           }
         ]
       },
@@ -1911,6 +1982,16 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "affects": "entries.6642-498c-554e-ca45",
+            "field": "hidden",
+            "scope": "parent",
+            "type": "set",
+            "value": false,
+            "conditions": [
+              {"childId": "6642-498c-554e-ca45", "childName": "Assassin List", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}
+            ]
           }
         ]
       },
@@ -1963,7 +2044,10 @@
             "import": true,
             "targetId": "2be9-b720-b26a-355c",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "Champion List", "id": "9d07-3390-207a-5a7f", "hidden": false, "primary": false, "targetId": "7411-39ac-6a65-4baf"}],
+            "categoryLinks": [
+              {"name": "Champion List", "id": "9d07-3390-207a-5a7f", "hidden": false, "primary": false, "targetId": "7411-39ac-6a65-4baf"},
+              {"name": "Assassin List", "id": "c585-edaa-fff9-69c5", "hidden": false, "primary": false, "targetId": "6642-498c-554e-ca45"}
+            ],
             "constraints": [
               {"id": "5fd7-caeb-dbe9-e85d", "field": "selections", "includeChildSelections": true, "scope": "6c09-3b06-898a-1ab4", "shared": true, "type": "max", "value": 1}
             ]
@@ -2094,7 +2178,7 @@
             "import": true,
             "targetId": "9631-01b3-eef7-1ff2",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "Champion List", "id": "c667-f3a4-cdc6-11fd", "hidden": false, "primary": false, "targetId": "7411-39ac-6a65-4baf"}],
+            "categoryLinks": [{"name": "Main List", "id": "b25d-b449-1c9c-e744", "hidden": false, "primary": false, "targetId": "2d70-9611-df01-b420"}],
             "constraints": [
               {"id": "0e64-0dc1-6201-722c", "field": "selections", "includeChildSelections": true, "scope": "6c09-3b06-898a-1ab4", "shared": true, "type": "max", "value": 1}
             ]
@@ -2136,7 +2220,10 @@
             "import": true,
             "targetId": "1295-ef93-7fd8-b9f4",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "Champion List", "id": "e8d5-30b7-0019-0557", "hidden": false, "primary": false, "targetId": "7411-39ac-6a65-4baf"}]
+            "categoryLinks": [
+              {"name": "Champion List", "id": "e8d5-30b7-0019-0557", "hidden": false, "primary": false, "targetId": "7411-39ac-6a65-4baf"},
+              {"name": "Assassin List", "id": "cddf-4414-6fac-0d5c", "hidden": false, "primary": false, "targetId": "6642-498c-554e-ca45"}
+            ]
           },
           {
             "name": "Ensorcelled Weapon",
@@ -2297,7 +2384,16 @@
             "categoryLinks": [{"name": "Sparkseer List", "id": "cafd-2a73-d391-2d4f", "hidden": false, "primary": false, "targetId": "bd54-31af-4c6e-8bfb"}]
           },
           {"name": "Repeater Crossbow", "id": "4c0a-740f-a736-bffe", "hidden": false, "import": true, "targetId": "f70e-6d88-bb21-6b19", "type": "selectionEntry"},
-          {"name": "Relic Ranged Weapons", "id": "da4a-af70-2e4c-b6a8", "hidden": false, "import": true, "targetId": "41af-0e9e-7efa-be27", "type": "selectionEntryGroup"}
+          {"name": "Relic Ranged Weapons", "id": "da4a-af70-2e4c-b6a8", "hidden": false, "import": true, "targetId": "41af-0e9e-7efa-be27", "type": "selectionEntryGroup"},
+          {
+            "name": "Ensorcelled Throwing Stars",
+            "id": "07ac-7ed7-a80b-9cdd",
+            "hidden": true,
+            "import": true,
+            "targetId": "6025-be99-fa94-6c49",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Assassin List", "id": "31af-22c0-6e6a-509d", "hidden": false, "primary": false, "targetId": "6642-498c-554e-ca45"}]
+          }
         ]
       },
       {
@@ -2407,7 +2503,7 @@
             "categoryLinks": [{"name": "Main List", "id": "f462-3ff8-4dad-5bfb", "hidden": false, "primary": false, "targetId": "2d70-9611-df01-b420"}]
           },
           {
-            "name": "Heavy-flail",
+            "name": "Heavy Flail",
             "id": "3c24-7e25-c17e-eaee",
             "hidden": true,
             "import": true,

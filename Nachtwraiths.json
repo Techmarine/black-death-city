@@ -13,7 +13,9 @@
       {"name": "Horseman List", "id": "d491-16d7-7bd6-9e8a", "hidden": false},
       {"name": "Champion List", "id": "394e-bedc-698f-5fa7", "hidden": false},
       {"name": "Practitioner List", "id": "bb13-4758-b984-e263", "hidden": false},
-      {"name": "Wraith List", "id": "1fe0-6cf4-5223-4ead", "hidden": false}
+      {"name": "Wraith List", "id": "1fe0-6cf4-5223-4ead", "hidden": false},
+      {"name": "Wraith Ranged Weapon List", "id": "9aed-36a7-1811-fa69", "hidden": false},
+      {"name": "Banshee", "id": "eca0-2111-e29b-69bd", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -250,6 +252,21 @@
             "id": "0107-5349-01f9-0028",
             "hidden": false,
             "sortIndex": 2,
+            "constraints": [{"id": "5ec3-8386-bd97-641f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "5ec3-8386-bd97-641f",
+                "type": "increment",
+                "value": 1,
+                "conditions": [{"childId": "42e3-d9b9-5139-fa76", "childName": "Battles Fought", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 3}]
+              },
+              {
+                "field": "5ec3-8386-bd97-641f",
+                "type": "increment",
+                "value": 1,
+                "conditions": [{"childId": "42e3-d9b9-5139-fa76", "childName": "Battles Fought", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 8}]
+              }
+            ],
             "selectionEntries": [
               {
                 "name": "Oubliette",
@@ -374,7 +391,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Banshee Matriach",
+        "name": "Banshee Matriarch",
         "id": "02e9-c3fb-71a9-56cf",
         "hidden": false,
         "import": true,
@@ -405,7 +422,6 @@
           {"name": "Wraith", "id": "ee47-7d8d-08de-dc19", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
           {"name": "Undead", "id": "4c18-394b-edee-43db", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
           {"name": "Fly", "id": "8efd-753e-198b-57d4", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
-          {"name": "Can be equipped with a Ranged Weapon", "id": "9883-a7e1-e94d-0a65", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"},
           {"name": "Wraith List", "id": "8fe0-698f-5942-234b", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
           {"name": "Champion List", "id": "48cf-8035-73d3-9d2c", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"}
         ],
@@ -649,7 +665,8 @@
           {"name": "Fly", "id": "2898-4b7a-746f-a2c2", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
           {"name": "Starting Experience 20+d6", "id": "e132-9d9c-0f66-78a9", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"},
           {"name": "Wraith List", "id": "9fcd-2b81-d352-e4c4", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
-          {"name": "Can be equipped with a Ranged Weapon", "id": "747c-83a3-9eee-22a1", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"}
+          {"name": "Can be equipped with a Ranged Weapon", "id": "747c-83a3-9eee-22a1", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"},
+          {"name": "Wraith Ranged Weapon List", "id": "d88d-e1e0-fd73-9a62", "hidden": false, "primary": false, "targetId": "9aed-36a7-1811-fa69"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 70},
@@ -726,13 +743,10 @@
             "targetId": "c4d3-2015-9c70-7931",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "1a0a-12de-bc9f-b063", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
+          {"name": "Campaign Entries", "id": "1a0a-12de-bc9f-b063", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
+          {"name": "Hollow Existence", "id": "0d02-5e0e-0a33-6cbc", "hidden": false, "import": true, "targetId": "f640-77ba-8a2d-6b1a", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Ethereal", "id": "ca58-9db7-74be-3458", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"}],
-        "modifiers": [
-          {"affects": "self.entries.0bed-4f34-c3d1-d2dd", "field": "hidden", "type": "set", "value": true},
-          {"affects": "self.entries.1103-3596-3327-433b", "field": "hidden", "type": "set", "value": true}
-        ],
         "profiles": [
           {
             "name": "Grave Wretch",
@@ -750,9 +764,6 @@
               {"name": "Life", "$text": "3", "typeId": "c149-c58e-1146-bf30"}
             ]
           }
-        ],
-        "rules": [
-          {"name": "Hollow Existence", "id": "f7e9-369c-69a5-27f7", "description": "This fighter cannot:\n- Earn experience.\n- Make off-hand attacks.", "hidden": false}
         ],
         "selectionEntries": [
           {
@@ -978,9 +989,9 @@
           {"name": "Champion", "id": "288a-58ee-9ed5-52f1", "hidden": false, "primary": true, "targetId": "f44d-d057-3822-ad30"},
           {"name": "Wraith List", "id": "5012-6566-6658-ed43", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
           {"name": "Champion List", "id": "16fc-4f3d-61c2-9f38", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
-          {"name": "Can be equipped with a Ranged Weapon", "id": "964f-d766-8fc1-8e09", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"},
-          {"name": "Mercenary", "id": "d95b-fc99-112e-d3fe", "hidden": false, "primary": false, "targetId": "2f43-29de-09c4-ec4c"},
-          {"name": "Human", "id": "07cf-1017-f372-c2be", "hidden": false, "primary": false, "targetId": "ff34-5a7f-0dde-1f4b"}
+          {"name": "Wraith", "id": "c9be-100c-ffe3-ec9f", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "e52f-3875-9618-2dce", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Fly", "id": "ad44-6a12-2cc9-ffc9", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 110},
@@ -1041,7 +1052,8 @@
           {"name": "Wraith", "id": "b070-1edd-6a79-b405", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
           {"name": "Undead", "id": "5f56-c597-4d3d-c8d2", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
           {"name": "Fly", "id": "7f1f-19ac-c7d4-92ab", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
-          {"name": "Starting Experience 20+d6", "id": "fdaa-7b54-cfb2-cbef", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"}
+          {"name": "Starting Experience 20+d6", "id": "fdaa-7b54-cfb2-cbef", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"},
+          {"name": "Banshee", "id": "f20b-f612-adec-821f", "hidden": false, "primary": false, "targetId": "eca0-2111-e29b-69bd"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 90},
@@ -1152,12 +1164,12 @@
         "type": "unit",
         "categoryLinks": [
           {"name": "Leader", "id": "51f8-65f4-45f3-98bc", "hidden": false, "primary": true, "targetId": "69a7-1a88-d493-5847"},
-          {"name": "Mercenary", "id": "43f7-985e-ec31-a30a", "hidden": false, "primary": false, "targetId": "2f43-29de-09c4-ec4c"},
-          {"name": "Human", "id": "22a9-1242-e111-cb88", "hidden": false, "primary": false, "targetId": "ff34-5a7f-0dde-1f4b"},
           {"name": "Witch Hunter", "id": "a61a-4f40-fefe-f9ad", "hidden": false, "primary": false, "targetId": "370a-c285-e09a-c5c0"},
-          {"name": "Can be equipped with a Ranged Weapon", "id": "00fe-857b-6aba-46f1", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"},
           {"name": "Wraith List", "id": "f88a-5143-bf13-6519", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
-          {"name": "Champion List", "id": "2c7c-aad0-0b3a-bee9", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"}
+          {"name": "Champion List", "id": "2c7c-aad0-0b3a-bee9", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
+          {"name": "Wraith", "id": "f9fa-46d0-5ee2-200a", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
+          {"name": "Undead", "id": "0274-1270-1959-b6fc", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
+          {"name": "Fly", "id": "1e8d-8dfa-822d-ad1c", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 165},
@@ -1214,7 +1226,7 @@
         ]
       },
       {
-        "name": "Banshee Matriach",
+        "name": "Banshee Matriarch",
         "id": "d766-68a4-daf7-5fa6",
         "hidden": false,
         "import": true,
@@ -1226,7 +1238,8 @@
           {"name": "Wizard", "id": "e0ff-e2ae-156b-d005", "hidden": false, "primary": false, "targetId": "7a14-b9e5-8753-9d26"},
           {"name": "Fly", "id": "6fc2-1284-2a13-dda8", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
           {"name": "Champion List", "id": "79f8-4f74-0794-e81d", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
-          {"name": "Practitioner List", "id": "6456-45ca-71cd-3df8", "hidden": false, "primary": false, "targetId": "bb13-4758-b984-e263"}
+          {"name": "Practitioner List", "id": "6456-45ca-71cd-3df8", "hidden": false, "primary": false, "targetId": "bb13-4758-b984-e263"},
+          {"name": "Banshee", "id": "6016-818c-a8d6-52f9", "hidden": false, "primary": false, "targetId": "eca0-2111-e29b-69bd"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 185},
@@ -1269,7 +1282,7 @@
         ],
         "profiles": [
           {
-            "name": "Banshee Matriach",
+            "name": "Banshee Matriarch",
             "id": "3e87-8b32-01de-895b",
             "hidden": false,
             "typeId": "b012-448f-6072-da0c",
@@ -1335,11 +1348,12 @@
           {"name": "Wraith", "id": "8bca-60d7-cd79-94ce", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
           {"name": "Undead", "id": "95d2-7d72-343b-f63a", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
           {"name": "Wizard", "id": "24b0-1324-f7ab-fb78", "hidden": false, "primary": false, "targetId": "7a14-b9e5-8753-9d26"},
-          {"name": "Fly", "id": "a3c5-403d-abf8-ed76", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"}
+          {"name": "Fly", "id": "a3c5-403d-abf8-ed76", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Banshee", "id": "0e9c-8d6d-971c-5aaf", "hidden": false, "primary": false, "targetId": "eca0-2111-e29b-69bd"}
         ],
         "constraints": [{"id": "af70-40b1-5fea-b92d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "costs": [
-          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 145},
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 135},
           {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
           {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
         ],
@@ -1406,7 +1420,7 @@
             "typeName": "Fighter Scroll",
             "characteristics": [
               {"name": "Move", "$text": "5", "typeId": "62c9-14c7-812c-5e90"},
-              {"name": "Blade", "$text": "3", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Blade", "$text": "4", "typeId": "f3fe-a222-9449-4019"},
               {"name": "Bow", "$text": "6", "typeId": "d889-9da5-1795-03a3"},
               {"name": "Armour", "$text": "5", "typeId": "f4c3-01af-1566-67e5"},
               {"name": "Initiative", "$text": "3", "typeId": "b562-c0a5-7d5d-39eb"},
@@ -1898,7 +1912,16 @@
             "targetId": "e786-2ecc-b278-e346",
             "type": "selectionEntryGroup"
           },
-          {"name": "Filters", "id": "1526-f004-0a22-178b", "hidden": false, "import": true, "targetId": "634b-a002-c8c3-19fe", "type": "selectionEntryGroup"}
+          {"name": "Filters", "id": "1526-f004-0a22-178b", "hidden": false, "import": true, "targetId": "634b-a002-c8c3-19fe", "type": "selectionEntryGroup"},
+          {
+            "name": "Halberd",
+            "id": "bfc7-0a53-6360-aa49",
+            "hidden": true,
+            "import": true,
+            "targetId": "bc5f-c68b-77ff-69c4",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "Wraith List", "id": "513e-3c78-6e50-80c1", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"}]
+          }
         ]
       },
       {
@@ -1913,7 +1936,7 @@
             "import": true,
             "targetId": "6701-fd6b-ef50-9fa9",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "Wraith List", "id": "4b80-00d0-47b1-1719", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"}],
+            "categoryLinks": [{"name": "Wraith Ranged Weapon List", "id": "cf9b-ab14-0f77-2913", "hidden": false, "primary": false, "targetId": "9aed-36a7-1811-fa69"}],
             "constraints": [{"id": "1cdf-b443-214c-67b9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 5}]
           },
           {"name": "Relic Ranged Weapons", "id": "afad-8d41-2303-5405", "hidden": false, "import": true, "targetId": "41af-0e9e-7efa-be27", "type": "selectionEntryGroup"},
@@ -2085,7 +2108,7 @@
         ]
       },
       {
-        "name": "Mighty Apperations",
+        "name": "Mighty Apparations",
         "id": "03de-173a-5507-42d7",
         "collapsible": true,
         "hidden": false,
@@ -2169,7 +2192,7 @@
               {
                 "name": "Lead the Procession",
                 "id": "25a9-2c08-3e18-e341",
-                "description": "You can re-roll run rolls made for this fighter and for friendly *Henchman* while they are within 12\" of this fighter.",
+                "description": "You can re-roll run rolls made for this fighter and for friendly *Henchmen* while they are within 12\" of this fighter.",
                 "hidden": false
               }
             ]
