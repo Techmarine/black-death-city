@@ -423,7 +423,8 @@
           {"name": "Undead", "id": "4c18-394b-edee-43db", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
           {"name": "Fly", "id": "8efd-753e-198b-57d4", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
           {"name": "Wraith List", "id": "8fe0-698f-5942-234b", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
-          {"name": "Champion List", "id": "48cf-8035-73d3-9d2c", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"}
+          {"name": "Champion List", "id": "48cf-8035-73d3-9d2c", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
+          {"name": "Fighter", "id": "6451-8c51-6058-5b39", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 145},
@@ -486,7 +487,8 @@
           {"name": "Wraith", "id": "fc6f-2b08-8da8-693b", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
           {"name": "Undead", "id": "0e96-1fd9-53e9-981c", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
           {"name": "Wizard", "id": "a801-284c-177b-d9b4", "hidden": false, "primary": false, "targetId": "7a14-b9e5-8753-9d26"},
-          {"name": "Fly", "id": "3556-6c2f-ac14-8924", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"}
+          {"name": "Fly", "id": "3556-6c2f-ac14-8924", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Fighter", "id": "23df-b502-dc50-097e", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 165},
@@ -565,7 +567,8 @@
           {"name": "Wizard", "id": "d5a1-4838-60cf-805d", "hidden": false, "primary": false, "targetId": "7a14-b9e5-8753-9d26"},
           {"name": "Fly", "id": "7f93-09eb-ebbc-b55d", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
           {"name": "Champion List", "id": "abcf-f919-59ca-10c0", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
-          {"name": "Practitioner List", "id": "a56d-2619-6dca-b753", "hidden": false, "primary": false, "targetId": "bb13-4758-b984-e263"}
+          {"name": "Practitioner List", "id": "a56d-2619-6dca-b753", "hidden": false, "primary": false, "targetId": "bb13-4758-b984-e263"},
+          {"name": "Fighter", "id": "1194-235b-88d2-0257", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "constraints": [{"id": "b990-3fa2-5e79-2d32", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "costs": [
@@ -666,7 +669,8 @@
           {"name": "Starting Experience 20+d6", "id": "e132-9d9c-0f66-78a9", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"},
           {"name": "Wraith List", "id": "9fcd-2b81-d352-e4c4", "hidden": false, "primary": false, "targetId": "1fe0-6cf4-5223-4ead"},
           {"name": "Can be equipped with a Ranged Weapon", "id": "747c-83a3-9eee-22a1", "hidden": false, "primary": false, "targetId": "a4f5-f5ff-d1ed-06bb"},
-          {"name": "Wraith Ranged Weapon List", "id": "d88d-e1e0-fd73-9a62", "hidden": false, "primary": false, "targetId": "9aed-36a7-1811-fa69"}
+          {"name": "Wraith Ranged Weapon List", "id": "d88d-e1e0-fd73-9a62", "hidden": false, "primary": false, "targetId": "9aed-36a7-1811-fa69"},
+          {"name": "Fighter", "id": "7b79-1037-e3db-b05e", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 70},
@@ -726,7 +730,8 @@
           {"name": "Wraith", "id": "365e-ac9c-93c4-02c5", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
           {"name": "Undead", "id": "e749-8f72-71fc-6002", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
           {"name": "Fly", "id": "8f62-1f79-6ad2-2662", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
-          {"name": "Wretch List", "id": "db39-6721-8dbd-8cc4", "hidden": false, "primary": false, "targetId": "df24-7b0c-0ce5-a4bd"}
+          {"name": "Wretch List", "id": "db39-6721-8dbd-8cc4", "hidden": false, "primary": false, "targetId": "df24-7b0c-0ce5-a4bd"},
+          {"name": "Fighter", "id": "ff62-4afe-c023-7c69", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 30},
@@ -818,7 +823,8 @@
           {"name": "Wraith", "id": "cbf4-2a23-23f5-a087", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
           {"name": "Undead", "id": "2cbe-74c2-ea76-c1ce", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
           {"name": "Fly", "id": "abb3-6ee0-ec01-8e05", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
-          {"name": "Starting Experience 20+d6", "id": "2152-5fad-845c-ae21", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"}
+          {"name": "Starting Experience 20+d6", "id": "2152-5fad-845c-ae21", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"},
+          {"name": "Fighter", "id": "cc56-e627-e965-9c02", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 145},
@@ -905,7 +911,8 @@
           {"name": "Undead", "id": "2459-8d35-63d4-ef0d", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
           {"name": "Fly", "id": "e3d7-d65c-9256-f6c0", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
           {"name": "Horseman List", "id": "89b9-9852-e970-6ef1", "hidden": false, "primary": false, "targetId": "d491-16d7-7bd6-9e8a"},
-          {"name": "Starting Experience 20+d6", "id": "a178-d946-50d9-eb48", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"}
+          {"name": "Starting Experience 20+d6", "id": "a178-d946-50d9-eb48", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"},
+          {"name": "Fighter", "id": "3549-ec71-e2bc-b973", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 130},
@@ -991,7 +998,8 @@
           {"name": "Champion List", "id": "16fc-4f3d-61c2-9f38", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
           {"name": "Wraith", "id": "c9be-100c-ffe3-ec9f", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
           {"name": "Undead", "id": "e52f-3875-9618-2dce", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
-          {"name": "Fly", "id": "ad44-6a12-2cc9-ffc9", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"}
+          {"name": "Fly", "id": "ad44-6a12-2cc9-ffc9", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Fighter", "id": "2f11-dde5-792c-1f72", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 110},
@@ -1053,7 +1061,8 @@
           {"name": "Undead", "id": "5f56-c597-4d3d-c8d2", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
           {"name": "Fly", "id": "7f1f-19ac-c7d4-92ab", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
           {"name": "Starting Experience 20+d6", "id": "fdaa-7b54-cfb2-cbef", "hidden": false, "primary": false, "targetId": "15e7-bf29-b27a-403e"},
-          {"name": "Banshee", "id": "f20b-f612-adec-821f", "hidden": false, "primary": false, "targetId": "eca0-2111-e29b-69bd"}
+          {"name": "Banshee", "id": "f20b-f612-adec-821f", "hidden": false, "primary": false, "targetId": "eca0-2111-e29b-69bd"},
+          {"name": "Fighter", "id": "43b7-0dd0-ea66-fdf3", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 90},
@@ -1169,7 +1178,8 @@
           {"name": "Champion List", "id": "2c7c-aad0-0b3a-bee9", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
           {"name": "Wraith", "id": "f9fa-46d0-5ee2-200a", "hidden": false, "primary": false, "targetId": "789f-c50d-0f39-81bf"},
           {"name": "Undead", "id": "0274-1270-1959-b6fc", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
-          {"name": "Fly", "id": "1e8d-8dfa-822d-ad1c", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"}
+          {"name": "Fly", "id": "1e8d-8dfa-822d-ad1c", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
+          {"name": "Fighter", "id": "2106-d9dc-2695-5794", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 165},
@@ -1239,7 +1249,8 @@
           {"name": "Fly", "id": "6fc2-1284-2a13-dda8", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
           {"name": "Champion List", "id": "79f8-4f74-0794-e81d", "hidden": false, "primary": false, "targetId": "394e-bedc-698f-5fa7"},
           {"name": "Practitioner List", "id": "6456-45ca-71cd-3df8", "hidden": false, "primary": false, "targetId": "bb13-4758-b984-e263"},
-          {"name": "Banshee", "id": "6016-818c-a8d6-52f9", "hidden": false, "primary": false, "targetId": "eca0-2111-e29b-69bd"}
+          {"name": "Banshee", "id": "6016-818c-a8d6-52f9", "hidden": false, "primary": false, "targetId": "eca0-2111-e29b-69bd"},
+          {"name": "Fighter", "id": "855b-4272-9998-4e9a", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "costs": [
           {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 185},
@@ -1349,7 +1360,8 @@
           {"name": "Undead", "id": "95d2-7d72-343b-f63a", "hidden": false, "primary": false, "targetId": "0d93-3e97-1ca0-2472"},
           {"name": "Wizard", "id": "24b0-1324-f7ab-fb78", "hidden": false, "primary": false, "targetId": "7a14-b9e5-8753-9d26"},
           {"name": "Fly", "id": "a3c5-403d-abf8-ed76", "hidden": false, "primary": false, "targetId": "4d87-219d-0f14-9182"},
-          {"name": "Banshee", "id": "0e9c-8d6d-971c-5aaf", "hidden": false, "primary": false, "targetId": "eca0-2111-e29b-69bd"}
+          {"name": "Banshee", "id": "0e9c-8d6d-971c-5aaf", "hidden": false, "primary": false, "targetId": "eca0-2111-e29b-69bd"},
+          {"name": "Fighter", "id": "907f-8b5a-4711-dd41", "hidden": false, "primary": false, "targetId": "2440-29a6-376e-748a"}
         ],
         "constraints": [{"id": "af70-40b1-5fea-b92d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "costs": [
@@ -2059,7 +2071,7 @@
         "constraints": [{"id": "d23a-4aeb-5d17-192c", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
           {
-            "name": "Mighty Apperations",
+            "name": "Mighty Apparations",
             "id": "602c-05d4-ea88-3bd1",
             "hidden": true,
             "import": true,

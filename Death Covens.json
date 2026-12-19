@@ -147,7 +147,7 @@
                           {"name": "Income", "$text": "3d6x5", "typeId": "9131-8ccf-beb4-cf89"},
                           {
                             "name": "Ability",
-                            "$text": "**Barrow Offering**: In step 5 of the Aftermath sequence, roll a dice. On a 6, mortals from the City have left an offering. Roll once on the **Curiosities table**.\n**Immortal Slumber**: If your Leader is 'Laid to Rest' (see opposite), they are not removed from your warband. Instead they miss the next d3 battles as they slumber. Pick a Champion in your\nwarband to be the Leader in their absence. That fighter temporarily gains the *Leader* keyword and loses the *Champion* keyword until the Leader returns.",
+                            "$text": "**Barrow Offering**: In step 5 of the Aftermath sequence, roll a dice. On a 6, mortals from the City have left an offering. Roll once on the **Curiosities table**.\n**Immortal Slumber**: If your Leader is 'Laid to Rest' (see opposite), they are not removed from your warband. Instead they miss the next d3 battles as they slumber. Pick a Champion in your warband to be the Leader in their absence. That fighter temporarily gains the *Leader* keyword and loses the *Champion* keyword until the Leader returns.",
                             "typeId": "d47f-1ea2-d87f-a753"
                           },
                           {"name": "Level", "$text": "1", "typeId": "02c7-ec87-4a97-e948"}

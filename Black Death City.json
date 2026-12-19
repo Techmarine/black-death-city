@@ -2291,7 +2291,7 @@
                 ]
               },
               {
-                "name": "Vermin Armoury",
+                "name": "Verminkin Armoury",
                 "id": "e0b8-8d7a-59fd-0d45",
                 "hidden": false,
                 "import": true,
@@ -4128,6 +4128,11 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 20},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
         "rules": [
           {
             "name": "Peculiar Flask",
@@ -8740,6 +8745,7 @@
       {
         "name": "Injuries",
         "id": "1297-70cb-6ad1-36fa",
+        "collapsible": true,
         "hidden": false,
         "modifiers": [
           {
@@ -8766,13 +8772,15 @@
             "id": "a282-990f-475f-42c6",
             "hidden": false,
             "import": true,
+            "sortIndex": 16,
             "type": "upgrade",
             "constraints": [{"id": "8753-5b5a-8275-99a5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [{"name": "Injury Duration", "id": "57f9-655f-7e02-69be", "hidden": false, "import": true, "targetId": "b1ef-7bdc-579d-fb66", "type": "selectionEntryGroup"}],
             "modifiers": [
               {"affects": "profiles.Fighter Scroll", "field": "c149-c58e-1146-bf30", "scope": "parent", "type": "increment", "value": 1},
               {"affects": "profiles.Fighter Scroll", "field": "c149-c58e-1146-bf30", "scope": "parent", "type": "divide", "value": "2"},
-              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "c149-c58e-1146-bf30", "scope": "parent", "type": "replace", "value": ""}
+              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "c149-c58e-1146-bf30", "scope": "parent", "type": "replace", "value": ""},
+              {"field": "name", "join": "", "type": "prepend", "value": "16:"}
             ],
             "rules": [{"name": "Gut Wound", "id": "d091-324e-4d3d-9f07", "description": "Halve the fighter's Life value (rounding up).", "hidden": false}]
           },
@@ -8781,10 +8789,14 @@
             "id": "6252-ef5e-74b5-0ad3",
             "hidden": false,
             "import": true,
+            "sortIndex": 21,
             "type": "upgrade",
             "constraints": [{"id": "f09a-f795-a758-ebe6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [{"name": "Injury Duration", "id": "c67c-6073-e2de-7399", "hidden": false, "import": true, "targetId": "b1ef-7bdc-579d-fb66", "type": "selectionEntryGroup"}],
-            "modifiers": [{"affects": "profiles.Fighter Scroll", "field": "d889-9da5-1795-03a3", "scope": "parent", "type": "increment", "value": 1}],
+            "modifiers": [
+              {"affects": "profiles.Fighter Scroll", "field": "d889-9da5-1795-03a3", "scope": "parent", "type": "increment", "value": 1},
+              {"field": "name", "join": "", "type": "prepend", "value": "21:"}
+            ],
             "rules": [{"name": "Blinded In One Eye", "id": "95b8-9ed5-9456-a5f0", "description": " The fighter’s Bow value is reduced by 1.", "hidden": false}]
           },
           {
@@ -8792,10 +8804,14 @@
             "id": "4b7c-5e81-428a-da2a",
             "hidden": false,
             "import": true,
+            "sortIndex": 22,
             "type": "upgrade",
             "constraints": [{"id": "4a8f-9b60-0726-4f8c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [{"name": "Injury Duration", "id": "0522-4e31-ed11-2200", "hidden": false, "import": true, "targetId": "b1ef-7bdc-579d-fb66", "type": "selectionEntryGroup"}],
-            "modifiers": [{"affects": "profiles.Fighter Scroll", "field": "f3fe-a222-9449-4019", "scope": "parent", "type": "increment", "value": 1}],
+            "modifiers": [
+              {"affects": "profiles.Fighter Scroll", "field": "f3fe-a222-9449-4019", "scope": "parent", "type": "increment", "value": 1},
+              {"field": "name", "join": "", "type": "prepend", "value": "22:"}
+            ],
             "rules": [{"name": "Fractured Arm", "id": "b514-2d16-7b95-51ec", "description": "The fighter’s Blade value is reduced by 1.", "hidden": false}]
           },
           {
@@ -8803,6 +8819,7 @@
             "id": "ca81-49fa-58e5-d1a2",
             "hidden": false,
             "import": true,
+            "sortIndex": 23,
             "type": "upgrade",
             "constraints": [{"id": "0b9b-54c9-c84b-4aae", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [{"name": "Injury Duration", "id": "bec1-4a35-32e1-a5f9", "hidden": false, "import": true, "targetId": "b1ef-7bdc-579d-fb66", "type": "selectionEntryGroup"}],
@@ -8822,6 +8839,7 @@
                 "modifiers": [{"affects": "profiles.Fighter Scroll", "field": "62c9-14c7-812c-5e90", "join": "÷", "scope": "parent", "type": "append", "value": "2"}]
               }
             ],
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "23:"}],
             "rules": [{"name": "Broken Leg", "id": "6feb-3269-31cb-53f5", "description": "Halve the fighter's Move value (rounding up).", "hidden": false}]
           },
           {
@@ -8829,13 +8847,15 @@
             "id": "bf42-096e-df79-c0be",
             "hidden": false,
             "import": true,
+            "sortIndex": 24,
             "type": "upgrade",
             "constraints": [{"id": "732b-3915-a6c6-0da8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [{"name": "Injury Duration", "id": "a62d-bbf7-628d-60fb", "hidden": false, "import": true, "targetId": "b1ef-7bdc-579d-fb66", "type": "selectionEntryGroup"}],
             "modifiers": [
               {"affects": "profiles.Fighter Scroll", "field": "b562-c0a5-7d5d-39eb", "scope": "parent", "type": "increment", "value": 1},
               {"affects": "profiles.Fighter Scroll", "field": "b562-c0a5-7d5d-39eb", "scope": "parent", "type": "divide", "value": "2"},
-              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "b562-c0a5-7d5d-39eb", "scope": "parent", "type": "replace", "value": ""}
+              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "b562-c0a5-7d5d-39eb", "scope": "parent", "type": "replace", "value": ""},
+              {"field": "name", "join": "", "type": "prepend", "value": "24:"}
             ],
             "rules": [{"name": "Head Injury", "id": "9b0b-6e97-c44c-f55f", "description": "Halve the fighter's Initiative value (rounding up).", "hidden": false}]
           },
@@ -8844,13 +8864,15 @@
             "id": "2ca7-e0bf-341e-921a",
             "hidden": false,
             "import": true,
+            "sortIndex": 25,
             "type": "upgrade",
             "constraints": [{"id": "3d0a-8bde-87d0-28d9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [{"name": "Injury Duration", "id": "f786-b31e-c320-62b9", "hidden": false, "import": true, "targetId": "b1ef-7bdc-579d-fb66", "type": "selectionEntryGroup"}],
             "modifiers": [
               {"affects": "profiles.Fighter Scroll", "field": "6512-20c9-bd6f-ace9", "scope": "parent", "type": "increment", "value": 1},
               {"affects": "profiles.Fighter Scroll", "field": "6512-20c9-bd6f-ace9", "scope": "parent", "type": "divide", "value": "2"},
-              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "6512-20c9-bd6f-ace9", "scope": "parent", "type": "replace", "value": ""}
+              {"affects": "profiles.Fighter Scroll", "arg": ".5", "field": "6512-20c9-bd6f-ace9", "scope": "parent", "type": "replace", "value": ""},
+              {"field": "name", "join": "", "type": "prepend", "value": "25:"}
             ],
             "rules": [{"name": "Frayed Nerves", "id": "1ce6-45ef-20e5-e702", "description": "Halve the fighter's Willpower value (rounding up).", "hidden": false}]
           }
@@ -8959,6 +8981,7 @@
       {
         "name": "Advancement",
         "id": "d6ab-4eef-f4da-82b7",
+        "collapsible": true,
         "hidden": false,
         "modifiers": [
           {
@@ -8978,10 +9001,11 @@
         ],
         "selectionEntries": [
           {
-            "name": "Wits",
+            "name": "Wits (Initiative)",
             "id": "cf64-58d1-4d14-e860",
             "hidden": false,
             "import": true,
+            "sortIndex": 1,
             "type": "upgrade",
             "modifiers": [
               {
@@ -8991,7 +9015,8 @@
                 "type": "increment",
                 "value": 1,
                 "repeats": [{"childId": "", "childName": "", "field": "selections", "repeats": 1, "roundUp": false, "scope": "self", "shared": true, "value": 1}]
-              }
+              },
+              {"field": "name", "join": "", "type": "prepend", "value": "1:"}
             ]
           },
           {
@@ -8999,6 +9024,7 @@
             "id": "2ce8-e97a-13eb-2a55",
             "hidden": false,
             "import": true,
+            "sortIndex": 2,
             "type": "upgrade",
             "modifiers": [
               {
@@ -9067,7 +9093,8 @@
                 "type": "append",
                 "value": "0",
                 "conditions": [{"childId": "df52-d6a4-831e-ea7c", "childName": "Random Move", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
-              }
+              },
+              {"field": "name", "join": "", "type": "prepend", "value": "2:"}
             ]
           },
           {
@@ -9075,6 +9102,7 @@
             "id": "78fb-e3d8-86cd-7b99",
             "hidden": false,
             "import": true,
+            "sortIndex": 4,
             "type": "upgrade",
             "modifiers": [
               {
@@ -9084,7 +9112,8 @@
                 "type": "decrement",
                 "value": 1,
                 "repeats": [{"childId": "", "childName": "", "field": "selections", "repeats": 1, "roundUp": false, "scope": "self", "shared": true, "value": 1}]
-              }
+              },
+              {"field": "name", "join": "", "type": "prepend", "value": "5:"}
             ]
           },
           {
@@ -9092,6 +9121,7 @@
             "id": "115c-4103-744d-4903",
             "hidden": false,
             "import": true,
+            "sortIndex": 4,
             "type": "upgrade",
             "modifiers": [
               {
@@ -9101,7 +9131,8 @@
                 "type": "decrement",
                 "value": 1,
                 "repeats": [{"childId": "", "childName": "", "field": "selections", "repeats": 1, "roundUp": false, "scope": "self", "shared": true, "value": 1}]
-              }
+              },
+              {"field": "name", "join": "", "type": "prepend", "value": "5:"}
             ]
           },
           {
@@ -9109,6 +9140,7 @@
             "id": "235e-6f61-2c0a-6ea4",
             "hidden": false,
             "import": true,
+            "sortIndex": 3,
             "type": "upgrade",
             "modifiers": [
               {
@@ -9118,7 +9150,27 @@
                 "type": "increment",
                 "value": 1,
                 "repeats": [{"childId": "", "childName": "", "field": "selections", "repeats": 1, "roundUp": false, "scope": "self", "shared": true, "value": 1}]
-              }
+              },
+              {"field": "name", "join": "", "type": "prepend", "value": "3-4:"}
+            ]
+          },
+          {
+            "name": "Wits (Willpower)",
+            "id": "b269-95ba-350f-61d8",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "upgrade",
+            "modifiers": [
+              {
+                "affects": "profiles.Fighter Scroll",
+                "field": "6512-20c9-bd6f-ace9",
+                "scope": "parent",
+                "type": "increment",
+                "value": 1,
+                "repeats": [{"childId": "", "childName": "", "field": "selections", "repeats": 1, "roundUp": false, "scope": "self", "shared": true, "value": 1}]
+              },
+              {"field": "name", "join": "", "type": "prepend", "value": "1:"}
             ]
           }
         ]
@@ -9271,7 +9323,16 @@
         "hidden": false,
         "constraints": [{"id": "cc57-a86b-fd08-1901", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
-          {"name": "Witchfire", "id": "d273-eb76-8270-4c08", "hidden": false, "import": true, "sortIndex": 1, "targetId": "9c6f-94cd-af39-1917", "type": "selectionEntry"},
+          {
+            "name": "Witchfire",
+            "id": "d273-eb76-8270-4c08",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "9c6f-94cd-af39-1917",
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "1:"}]
+          },
           {
             "name": "Ethereal Armour",
             "id": "59b8-92dd-ba68-6512",
@@ -9279,7 +9340,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "96e7-5c0f-c1ec-a48a",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "2:"}]
           },
           {
             "name": "Twilight Translocation",
@@ -9288,7 +9350,8 @@
             "import": true,
             "sortIndex": 4,
             "targetId": "f11d-2add-5c75-cd74",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "4:"}]
           },
           {
             "name": "Raise Zombie",
@@ -9297,7 +9360,8 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "3a5b-29a3-a9ac-30c7",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "3:"}]
           },
           {
             "name": "Death Blast",
@@ -9306,9 +9370,19 @@
             "import": true,
             "sortIndex": 5,
             "targetId": "f7e0-1575-6157-5b9c",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "5:"}]
           },
-          {"name": "Balefire", "id": "052f-7963-084b-508c", "hidden": false, "import": true, "sortIndex": 6, "targetId": "1849-9797-a74f-928a", "type": "selectionEntry"}
+          {
+            "name": "Balefire",
+            "id": "052f-7963-084b-508c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 6,
+            "targetId": "1849-9797-a74f-928a",
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "6:"}]
+          }
         ]
       },
       {
@@ -9324,7 +9398,8 @@
             "import": true,
             "sortIndex": 1,
             "targetId": "bfbf-08a4-b0c4-8cf4",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "1:"}]
           },
           {
             "name": "Cursed Blades",
@@ -9333,7 +9408,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "08fe-e7ba-cfda-0372",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "2:"}]
           },
           {
             "name": "Raise Skeleton",
@@ -9342,9 +9418,19 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "e589-207b-9cf6-4a65",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "3:"}]
           },
-          {"name": "Recall", "id": "8147-f100-4ca0-f7df", "hidden": false, "import": true, "sortIndex": 4, "targetId": "41a1-90bc-7b82-cb65", "type": "selectionEntry"},
+          {
+            "name": "Recall",
+            "id": "8147-f100-4ca0-f7df",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "41a1-90bc-7b82-cb65",
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "4:"}]
+          },
           {
             "name": "Bat Scream",
             "id": "8e46-2c7b-13a2-3a27",
@@ -9352,7 +9438,8 @@
             "import": true,
             "sortIndex": 5,
             "targetId": "6d03-beb1-3236-3c0c",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "5:"}]
           },
           {
             "name": "Sanguine Spear",
@@ -9361,7 +9448,8 @@
             "import": true,
             "sortIndex": 6,
             "targetId": "81d4-5173-9807-faec",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "6:"}]
           }
         ]
       },
@@ -9464,7 +9552,8 @@
             "import": true,
             "sortIndex": 1,
             "targetId": "3483-3f3e-07ce-1d11",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "1:"}]
           },
           {
             "name": "Bless Thy Blade",
@@ -9473,9 +9562,19 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "af32-83f2-a234-3c82",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "2:"}]
           },
-          {"name": "Godspeed", "id": "7108-70d3-3da3-009c", "hidden": false, "import": true, "sortIndex": 3, "targetId": "30a7-d644-dee1-6248", "type": "selectionEntry"},
+          {
+            "name": "Godspeed",
+            "id": "7108-70d3-3da3-009c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "30a7-d644-dee1-6248",
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "3:"}]
+          },
           {
             "name": "Will of the Saint",
             "id": "0c74-5bc7-9dcf-f62a",
@@ -9483,7 +9582,8 @@
             "import": true,
             "sortIndex": 4,
             "targetId": "9177-c123-d227-97e3",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "4:"}]
           },
           {
             "name": "Holy Strength",
@@ -9492,7 +9592,8 @@
             "import": true,
             "sortIndex": 5,
             "targetId": "3983-5c12-97b4-1e24",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "5:"}]
           },
           {
             "name": "Consecrated Ground",
@@ -9501,7 +9602,8 @@
             "import": true,
             "sortIndex": 6,
             "targetId": "06c5-225c-9456-a87e",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "6:"}]
           }
         ]
       },
@@ -9518,7 +9620,8 @@
             "import": true,
             "sortIndex": 1,
             "targetId": "8465-4817-9bd3-3ee3",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "1:"}]
           },
           {
             "name": "Flaming Weapon",
@@ -9527,7 +9630,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "c07f-b387-a394-8c76",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "2:"}]
           },
           {
             "name": "Eldritch Barrier",
@@ -9536,9 +9640,19 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "8c8b-b2ae-1a81-b5ba",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "3:"}]
           },
-          {"name": "Silence", "id": "72d4-d8ab-abab-0c61", "hidden": false, "import": true, "sortIndex": 4, "targetId": "efb3-29f3-b361-932f", "type": "selectionEntry"},
+          {
+            "name": "Silence",
+            "id": "72d4-d8ab-abab-0c61",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "efb3-29f3-b361-932f",
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "4:"}]
+          },
           {
             "name": "Torrent of Fire",
             "id": "afd9-97b8-8417-1c7f",
@@ -9546,7 +9660,8 @@
             "import": true,
             "sortIndex": 5,
             "targetId": "edc8-f407-e0b2-3960",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "5:"}]
           },
           {
             "name": "Umbral Vortex",
@@ -9555,7 +9670,8 @@
             "import": true,
             "sortIndex": 6,
             "targetId": "3ca8-55e1-6708-d83b",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "6:"}]
           }
         ]
       },
@@ -9572,9 +9688,19 @@
             "import": true,
             "sortIndex": 1,
             "targetId": "28f7-ac21-4322-40cb",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "1:"}]
           },
-          {"name": "Doom", "id": "4692-f1d0-4f96-a412", "hidden": false, "import": true, "sortIndex": 2, "targetId": "1e89-60d9-f90e-b706", "type": "selectionEntry"},
+          {
+            "name": "Doom",
+            "id": "4692-f1d0-4f96-a412",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "1e89-60d9-f90e-b706",
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "2:"}]
+          },
           {
             "name": "Chain Lightning",
             "id": "fe0b-9fe8-5b5d-0c0b",
@@ -9582,7 +9708,8 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "789d-8061-0272-86bd",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "3:"}]
           },
           {
             "name": "Tunnel from Below",
@@ -9591,7 +9718,8 @@
             "import": true,
             "sortIndex": 4,
             "targetId": "dd24-4147-edb5-3cdb",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "4:"}]
           },
           {
             "name": "Gathering Shadows",
@@ -9600,7 +9728,8 @@
             "import": true,
             "sortIndex": 5,
             "targetId": "2689-f829-4331-cebb",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "5:"}]
           },
           {
             "name": "Bouncing Blast",
@@ -9609,7 +9738,8 @@
             "import": true,
             "sortIndex": 6,
             "targetId": "0627-5b25-0b09-d016",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "6:"}]
           }
         ]
       },
@@ -9626,7 +9756,8 @@
             "import": true,
             "sortIndex": 1,
             "targetId": "51d3-b03b-dfaf-ce50",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "1:"}]
           },
           {
             "name": "Fetid Blades",
@@ -9635,7 +9766,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "6021-84bb-da50-f891",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "2:"}]
           },
           {
             "name": "Rabid Fervour",
@@ -9644,7 +9776,8 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "d991-8273-49b9-bee2",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "3:"}]
           },
           {
             "name": "Rotten Armour",
@@ -9653,7 +9786,8 @@
             "import": true,
             "sortIndex": 4,
             "targetId": "5308-8637-f4e5-cc9c",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "4:"}]
           },
           {
             "name": "Dark Vitality",
@@ -9662,7 +9796,8 @@
             "import": true,
             "sortIndex": 5,
             "targetId": "605c-34c6-d70c-67f1",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "5:"}]
           },
           {
             "name": "Plague Bomb",
@@ -9671,13 +9806,15 @@
             "import": true,
             "sortIndex": 6,
             "targetId": "36af-4aca-4ff0-b216",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "6:"}]
           }
         ]
       },
       {
         "name": "Lore of Blessed Maggots",
         "id": "1cf7-9f95-bb81-94c4",
+        "collapsible": true,
         "hidden": false,
         "constraints": [{"id": "6a45-5af8-4947-4792", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
@@ -9688,7 +9825,8 @@
             "import": true,
             "sortIndex": 1,
             "targetId": "0320-38c8-fc14-0236",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "1:"}]
           },
           {
             "name": "Black Mire",
@@ -9697,7 +9835,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "bc0a-1a81-a05f-224f",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "2:"}]
           },
           {
             "name": "Erupting Sores",
@@ -9706,7 +9845,8 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "6ff8-a23d-f806-3006",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "3:"}]
           },
           {
             "name": "Rain of Filth",
@@ -9715,7 +9855,8 @@
             "import": true,
             "sortIndex": 4,
             "targetId": "c662-0b3c-e853-dfc2",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "4:"}]
           },
           {
             "name": "Putrid Blessing",
@@ -9724,7 +9865,8 @@
             "import": true,
             "sortIndex": 5,
             "targetId": "2a0a-523a-77c9-1d30",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "5:"}]
           },
           {
             "name": "Black Bile",
@@ -9733,7 +9875,8 @@
             "import": true,
             "sortIndex": 6,
             "targetId": "8567-ae4e-5a78-2717",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "6:"}]
           }
         ]
       },
@@ -9750,7 +9893,8 @@
             "import": true,
             "sortIndex": 1,
             "targetId": "7bca-c86f-5aed-c1da",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "1:"}]
           },
           {
             "name": "Demonic Strength",
@@ -9759,7 +9903,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "fd7f-09be-3574-3963",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "2:"}]
           },
           {
             "name": "Rotten Insides",
@@ -9768,7 +9913,8 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "883a-6a17-51af-ba2e",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "3:"}]
           },
           {
             "name": "Plague Wind",
@@ -9777,7 +9923,8 @@
             "import": true,
             "sortIndex": 4,
             "targetId": "1212-c387-c68c-8897",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "4:"}]
           },
           {
             "name": "Protective Shroud",
@@ -9786,7 +9933,8 @@
             "import": true,
             "sortIndex": 5,
             "targetId": "ee29-30e0-f47c-064b",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "5:"}]
           },
           {
             "name": "Plague Pit",
@@ -9795,7 +9943,8 @@
             "import": true,
             "sortIndex": 6,
             "targetId": "e7c7-c74d-d957-34b2",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "6:"}]
           }
         ]
       },
@@ -10169,7 +10318,8 @@
             "import": true,
             "sortIndex": 1,
             "targetId": "aa5a-797d-10a2-c669",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "1:"}]
           },
           {
             "name": "Phantom Blade",
@@ -10178,7 +10328,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "3e7c-ec1a-fee4-bbd1",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "2:"}]
           },
           {
             "name": "Will o' Wisps",
@@ -10187,9 +10338,19 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "d17b-78f3-ea42-f081",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "3:"}]
           },
-          {"name": "Fell Wind", "id": "fda5-17a5-ae1b-f121", "hidden": false, "import": true, "sortIndex": 4, "targetId": "45ea-bad1-a2d1-746c", "type": "selectionEntry"},
+          {
+            "name": "Fell Wind",
+            "id": "fda5-17a5-ae1b-f121",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "45ea-bad1-a2d1-746c",
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "4:"}]
+          },
           {
             "name": "Transference of Essence",
             "id": "98aa-2880-0ee0-6ac6",
@@ -10197,7 +10358,8 @@
             "import": true,
             "sortIndex": 5,
             "targetId": "b4d2-e36c-8266-5d57",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "5:"}]
           },
           {
             "name": "Infernal Flames",
@@ -10206,7 +10368,8 @@
             "import": true,
             "sortIndex": 6,
             "targetId": "5e3e-0cd6-769a-4751",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "6:"}]
           }
         ]
       },
@@ -10223,7 +10386,8 @@
             "import": true,
             "sortIndex": 1,
             "targetId": "9636-88f1-e810-8c01",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "1:"}]
           },
           {
             "name": "Piercing Shard",
@@ -10232,7 +10396,8 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "109a-9d5e-3f54-0241",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "3:"}]
           },
           {
             "name": "Phantasmal Mist",
@@ -10241,9 +10406,19 @@
             "import": true,
             "sortIndex": 4,
             "targetId": "fd95-405a-bf16-0537",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "4:"}]
           },
-          {"name": "Petrify", "id": "4c15-1192-ba9f-846c", "hidden": false, "import": true, "sortIndex": 5, "targetId": "06ab-fc81-7e6c-1a1f", "type": "selectionEntry"},
+          {
+            "name": "Petrify",
+            "id": "4c15-1192-ba9f-846c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 5,
+            "targetId": "06ab-fc81-7e6c-1a1f",
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "5:"}]
+          },
           {
             "name": "Eldritch Moonlight",
             "id": "ced0-6001-c103-f421",
@@ -10251,7 +10426,8 @@
             "import": true,
             "sortIndex": 6,
             "targetId": "3703-14eb-8d4c-34aa",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "6:"}]
           },
           {
             "name": "Chill To The Bone",
@@ -10260,7 +10436,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "4e37-0d1c-0e3d-1226",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "modifiers": [{"field": "name", "join": "", "type": "prepend", "value": "2:"}]
           }
         ]
       },
