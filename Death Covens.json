@@ -717,8 +717,7 @@
             "targetId": "d24e-b6fe-9b74-971c",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "3e5d-a2ad-ccb0-334a", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "5b6c-ef5b-196b-0eea", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "3e5d-a2ad-ccb0-334a", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "profiles": [
           {
@@ -784,8 +783,7 @@
             "targetId": "d24e-b6fe-9b74-971c",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "fc20-0933-d58e-3267", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "51ca-4679-c707-1473", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "fc20-0933-d58e-3267", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "modifiers": [
           {
@@ -863,8 +861,7 @@
             "targetId": "d24e-b6fe-9b74-971c",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "deb3-dbda-5890-99f1", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "1ed6-2ed0-1548-7aaa", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "deb3-dbda-5890-99f1", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "profiles": [
           {
@@ -978,8 +975,7 @@
             "targetId": "d24e-b6fe-9b74-971c",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "813d-bc75-3f89-fb22", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "079a-63f7-3035-f50a", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "813d-bc75-3f89-fb22", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "profiles": [
           {
@@ -1043,8 +1039,7 @@
             "targetId": "d24e-b6fe-9b74-971c",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "16e0-c736-02c6-97d9", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "3e4d-7516-ab89-447d", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "16e0-c736-02c6-97d9", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Unshakeable", "id": "7ede-685c-18d5-3ea2", "hidden": false, "targetId": "117b-d26b-f4c1-6522", "type": "rule"}],
         "profiles": [

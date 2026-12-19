@@ -625,8 +625,7 @@
             "targetId": "1aa8-790c-5ce8-bfec",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "9232-7592-0bf5-6bad", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "3139-50ee-2d28-f614", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "9232-7592-0bf5-6bad", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "modifiers": [
           {
@@ -730,8 +729,7 @@
             "targetId": "5c16-aa5f-3c41-c813",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "21f7-a580-6ae9-0b2e", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "2130-defe-1ed3-ee48", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "21f7-a580-6ae9-0b2e", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Ram Horns", "id": "a3ea-f060-9572-85d2", "hidden": false, "targetId": "c672-654d-ade9-6405", "type": "profile"},
@@ -1336,8 +1334,7 @@
             "targetId": "1aa8-790c-5ce8-bfec",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "09c1-e59b-5f66-ab67", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "b32e-c09c-2a84-fb3e", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "09c1-e59b-5f66-ab67", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Fear", "id": "e0b0-0240-8e8d-6f09", "hidden": false, "targetId": "5e97-de88-786f-e693", "type": "rule"},
@@ -1464,8 +1461,7 @@
             "targetId": "1aa8-790c-5ce8-bfec",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "0a03-c8fc-1a31-707d", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "f401-6362-2230-9c88", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "0a03-c8fc-1a31-707d", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "profiles": [
           {

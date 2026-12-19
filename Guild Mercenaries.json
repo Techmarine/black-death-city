@@ -643,8 +643,7 @@
             "targetId": "ae08-1be4-ef78-9045",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "b4f2-1ec8-743f-6598", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "7f07-1401-cc78-f327", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "b4f2-1ec8-743f-6598", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "profiles": [
           {
@@ -718,8 +717,7 @@
             "targetId": "16f0-5346-75ed-1ef8",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "ca55-1857-c170-ccc9", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "3862-c7f3-2f80-f95b", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "ca55-1857-c170-ccc9", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "modifiers": [
           {
@@ -804,8 +802,7 @@
             "targetId": "16f0-5346-75ed-1ef8",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "7da1-2c7f-2956-a3cf", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "786e-82c1-e512-b9f5", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "7da1-2c7f-2956-a3cf", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Seasoned Warrior", "id": "6dfe-de7e-9b64-a6b4", "hidden": false, "targetId": "ec34-bd52-e574-4bcd", "type": "rule"}],
         "profiles": [
@@ -864,8 +861,7 @@
             "targetId": "16f0-5346-75ed-1ef8",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "8cd7-b95a-0ca8-d7e3", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "158d-9c96-a2fa-1ced", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "8cd7-b95a-0ca8-d7e3", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "profiles": [
           {
@@ -939,8 +935,7 @@
             "targetId": "16f0-5346-75ed-1ef8",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "ff59-6add-86b3-362a", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "a5a3-1539-8920-6655", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "ff59-6add-86b3-362a", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Recite Holy Litanies [Action]", "id": "6523-a084-fee3-7082", "hidden": false, "targetId": "4bef-70e2-16ce-24b8", "type": "rule"}],
         "profiles": [
@@ -1249,6 +1244,8 @@
             "name": "Noble",
             "id": "48a5-1464-ad87-ff15",
             "hidden": false,
+            "selectable": true,
+            "selectionGroup": "A",
             "typeId": "b012-448f-6072-da0c",
             "typeName": "Fighter Scroll",
             "characteristics": [

@@ -538,7 +538,7 @@
           },
           {"name": "Campaign Entries", "id": "29b4-f35a-f519-fea3", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
-        "infoLinks": [{"name": "One-cut, One-kill", "id": "0d61-f2e7-e682-a5b8", "hidden": false, "targetId": "63b0-a860-3540-41b5", "type": "rule"}],
+        "infoLinks": [{"name": "Uncanny Dodge", "id": "0d61-f2e7-e682-a5b8", "hidden": false, "targetId": "63b0-a860-3540-41b5", "type": "rule"}],
         "profiles": [
           {
             "name": "Nightfang Assassin",
@@ -725,8 +725,7 @@
             "targetId": "bf15-1df7-b5a8-0fd9",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "33d6-488f-ca25-21bb", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "8232-efe9-1576-ef6e", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "33d6-488f-ca25-21bb", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "modifiers": [
           {
@@ -819,8 +818,7 @@
             "targetId": "389a-204a-3041-15df",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "45ad-1e2f-c100-92ef", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "7d5b-a60d-4484-30a1", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "45ad-1e2f-c100-92ef", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "modifiers": [
           {
@@ -909,10 +907,9 @@
             "targetId": "bf15-1df7-b5a8-0fd9",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "98e0-4190-f2bf-ac48", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "327c-e3f0-83a0-326a", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "98e0-4190-f2bf-ac48", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
-        "infoLinks": [{"name": "One-cut, One-kill", "id": "c34b-1a8f-df34-4485", "hidden": false, "targetId": "63b0-a860-3540-41b5", "type": "rule"}],
+        "infoLinks": [{"name": "Uncanny Dodge", "id": "c34b-1a8f-df34-4485", "hidden": false, "targetId": "63b0-a860-3540-41b5", "type": "rule"}],
         "profiles": [
           {
             "name": "Assassin's Apprentice",
@@ -968,8 +965,7 @@
             "targetId": "bf15-1df7-b5a8-0fd9",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "b9f9-5770-1244-e46a", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "8ca4-4845-b195-efab", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "b9f9-5770-1244-e46a", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Seasoned Warrior", "id": "d939-155f-7922-071b", "hidden": false, "targetId": "ec34-bd52-e574-4bcd", "type": "rule"}],
         "profiles": [
@@ -1033,8 +1029,7 @@
             "targetId": "bf15-1df7-b5a8-0fd9",
             "type": "selectionEntryGroup"
           },
-          {"name": "Campaign Entries", "id": "917e-c86a-0c95-3224", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"},
-          {"name": "Assume Command", "id": "4c56-46f5-bb06-e776", "hidden": false, "import": true, "targetId": "57b1-ad92-c674-efc9", "type": "selectionEntry"}
+          {"name": "Campaign Entries", "id": "917e-c86a-0c95-3224", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Mad Engineering", "id": "8ae2-7069-d507-193d", "hidden": false, "targetId": "95e0-3235-2269-96e0", "type": "rule"}],
         "profiles": [

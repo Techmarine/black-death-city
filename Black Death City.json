@@ -1505,7 +1505,62 @@
           {"field": "category", "scope": "root-entry", "type": "set-primary", "value": "69a7-1a88-d493-5847"}
         ]
       },
-      {"name": "Experience", "id": "0bed-4f34-c3d1-d2dd", "hidden": false, "import": true, "type": "upgrade"},
+      {
+        "name": "Experience",
+        "id": "0bed-4f34-c3d1-d2dd",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [
+          {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 0},
+          {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 1},
+          {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+        ],
+        "displayCosts": [{"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0}],
+        "modifiers": [
+          {"field": "annotation", "type": "set", "value": "Rank 1"},
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 7}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 13}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 20}],
+            "repeats": [
+              {
+                "childId": "0bed-4f34-c3d1-d2dd",
+                "childName": "Experience",
+                "field": "selections",
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "parent",
+                "shared": true,
+                "value": 10
+              }
+            ]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "decrement",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 20}]
+          }
+        ]
+      },
       {
         "name": "Unarmed Strike",
         "id": "97e9-6b13-7c7a-ec1d",
@@ -1563,8 +1618,8 @@
             "value": 1,
             "repeats": [
               {
-                "childId": "unit",
-                "childName": "unit",
+                "childId": "any",
+                "childName": "any",
                 "field": "26cf-17c6-d1b5-65c7",
                 "includeChildForces": true,
                 "includeChildSelections": true,
@@ -2252,6 +2307,26 @@
                     "constraints": [{"id": "db21-4e05-db70-33af", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
                   }
                 ]
+              },
+              {
+                "name": "Holding Table Reference",
+                "id": "b9b8-f0d7-36f7-694a",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 0,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "4fa6-5101-4d94-bf50-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                  {"id": "4fa6-5101-4d94-bf50-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}
+                ],
+                "rules": [
+                  {
+                    "name": "Holding Table (d66)",
+                    "id": "93e7-9ae7-94dd-a588",
+                    "description": "<br>\n- 11-16 Ruined Hovel\n- 21-22 Rat-catcher’s Shack\n- 23-24 Intact Town House\n- 25-26 Dilapidated Guild Shoppe\n- 31-32 Burnt Down Smithy\n- 33-34 Old Tavern\n- 35 - Moneylender’s House\n- 36 - Jewelsmith\n- 41 - Eel-farm\n- 42 - Tainted Well\n- 43 - Ruined Tower\n- 44 - Collapsed Mine\n- 45 - Leechmonger\n- 46 - Drawbridge Crossing\n- 51 - Old Cemetery\n- 52 - Herbalist's Shoppe\n- 53 - Salt Cellar\n- 54 - Auction House\n- 55 - Insidious Alchemist\n- 56 - Catacombs Tunnel\n- 61 - Saint's Well\n- 62 - Blackdrop Widow\n- 63 - Merchant's Warehouse\n- 64 - Ye Olde Curiosity Shoppe\n- 65 - Silver Mine\n- 66 - Wizard's Tower",
+                    "hidden": false
+                  }
+                ]
               }
             ]
           },
@@ -2384,7 +2459,8 @@
                   {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
                   {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
                   {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
-                ]
+                ],
+                "displayCosts": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 0}]
               }
             ],
             "selectionEntryGroups": [
@@ -2461,7 +2537,13 @@
           {"field": "category", "scope": "parent", "type": "add", "value": "69a7-1a88-d493-5847"},
           {"field": "category", "scope": "parent", "type": "remove", "value": "f44d-d057-3822-ad30"},
           {"field": "category", "scope": "parent", "type": "unset-primary", "value": "f44d-d057-3822-ad30"},
-          {"field": "category", "scope": "parent", "type": "set-primary", "value": "69a7-1a88-d493-5847"}
+          {"field": "category", "scope": "parent", "type": "set-primary", "value": "69a7-1a88-d493-5847"},
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [{"childId": "f44d-d057-3822-ad30", "childName": "Champion", "field": "selections", "scope": "parent", "shared": true, "type": "notInstanceOf", "value": 1}]
+          }
         ],
         "rules": [
           {
@@ -8708,25 +8790,6 @@
         ],
         "modifiers": [
           {
-            "field": "26cf-17c6-d1b5-65c7",
-            "scope": "root-entry",
-            "type": "increment",
-            "value": 1,
-            "repeats": [
-              {
-                "childId": "0bed-4f34-c3d1-d2dd",
-                "childName": "Experience",
-                "field": "selections",
-                "includeChildSelections": true,
-                "repeats": 1,
-                "roundUp": false,
-                "scope": "root-entry",
-                "shared": true,
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "hidden",
             "type": "set",
             "value": true,
@@ -8903,7 +8966,7 @@
             "id": "89f5-9e5f-936d-988d",
             "hidden": false,
             "import": true,
-            "sortIndex": 1,
+            "sortIndex": 3,
             "targetId": "a125-39f1-a5b7-c2f3",
             "type": "selectionEntryGroup"
           },
@@ -8921,9 +8984,18 @@
             "id": "1103-3596-3327-433b",
             "hidden": false,
             "import": true,
-            "sortIndex": 4,
+            "sortIndex": 1,
             "targetId": "d6ab-4eef-f4da-82b7",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Assume Command",
+            "id": "2e1d-270b-47c8-3d37",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 5,
+            "targetId": "57b1-ad92-c674-efc9",
+            "type": "selectionEntry"
           }
         ],
         "selectionEntries": [
@@ -8932,7 +9004,7 @@
             "id": "6260-c947-97c7-d9db",
             "hidden": false,
             "import": true,
-            "sortIndex": 3,
+            "sortIndex": 4,
             "type": "upgrade",
             "constraints": [{"id": "5353-6a5b-61a3-ea30", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
             "modifiers": [
@@ -8958,7 +9030,7 @@
             "id": "5067-bd49-d348-55d3",
             "hidden": false,
             "import": true,
-            "sortIndex": 5,
+            "sortIndex": 6,
             "type": "upgrade",
             "constraints": [{"id": "a66b-3d95-ae89-9e24", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "modifiers": [
@@ -9015,8 +9087,7 @@
                 "type": "increment",
                 "value": 1,
                 "repeats": [{"childId": "", "childName": "", "field": "selections", "repeats": 1, "roundUp": false, "scope": "self", "shared": true, "value": 1}]
-              },
-              {"field": "name", "join": "", "type": "prepend", "value": "1:"}
+              }
             ]
           },
           {
@@ -9093,8 +9164,7 @@
                 "type": "append",
                 "value": "0",
                 "conditions": [{"childId": "df52-d6a4-831e-ea7c", "childName": "Random Move", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
-              },
-              {"field": "name", "join": "", "type": "prepend", "value": "2:"}
+              }
             ]
           },
           {
@@ -9112,8 +9182,7 @@
                 "type": "decrement",
                 "value": 1,
                 "repeats": [{"childId": "", "childName": "", "field": "selections", "repeats": 1, "roundUp": false, "scope": "self", "shared": true, "value": 1}]
-              },
-              {"field": "name", "join": "", "type": "prepend", "value": "5:"}
+              }
             ]
           },
           {
@@ -9131,8 +9200,7 @@
                 "type": "decrement",
                 "value": 1,
                 "repeats": [{"childId": "", "childName": "", "field": "selections", "repeats": 1, "roundUp": false, "scope": "self", "shared": true, "value": 1}]
-              },
-              {"field": "name", "join": "", "type": "prepend", "value": "5:"}
+              }
             ]
           },
           {
@@ -9150,8 +9218,7 @@
                 "type": "increment",
                 "value": 1,
                 "repeats": [{"childId": "", "childName": "", "field": "selections", "repeats": 1, "roundUp": false, "scope": "self", "shared": true, "value": 1}]
-              },
-              {"field": "name", "join": "", "type": "prepend", "value": "3-4:"}
+              }
             ]
           },
           {
@@ -9169,8 +9236,27 @@
                 "type": "increment",
                 "value": 1,
                 "repeats": [{"childId": "", "childName": "", "field": "selections", "repeats": 1, "roundUp": false, "scope": "self", "shared": true, "value": 1}]
-              },
-              {"field": "name", "join": "", "type": "prepend", "value": "1:"}
+              }
+            ]
+          },
+          {
+            "name": "Advancement Roll Table Reference",
+            "id": "3e9f-b8f0-cc42-2064",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 0,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "8b2d-0add-c422-37c8-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+              {"id": "8b2d-0add-c422-37c8-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}
+            ],
+            "rules": [
+              {
+                "name": "Advancement Roll",
+                "id": "c047-bd98-fff6-b28e",
+                "description": "|d6|Advancement Roll|\n|---|:--|\n|1|**Wits**: Increase the fighter's Initiative value or Willpower value by 1.|\n|2|**Speed**: Increase the fighter's Move value by 1.|\n|3-4|**Constitution**: Increase the fighter's Life value by 1.|\n|5|**Combat Prowess**: Increase the fighter's Blade value or Bow value by 1 (to a maximum of 2+).|\n|6|**Fated**: Pick 1 of the following:<br>- Skill: Pick a skill for the fighter.<br>- Spell: If the fighter is a Wizard or Priest, pick a spell from a spell lore they know to be a signature spell.<br>- Pick 1 of the other results on this table.|",
+                "hidden": false
+              }
             ]
           }
         ]
@@ -10058,6 +10144,28 @@
           {"name": "Saint Trickster's Charm", "id": "fdd3-c9a1-b0af-7b1c", "hidden": false, "import": true, "targetId": "29fb-8edb-3281-6e0f", "type": "selectionEntry"},
           {"name": "Shield of Thorns", "id": "98c1-76a8-eb71-a1c4", "hidden": false, "import": true, "targetId": "ff73-0b54-e5bb-2fb8", "type": "selectionEntry"},
           {"name": "Von Zikmund Pocketwatch", "id": "d01f-2f99-30f6-8118", "hidden": false, "import": true, "targetId": "efa2-a784-f597-cbc1", "type": "selectionEntry"}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Relic Table Reference",
+            "id": "c804-6a60-0b52-5635",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 0,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "5d75-4a6b-f7e6-397e-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+              {"id": "5d75-4a6b-f7e6-397e-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}
+            ],
+            "rules": [
+              {
+                "name": "Relic Table (d66)",
+                "id": "97ef-8632-37ae-a868",
+                "description": "<br>**11-36 Minor Relics**\n- 11-12 - Saint Trickster's Charm\n- 13-14 - Enchanted Coin Purse\n- 15-16 - Von Zikmund Pocketwatch\n- 23-24 - Pilgrim's Eye\n- 25-26 - Saint Restoria's Charm\n- 31-32 - Dwarven Whetstone\n- 33-34 - Blackrose Candle\n- 35-36 - Peculiar Flask\n\n\n**41-46 Major Relics**\n- 41 - Deepwood Boots\n- 42 - Saint Fortuna's Charm\n- 43 - Banner of Lost Souls\n- 44 - Golden Newt\n- 45 - Shield of Thorns\n- 46 - Talisman of Protection\n\n\n**51-66 Relic Weapons**\n- 51 - Heirloom Duelling Pistol\n- 52 - Poison Quiver & Bow\n- 53 - Repeater Crossbow\n- 54 - Poison Needle\n- 55 - Dwarven Axe\n- 56 - Noble's Rapier\n- 61 - Black Flail\n- 62 - Headsman's Axe\n- 63 - Halberd of the City\n- 64-66 - Legendary Blade",
+                "hidden": false
+              }
+            ]
+          }
         ]
       },
       {
@@ -10105,6 +10213,28 @@
           {"name": "Physician's Kit", "id": "0af7-89e8-049c-b28a", "hidden": false, "import": true, "targetId": "ea08-1134-1116-ef82", "type": "selectionEntry"},
           {"name": "Silver Locket", "id": "d78d-8e68-3151-cf29", "hidden": false, "import": true, "targetId": "4b9e-3c64-b557-bc11", "type": "selectionEntry"},
           {"name": "Treasure Map", "id": "4603-b863-7e6f-ef04", "hidden": false, "import": true, "targetId": "6916-1004-f754-ccae", "type": "selectionEntry"}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Curisoties Table Reference",
+            "id": "79d6-89a0-8a66-63e6",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 0,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "2c65-4c55-c9be-5ce2-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+              {"id": "2c65-4c55-c9be-5ce2-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}
+            ],
+            "rules": [
+              {
+                "name": "Curiosities Table (d66)",
+                "id": "a324-1666-2cd4-b73d",
+                "description": "<br>**11-16 Trinkets**\n- 11 - Blackened Silver Spoon\n- 12 - Broken Von Zikmund Pocketwatch\n- 13 - Bronze Saint Statuette\n- 14 - Amber Pendant\n- 15 - Pewter Tankard with Silver Lid\n- 16 - Silver Locket\n\n\n**21-26 Jar of Canal Leeches**\nYou find a number of Jars of Canal Leeches equal to the units of the d66 roll (for example, a roll of 26 finds 6 jars).\n\n\n**31-36 Healing Tonic**\nYou find a number of Healing Tonics equal to the units of the d66 roll (for example, a roll of 36 finds 6 Healing Tonics).\n\n\n**41-46 Wondrous Tonics**\n- 41 - Tonic of Speed\n- 42 - Tonic of Strength\n- 43 - Tonic of Steady Aim\n- 44 - Tonic of Fortitude\n- 45 - Tonic of Mind\n- 46 - Tonic of Levitation\n\n\n**51-56 Curious Items**\n- 51 - Book of Funeral Rites\n- 52 - Gunsmith's Kit\n- 53 - Physician's Kit\n- 54 - Blinding Powder\n- 55 - Vial of Poison\n- 56 - Blackrose Balm\n\n\n**61-66 Prized Finds**\n- 61 - Writ of Sorcery\n- 62 - Ivory Memento Mori\n- 63 - Alchemist's Fire\n- 64 - Treasure Map\n- 65 - Dwarven Bomb\n- 66 - Etched Silver Bullets",
+                "hidden": false
+              }
+            ]
+          }
         ]
       },
       {
