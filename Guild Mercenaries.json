@@ -1145,6 +1145,24 @@
         "costs": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 30}],
         "entryLinks": [{"name": "Campaign Entries", "id": "1766-0a20-08a6-7411", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}],
         "infoLinks": [{"name": "Sniff 'em Out", "id": "9184-bfa4-3f47-f7a3", "hidden": false, "targetId": "e3a1-32d0-7696-22f5", "type": "rule"}],
+        "profiles": [
+          {
+            "name": "Hunting Dog",
+            "id": "5307-ee3b-89ef-fc45",
+            "hidden": false,
+            "typeId": "b012-448f-6072-da0c",
+            "typeName": "Fighter Scroll",
+            "characteristics": [
+              {"name": "Move", "$text": "7", "typeId": "62c9-14c7-812c-5e90"},
+              {"name": "Blade", "$text": "3", "typeId": "f3fe-a222-9449-4019"},
+              {"name": "Bow", "$text": "", "typeId": "d889-9da5-1795-03a3"},
+              {"name": "Armour", "$text": "6", "typeId": "f4c3-01af-1566-67e5"},
+              {"name": "Initiative", "$text": "4", "typeId": "b562-c0a5-7d5d-39eb"},
+              {"name": "Willpower", "$text": "1", "typeId": "6512-20c9-bd6f-ace9"},
+              {"name": "Life", "$text": "3", "typeId": "c149-c58e-1146-bf30"}
+            ]
+          }
+        ],
         "rules": [
           {
             "name": "Trackers",
