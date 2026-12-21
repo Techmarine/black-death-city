@@ -350,7 +350,25 @@
             "id": "f3fe-a222-9449-4019",
             "formatRules": [
               {"name": "New Format Rule", "id": "4e84-e0fb-94ed-bdc7", "comment": "Empty → -", "hidden": false, "match": "^$", "replace": "-", "type": "regex"},
-              {"name": "New Format Rule", "id": "9213-e60b-f526-d7f5", "comment": "Append +", "hidden": false, "match": "^(\\d+)$", "replace": "$1+", "type": "regex"}
+              {"name": "New Format Rule", "id": "9213-e60b-f526-d7f5", "comment": "Append +", "hidden": false, "match": "^(\\d+)$", "replace": "$1+", "type": "regex"},
+              {
+                "name": "New Format Rule",
+                "id": "067a-3f6f-0248-64f3",
+                "comment": "Limit to 2+",
+                "hidden": false,
+                "match": "^(?:[01]|-\\d)\\+$",
+                "replace": "2+",
+                "type": "regex"
+              },
+              {
+                "name": "New Format Rule",
+                "id": "6d5e-11f0-450a-5dbb",
+                "comment": "Limit to -",
+                "hidden": false,
+                "match": "(?:[7-9]|[1-9]\\d+)\\+",
+                "replace": "-",
+                "type": "regex"
+              }
             ]
           },
           {
@@ -358,7 +376,25 @@
             "id": "d889-9da5-1795-03a3",
             "formatRules": [
               {"name": "New Format Rule", "id": "5143-a5d0-a4c0-a2a8", "comment": "Empty → -", "hidden": false, "match": "^$", "replace": "-", "type": "regex"},
-              {"name": "New Format Rule", "id": "e5ff-32b2-faf4-4875", "comment": "Append +", "hidden": false, "match": "^(\\d+)$", "replace": "$1+", "type": "regex"}
+              {"name": "New Format Rule", "id": "e5ff-32b2-faf4-4875", "comment": "Append +", "hidden": false, "match": "^(\\d+)$", "replace": "$1+", "type": "regex"},
+              {
+                "name": "New Format Rule",
+                "id": "f2d4-7142-a024-1668",
+                "comment": "Limit to 2+",
+                "hidden": false,
+                "match": "^(?:[01]|-\\d)\\+$",
+                "replace": "2+",
+                "type": "regex"
+              },
+              {
+                "name": "New Format Rule",
+                "id": "7372-a365-0749-4e73",
+                "comment": "Limit to -",
+                "hidden": false,
+                "match": "(?:[7-9]|[1-9]\\d+)\\+",
+                "replace": "-",
+                "type": "regex"
+              }
             ]
           },
           {
@@ -366,7 +402,25 @@
             "id": "f4c3-01af-1566-67e5",
             "formatRules": [
               {"name": "New Format Rule", "id": "0bb3-1afc-6dce-20d0", "comment": "Empty → -", "hidden": false, "match": "^$", "replace": "-", "type": "regex"},
-              {"name": "New Format Rule", "id": "a7d9-bed3-f52d-ca2d", "comment": "Append +", "hidden": false, "match": "^(\\d+)$", "replace": "$1+", "type": "regex"}
+              {"name": "New Format Rule", "id": "a7d9-bed3-f52d-ca2d", "comment": "Append +", "hidden": false, "match": "^(\\d+)$", "replace": "$1+", "type": "regex"},
+              {
+                "name": "New Format Rule",
+                "id": "513f-bf02-45e2-31b3",
+                "comment": "Limit to 2+",
+                "hidden": false,
+                "match": "^(?:[01]|-\\d)\\+$",
+                "replace": "2+",
+                "type": "regex"
+              },
+              {
+                "name": "New Format Rule",
+                "id": "f33c-30e7-5dd7-1c57",
+                "comment": "Limit to -",
+                "hidden": false,
+                "match": "(?:[7-9]|[1-9]\\d+)\\+",
+                "replace": "-",
+                "type": "regex"
+              }
             ]
           },
           {
@@ -496,7 +550,22 @@
         "name": "Holding",
         "id": "a462-3be8-357b-ae03",
         "hidden": false,
-        "characteristicTypes": [{"name": "Income", "id": "7076-c126-c5b0-8d30", "defaultValue": "None"}, {"name": "Ransack", "id": "0242-86b6-8e20-aa44", "defaultValue": "None"}]
+        "characteristicTypes": [
+          {"name": "Income", "id": "7076-c126-c5b0-8d30", "defaultValue": "None", "kind": "annotation"},
+          {
+            "name": "Ransack",
+            "id": "0242-86b6-8e20-aa44",
+            "defaultValue": "\n",
+            "kind": "longText",
+            "formatRules": [{"name": "New Format Rule", "id": "79d2-df27-e381-f6b9", "hidden": false, "match": "\n", "replace": "\n", "type": "regex"}]
+          },
+          {
+            "name": "Rules",
+            "id": "85a0-df21-6894-0b75",
+            "kind": "longText",
+            "formatRules": [{"name": "New Format Rule", "id": "d9e5-7178-e8ff-89b6", "comment": "Empty → -", "hidden": false, "match": "^$", "replace": "-", "type": "regex"}]
+          }
+        ]
       }
     ],
     "sharedProfiles": [
@@ -738,18 +807,6 @@
         "name": "Unshakeable",
         "id": "117b-d26b-f4c1-6522",
         "description": "This fighter ignores the *Fear* special rule and all rules that would make them scatter (eg. the *Scare* weapon trait).",
-        "hidden": false
-      },
-      {
-        "name": "Drink Unclean Waters",
-        "id": "9d95-0092-b1bd-6a51",
-        "description": "Once in step 6 of the aftermath sequence, a fighter can drink from the well. If they do so, you can remove 1 of their **temporary injuries**, but they gain 1 level of Black Rot.",
-        "hidden": false
-      },
-      {
-        "name": "Spy the City",
-        "id": "c1d6-e402-1f7c-503f",
-        "description": "This holding grants 1 **exploration re-roll** when the controlling warband explores the City.",
         "hidden": false
       },
       {"name": "Useless", "id": "08db-dafb-8302-5a68", "description": "This item has no use except to be sold.", "hidden": false},
@@ -1558,7 +1615,8 @@
             "type": "decrement",
             "value": 1,
             "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 20}]
-          }
+          },
+          {"field": "info", "type": "add", "value": "add d6 {this} upon recruiting this Fighter"}
         ]
       },
       {
@@ -1702,7 +1760,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "3d6+10", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "3d6+10", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Drink Pure Waters, The Water Blackens", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -1733,7 +1795,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "d6", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "d6", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ]
               },
@@ -1751,7 +1817,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "2d6+10", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "2d6+10", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ]
               },
@@ -1769,7 +1839,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "3d6+10", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "3d6+10", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "\n", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ]
               },
@@ -1789,7 +1863,8 @@
                     "typeName": "Holding",
                     "characteristics": [
                       {"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"},
-                      {"name": "Ransack", "$text": "2d6x5. In addition, roll once on the **Curiosities table**.", "typeId": "0242-86b6-8e20-aa44"}
+                      {"name": "Ransack", "$text": "2d6x5. In addition, roll once on the **Curiosities table**.", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "", "typeId": "85a0-df21-6894-0b75"}
                     ]
                   }
                 ]
@@ -1814,7 +1889,8 @@
                         "name": "Ransack",
                         "$text": "2d6x5 silver. In addition, roll once on the table below:\n|d6|Burnt Down Smithy|\n|---|:--|\n|1-2|**Pile of Daggers**: Add d3 Daggers to your stash.|\n|3-4|**Shield Rack**: Add d3 Shields to your stash.|\n|5-6|**Wall of Swords**: Add d3 Swords to your stash.|",
                         "typeId": "0242-86b6-8e20-aa44"
-                      }
+                      },
+                      {"name": "Rules", "$text": "", "typeId": "85a0-df21-6894-0b75"}
                     ]
                   }
                 ]
@@ -1832,7 +1908,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "3d6+20", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "3d6+20", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Drink Deep", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -1857,7 +1937,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "3d6x5", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "3d6x5", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ]
               },
@@ -1874,7 +1958,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "3d6x10", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "3d6x10", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ]
               },
@@ -1891,7 +1979,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "d6x5", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "d6x5", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Run Dry", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -1909,7 +2001,6 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "infoLinks": [{"name": "Spy the City", "id": "050d-2bc4-df87-80b8", "hidden": false, "targetId": "c1d6-e402-1f7c-503f", "type": "rule"}],
                 "profiles": [
                   {
                     "name": "Ruined Tower",
@@ -1917,7 +2008,19 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Spy the City", "typeId": "85a0-df21-6894-0b75"}
+                    ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Spy the City",
+                    "id": "c1d6-e402-1f7c-503f",
+                    "description": "This holding grants 1 **exploration re-roll** when the controlling warband explores the City.",
+                    "hidden": false
                   }
                 ]
               },
@@ -1934,7 +2037,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "d6x5", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "d6x5", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Depleted", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -1959,7 +2066,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "10", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "10", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Fresh from the Canals", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -1984,7 +2095,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "d3x5", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "d3x5", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ]
               },
@@ -2001,7 +2116,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "3d6", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "3d6", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Grave Digging", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -2026,7 +2145,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "12", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "12", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Apothecary's Wares", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -2051,7 +2174,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": " d6x5", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": " d6x5", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ]
               },
@@ -2068,7 +2195,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "d3x5", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "d3x5", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "\"Going, Going, Gone\"", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -2093,7 +2224,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "10", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "10", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Alchemist's Wares", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -2118,7 +2253,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "d6", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "d6", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Arrival by Tunnel", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -2136,7 +2275,6 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "infoLinks": [{"name": "Drink Unclean Waters", "id": "36f2-5450-c280-6abf", "hidden": false, "targetId": "9d95-0092-b1bd-6a51", "type": "rule"}],
                 "profiles": [
                   {
                     "name": "Tainted Well",
@@ -2144,7 +2282,19 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "3d6", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "3d6", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Drink Unclean Waters", "typeId": "85a0-df21-6894-0b75"}
+                    ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Drink Unclean Waters",
+                    "id": "9d95-0092-b1bd-6a51",
+                    "description": "Once in step 6 of the aftermath sequence, a fighter can drink from the well. If they do so, you can remove 1 of their **temporary injuries**, but they gain 1 level of Black Rot.",
+                    "hidden": false
                   }
                 ]
               },
@@ -2161,7 +2311,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "15", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "15", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Poisonous Wares", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -2186,7 +2340,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "2d6x5", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "2d6x5", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Discovered", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -2211,7 +2369,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "20", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "20", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Curious Wares", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -2236,7 +2398,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "3d6x5", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}],
+                    "characteristics": [
+                      {"name": "Income", "$text": "3d6x5", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "Collapse, Hiring Workers", "typeId": "85a0-df21-6894-0b75"}
+                    ],
                     "modifiers": [
                       {
                         "field": "7076-c126-c5b0-8d30",
@@ -2285,7 +2451,11 @@
                     "hidden": false,
                     "typeId": "a462-3be8-357b-ae03",
                     "typeName": "Holding",
-                    "characteristics": [{"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"}, {"name": "Ransack", "$text": "None", "typeId": "0242-86b6-8e20-aa44"}]
+                    "characteristics": [
+                      {"name": "Income", "$text": "None", "typeId": "7076-c126-c5b0-8d30"},
+                      {"name": "Ransack", "$text": "\n", "typeId": "0242-86b6-8e20-aa44"},
+                      {"name": "Rules", "$text": "The Trials of the Tower", "typeId": "85a0-df21-6894-0b75"}
+                    ]
                   }
                 ],
                 "rules": [
@@ -2524,7 +2694,7 @@
         "import": true,
         "type": "upgrade",
         "constraints": [{"id": "1504-7e8c-8b57-cb39", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-        "modifiers": [{"affects": "profiles.Holding", "field": "0242-86b6-8e20-aa44", "scope": "parent", "type": "set", "value": "None"}]
+        "modifiers": [{"affects": "profiles.Holding", "field": "0242-86b6-8e20-aa44", "scope": "parent", "type": "set", "value": "\n"}]
       },
       {
         "name": "Assume Command",
@@ -2702,6 +2872,7 @@
           {"name": "Item", "id": "b59a-3770-53f8-3691", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"},
           {"name": "Consumable", "id": "7380-0523-97e5-5dbd", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
+        "entryLinks": [{"name": "Random Cost (2d6)", "id": "9fd2-5a94-fa2e-fefb", "hidden": false, "import": true, "targetId": "8fe3-3768-b900-e7bf", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Tonic of Fortitude",
@@ -2722,6 +2893,7 @@
           {"name": "Item", "id": "119e-66d5-d57e-ae9d", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"},
           {"name": "Consumable", "id": "3743-723d-1875-15d4", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
+        "entryLinks": [{"name": "Random Cost (2d6)", "id": "15ff-01b4-994d-2499", "hidden": false, "import": true, "targetId": "8fe3-3768-b900-e7bf", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Tonic of Levitation",
@@ -2742,6 +2914,7 @@
           {"name": "Item", "id": "fb6c-92a4-3098-0a88", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"},
           {"name": "Consumable", "id": "6a75-a745-de86-9d10", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
+        "entryLinks": [{"name": "Random Cost (2d6)", "id": "2863-b383-84ec-4aa7", "hidden": false, "import": true, "targetId": "8fe3-3768-b900-e7bf", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Tonic of Mind",
@@ -2762,6 +2935,7 @@
           {"name": "Item", "id": "f2b2-92b2-797f-5c38", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"},
           {"name": "Consumable", "id": "d009-36f6-913c-7f8e", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
+        "entryLinks": [{"name": "Random Cost (2d6)", "id": "86b7-a412-b7d4-c880", "hidden": false, "import": true, "targetId": "8fe3-3768-b900-e7bf", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Tonic of Speed",
@@ -2782,6 +2956,7 @@
           {"name": "Item", "id": "10b7-134d-0cd0-9255", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"},
           {"name": "Consumable", "id": "cbd8-8659-92f4-d427", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
+        "entryLinks": [{"name": "Random Cost (2d6)", "id": "6d6d-7b30-880e-d6ab", "hidden": false, "import": true, "targetId": "8fe3-3768-b900-e7bf", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Tonic of Steady Aim",
@@ -2802,6 +2977,7 @@
           {"name": "Item", "id": "b178-5a91-fdd3-6af4", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"},
           {"name": "Consumable", "id": "d439-4ecb-f492-2cf4", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
+        "entryLinks": [{"name": "Random Cost (2d6)", "id": "59f3-18b0-5e7c-e87e", "hidden": false, "import": true, "targetId": "8fe3-3768-b900-e7bf", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Tonic of Strength",
@@ -5604,6 +5780,7 @@
           {"name": "Consumable", "id": "a264-7153-8420-e435", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
         "costs": [{"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0}, {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}],
+        "entryLinks": [{"name": "Random Cost (3d6)", "id": "1c95-e1a8-17e1-9d28", "hidden": false, "import": true, "targetId": "bf71-0b11-26f7-3265", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Scare", "id": "bf8f-93a8-a53f-bd2b", "hidden": false, "targetId": "2e54-c855-8f0c-e494", "type": "rule"},
           {"name": "Flame", "id": "fc4e-4a71-56d3-4711", "hidden": false, "targetId": "706f-83cc-37eb-0360", "type": "rule"}
@@ -5645,6 +5822,7 @@
           {"name": "Item", "id": "610e-0fa0-b6e3-d607", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"},
           {"name": "Consumable", "id": "20bb-2762-b57f-f4a4", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
+        "entryLinks": [{"name": "Random Cost (2d6)", "id": "75ad-3d57-c677-5473", "hidden": false, "import": true, "targetId": "8fe3-3768-b900-e7bf", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Blinding Powder",
@@ -5664,6 +5842,7 @@
           {"name": "Curiosity", "id": "5786-06a3-9afd-24c3", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Item", "id": "84c3-fd5f-337d-d87f", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"}
         ],
+        "entryLinks": [{"name": "Random Cost (2d6)", "id": "b404-14ef-30e1-43cf", "hidden": false, "import": true, "targetId": "8fe3-3768-b900-e7bf", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {
             "name": "Rare (0-[x])",
@@ -5694,6 +5873,7 @@
           {"name": "Item", "id": "5eaa-54ac-3e40-4a7c", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"},
           {"name": "Consumable", "id": "c45e-ce82-9e8b-53ac", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
+        "entryLinks": [{"name": "Random Cost (4d6)", "id": "7b70-3c40-6bf2-a017", "hidden": false, "import": true, "targetId": "3005-fcc9-08ff-7b8b", "type": "selectionEntryGroup"}],
         "infoLinks": [{"name": "Blast", "id": "75ff-349e-5804-99b7", "hidden": false, "targetId": "8ec9-4cf0-5f0c-1ecf", "type": "rule"}],
         "profiles": [
           {
@@ -5745,12 +5925,239 @@
           {
             "name": "Bullets",
             "id": "a6ee-98f8-5374-d479",
+            "defaultAmount": "3",
             "hidden": false,
             "import": true,
             "type": "upgrade",
             "constraints": [
               {"id": "5de4-c3aa-86e3-4ce6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
               {"id": "c6b8-3702-e90d-469a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "modifiers": [{"field": "info", "type": "add", "value": "Add d3 of {this} upon acquiring this item and roll random cost for each of {this}."}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Random Cost (d6 per Bullet)",
+            "id": "d465-be37-733b-18a8",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "d6",
+                "id": "ff6c-bc2d-daeb-14c0",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "4002-cf12-0e97-9e80", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6},
+                  {"id": "d423-2a40-f536-281e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0}
+                ],
+                "costs": [
+                  {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+                  {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+                  {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
+                  },
+                  {
+                    "field": "d423-2a40-f536-281e",
+                    "type": "set",
+                    "value": 1,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                  },
+                  {
+                    "field": "3892-0a24-b2ab-55d1",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+                  }
+                ]
+              },
+              {
+                "name": "d6",
+                "id": "6cb7-294e-909e-60ff",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "f1d5-c578-12d1-1007", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6},
+                  {"id": "f708-27f2-f634-b0d3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0}
+                ],
+                "costs": [
+                  {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+                  {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+                  {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 2}]
+                  },
+                  {
+                    "field": "f708-27f2-f634-b0d3",
+                    "type": "set",
+                    "value": 1,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 2}]
+                  },
+                  {
+                    "field": "3892-0a24-b2ab-55d1",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+                  }
+                ]
+              },
+              {
+                "name": "d6",
+                "id": "4210-72dd-671d-175d",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "9324-165a-4567-5c88", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6},
+                  {"id": "c53c-35c1-d3d3-5788", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0}
+                ],
+                "costs": [
+                  {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+                  {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+                  {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 3}]
+                  },
+                  {
+                    "field": "c53c-35c1-d3d3-5788",
+                    "type": "set",
+                    "value": 1,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 3}]
+                  },
+                  {
+                    "field": "3892-0a24-b2ab-55d1",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+                  }
+                ]
+              },
+              {
+                "name": "d6",
+                "id": "3d3b-6e13-07cf-7e5a",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "0aa7-f247-b68f-9d66", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6},
+                  {"id": "27fe-b380-f561-5df8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0}
+                ],
+                "costs": [
+                  {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+                  {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+                  {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 4}]
+                  },
+                  {
+                    "field": "27fe-b380-f561-5df8",
+                    "type": "set",
+                    "value": 1,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 4}]
+                  },
+                  {
+                    "field": "3892-0a24-b2ab-55d1",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+                  }
+                ]
+              },
+              {
+                "name": "d6",
+                "id": "7765-e89b-d795-b994",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "db3a-5c08-02a7-2c80", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6},
+                  {"id": "12ce-79c5-b940-71f6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0}
+                ],
+                "costs": [
+                  {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+                  {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+                  {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 5}]
+                  },
+                  {
+                    "field": "12ce-79c5-b940-71f6",
+                    "type": "set",
+                    "value": 1,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 5}]
+                  },
+                  {
+                    "field": "3892-0a24-b2ab-55d1",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+                  }
+                ]
+              },
+              {
+                "name": "d6",
+                "id": "bdb8-ead7-a6f0-26ec",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "12f8-514c-0595-7e20", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                  {"id": "d417-2f13-38a3-cb57", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "costs": [
+                  {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+                  {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+                  {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "lessThan", "value": 6}]
+                  },
+                  {
+                    "field": "12f8-514c-0595-7e20",
+                    "type": "set",
+                    "value": 1,
+                    "conditions": [{"childId": "a6ee-98f8-5374-d479", "childName": "Bullets", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 6}]
+                  },
+                  {
+                    "field": "3892-0a24-b2ab-55d1",
+                    "type": "set",
+                    "value": 0,
+                    "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+                  }
+                ]
+              }
             ]
           }
         ]
@@ -5765,6 +6172,7 @@
           {"name": "Curiosity", "id": "5216-4496-3567-eae9", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Item", "id": "2099-ba9e-c46f-9019", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"}
         ],
+        "entryLinks": [{"name": "Random Cost (2d6)", "id": "9890-2cce-f449-ea0c", "hidden": false, "import": true, "targetId": "8fe3-3768-b900-e7bf", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Gunsmith's Kit",
@@ -5785,6 +6193,7 @@
           {"name": "Item", "id": "4567-14c0-19b3-4f62", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"},
           {"name": "Consumable", "id": "7b7c-4762-d9df-8c2e", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
+        "entryLinks": [{"name": "Random Cost (d6)", "id": "a6ac-74e2-2f79-71e3", "hidden": false, "import": true, "targetId": "8407-f63b-d026-7548", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Healing Tonic",
@@ -5804,6 +6213,7 @@
           {"name": "Curiosity", "id": "c363-3922-7707-0535", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Item", "id": "9c1f-5448-cbf5-47e2", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"}
         ],
+        "entryLinks": [{"name": "Random Cost (3d6)", "id": "cc9b-1c9d-eb6b-19cf", "hidden": false, "import": true, "targetId": "bf71-0b11-26f7-3265", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Ivory Memento Mori",
@@ -5824,6 +6234,7 @@
           {"name": "Item", "id": "ec2c-974c-94a8-3eac", "hidden": false, "primary": false, "targetId": "1c05-5fb3-b1cb-1d3e"},
           {"name": "Consumable", "id": "8899-c83f-8142-b320", "hidden": false, "primary": false, "targetId": "6142-50d6-3d10-aff0"}
         ],
+        "entryLinks": [{"name": "Random Cost (d6)", "id": "6a48-9860-db89-909d", "hidden": false, "import": true, "targetId": "8407-f63b-d026-7548", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Vial of Poison",
@@ -6052,6 +6463,59 @@
                 ]
               }
             ]
+          },
+          {"name": "Random Cost (3d6)", "id": "f322-4e6c-516f-8e32", "hidden": false, "import": true, "targetId": "bf71-0b11-26f7-3265", "type": "selectionEntryGroup"},
+          {
+            "name": "Lore of the Dark Moon",
+            "id": "db41-5a74-a3ef-38fe",
+            "hidden": false,
+            "import": true,
+            "targetId": "45b7-9326-1c37-3c19",
+            "type": "selectionEntryGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d3b1-ffac-d1fb-7d96",
+                    "childName": "Nachtwraiths",
+                    "field": "selections",
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Lore of the Pale Moon",
+            "id": "4d92-52aa-e205-2f2a",
+            "hidden": false,
+            "import": true,
+            "targetId": "986d-fd9d-8b1b-46ed",
+            "type": "selectionEntryGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d3b1-ffac-d1fb-7d96",
+                    "childName": "Nachtwraiths",
+                    "field": "selections",
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "rules": [
@@ -6073,6 +6537,7 @@
           {"name": "Curiosity", "id": "7c1d-8322-5868-3a48", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Stash Item", "id": "5f02-a0f9-a570-8ff7", "hidden": false, "primary": false, "targetId": "c544-0343-624a-c60e"}
         ],
+        "entryLinks": [{"name": "Random Cost (d6x5)", "id": "1ee7-f0cf-2e30-0acb", "hidden": false, "import": true, "targetId": "0b6d-0093-cfd8-3abb", "type": "selectionEntryGroup"}],
         "infoLinks": [{"name": "Useless", "id": "49a7-91bd-3ac3-fbec", "hidden": false, "targetId": "08db-dafb-8302-5a68", "type": "rule"}]
       },
       {
@@ -6086,6 +6551,7 @@
           {"name": "Stash Item", "id": "d424-66ab-9f1e-e10a", "hidden": false, "primary": false, "targetId": "c544-0343-624a-c60e"}
         ],
         "costs": [{"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0}, {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}],
+        "entryLinks": [{"name": "Random Cost (d6)", "id": "c1d3-6898-a642-0b5a", "hidden": false, "import": true, "targetId": "8407-f63b-d026-7548", "type": "selectionEntryGroup"}],
         "infoLinks": [{"name": "Useless", "id": "a589-faf7-4a01-43b9", "hidden": false, "targetId": "08db-dafb-8302-5a68", "type": "rule"}]
       },
       {
@@ -6098,6 +6564,7 @@
           {"name": "Curiosity", "id": "aae7-7d8e-2aad-5d70", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Stash Item", "id": "d436-ab8e-5609-3762", "hidden": false, "primary": false, "targetId": "c544-0343-624a-c60e"}
         ],
+        "entryLinks": [{"name": "Random Cost (3d6)", "id": "4964-774d-0232-5ed9", "hidden": false, "import": true, "targetId": "bf71-0b11-26f7-3265", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Blackrose Balm",
@@ -6117,6 +6584,7 @@
           {"name": "Curiosity", "id": "6634-5724-34a7-cf7e", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Stash Item", "id": "0ae1-ef03-9595-70cc", "hidden": false, "primary": false, "targetId": "c544-0343-624a-c60e"}
         ],
+        "entryLinks": [{"name": "Random Cost (2d6)", "id": "4843-d085-f80e-f8b1", "hidden": false, "import": true, "targetId": "8fe3-3768-b900-e7bf", "type": "selectionEntryGroup"}],
         "infoLinks": [{"name": "Useless", "id": "a624-51e8-425f-a78a", "hidden": false, "targetId": "08db-dafb-8302-5a68", "type": "rule"}]
       },
       {
@@ -6129,6 +6597,7 @@
           {"name": "Curiosity", "id": "fb55-3b40-ebab-4ac7", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Stash Item", "id": "367f-16bf-17b5-6900", "hidden": false, "primary": false, "targetId": "c544-0343-624a-c60e"}
         ],
+        "entryLinks": [{"name": "Random Cost (3d6)", "id": "8a7c-13fd-76c4-fab2", "hidden": false, "import": true, "targetId": "bf71-0b11-26f7-3265", "type": "selectionEntryGroup"}],
         "infoLinks": [{"name": "Useless", "id": "d2bc-dc38-de93-3080", "hidden": false, "targetId": "08db-dafb-8302-5a68", "type": "rule"}]
       },
       {
@@ -6141,6 +6610,7 @@
           {"name": "Curiosity", "id": "dc9b-abdd-cde5-d6aa", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Stash Item", "id": "7a7a-c78e-6f22-5302", "hidden": false, "primary": false, "targetId": "c544-0343-624a-c60e"}
         ],
+        "entryLinks": [{"name": "Random Cost (d6)", "id": "026d-100b-2025-1a5b", "hidden": false, "import": true, "targetId": "8407-f63b-d026-7548", "type": "selectionEntryGroup"}],
         "rules": [{"name": "Jar of Canal Leeches", "id": "d9f5-4ab5-d530-7cc1", "description": "This item can be used to leech blood.", "hidden": false}]
       },
       {
@@ -6152,6 +6622,9 @@
         "categoryLinks": [
           {"name": "Curiosity", "id": "ddd8-8159-fa83-c6bd", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Stash Item", "id": "2840-70c9-442b-1142", "hidden": false, "primary": false, "targetId": "c544-0343-624a-c60e"}
+        ],
+        "entryLinks": [
+          {"name": "Random Cost (2d6x5)", "id": "2a94-043c-5167-78c9", "hidden": false, "import": true, "targetId": "79eb-d423-80ab-759a", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [{"name": "Useless", "id": "e4ea-693d-28a1-86d0", "hidden": false, "targetId": "08db-dafb-8302-5a68", "type": "rule"}]
       },
@@ -6165,6 +6638,7 @@
           {"name": "Curiosity", "id": "e12d-07d3-a973-edde", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Stash Item", "id": "d7cc-7432-d3ba-b3fe", "hidden": false, "primary": false, "targetId": "c544-0343-624a-c60e"}
         ],
+        "entryLinks": [{"name": "Random Cost (2d6)", "id": "1408-8c11-598d-08c7", "hidden": false, "import": true, "targetId": "8fe3-3768-b900-e7bf", "type": "selectionEntryGroup"}],
         "rules": [
           {
             "name": "Physician's Kit",
@@ -6184,6 +6658,9 @@
           {"name": "Curiosity", "id": "bfbd-429e-ffaf-e223", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Stash Item", "id": "5b92-04c5-25f2-715f", "hidden": false, "primary": false, "targetId": "c544-0343-624a-c60e"}
         ],
+        "entryLinks": [
+          {"name": "Random Cost (3d6x5)", "id": "4b49-86b4-6124-c79e", "hidden": false, "import": true, "targetId": "4792-390a-c8e8-efb7", "type": "selectionEntryGroup"}
+        ],
         "infoLinks": [{"name": "Useless", "id": "7a25-7e09-e11d-d3cb", "hidden": false, "targetId": "08db-dafb-8302-5a68", "type": "rule"}]
       },
       {
@@ -6195,6 +6672,9 @@
         "categoryLinks": [
           {"name": "Curiosity", "id": "2d43-cdd6-0171-fef2", "hidden": false, "primary": false, "targetId": "9b88-23d1-2ddc-011e"},
           {"name": "Stash Item", "id": "72bd-f9d5-ba52-2abb", "hidden": false, "primary": false, "targetId": "c544-0343-624a-c60e"}
+        ],
+        "entryLinks": [
+          {"name": "Random Cost (2d6x5)", "id": "9126-e30b-ad60-aecf", "hidden": false, "import": true, "targetId": "79eb-d423-80ab-759a", "type": "selectionEntryGroup"}
         ],
         "rules": [
           {
@@ -9901,7 +10381,6 @@
       {
         "name": "Lore of Blessed Maggots",
         "id": "1cf7-9f95-bb81-94c4",
-        "collapsible": true,
         "hidden": false,
         "constraints": [{"id": "6a45-5af8-4947-4792", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
@@ -10583,6 +11062,454 @@
         ],
         "rules": [
           {"name": "Hollow Existence", "id": "973f-dc38-032e-7c22", "description": "This fighter cannot:\n- Earn experience.\n- Make off-hand attacks.", "hidden": false}
+        ]
+      },
+      {
+        "name": "Random Cost (2d6)",
+        "id": "8fe3-3768-b900-e7bf",
+        "collapsible": true,
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "d6",
+            "id": "dbeb-7849-d3a9-9c0b",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "f104-f71e-bb45-068b", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "dc0f-3e43-dd29-f04a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "displayCosts": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 0}],
+            "modifiers": [
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "d6",
+            "id": "c65f-604d-7a92-c686",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "056e-cef2-e481-3fd0", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "32cd-cc1e-026e-a26b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "displayCosts": [{"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 0}],
+            "modifiers": [
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Random Cost (d6)",
+        "id": "8407-f63b-d026-7548",
+        "collapsible": true,
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "d6",
+            "id": "ccaa-2ce4-f7bf-0560",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "834a-f582-f483-0aae", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "f7fc-9629-9941-6a80", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Random Cost (3d6)",
+        "id": "bf71-0b11-26f7-3265",
+        "collapsible": true,
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "d6",
+            "id": "6917-73c5-e823-b24d",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "5b4d-94f2-d0d1-9d4d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "09f8-6625-767d-6005", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "d6",
+            "id": "cf3f-d547-a2b2-f492",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "8b75-dbff-da28-fb2a", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "9cdf-01cf-8b37-ccc2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "d6",
+            "id": "7349-ab05-fcea-0b8a",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "8417-5d4e-b84f-e166", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "3e90-eecb-6074-49bc", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Random Cost (d6x5)",
+        "id": "0b6d-0093-cfd8-3abb",
+        "collapsible": true,
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "d6",
+            "id": "3ce8-8363-4466-1c63",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "b9e2-1940-2590-d345", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "cc78-7df1-a529-b5c8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {"field": "3892-0a24-b2ab-55d1", "type": "multiply", "value": 5},
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Random Cost (2d6x5)",
+        "id": "79eb-d423-80ab-759a",
+        "collapsible": true,
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "d6",
+            "id": "0e54-4f1d-dd01-4d3b",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "d0ee-e800-bc71-f9aa", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "e2dd-067f-89fc-1314", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {"field": "3892-0a24-b2ab-55d1", "type": "multiply", "value": 5},
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "d6",
+            "id": "ee10-5665-e294-af4d",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "5889-8e78-7849-49b7", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "fa19-8ac3-464d-831a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {"field": "3892-0a24-b2ab-55d1", "type": "multiply", "value": 5},
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Random Cost (3d6x5)",
+        "id": "4792-390a-c8e8-efb7",
+        "collapsible": true,
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "d6",
+            "id": "35f0-0a28-0665-b966",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "d041-5cc0-24bb-0fe9", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "1204-0cb5-ed3b-3ade", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {"field": "3892-0a24-b2ab-55d1", "type": "multiply", "value": 5},
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "d6",
+            "id": "f243-e90b-a523-d445",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "a198-2a7b-aca4-013c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "b4f7-3e2c-5c8f-cf05", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {"field": "3892-0a24-b2ab-55d1", "type": "multiply", "value": 5},
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "d6",
+            "id": "f2d9-82b8-c9a3-a5c4",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "338e-4b0f-9c73-f667", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "832d-032c-1774-12da", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {"field": "3892-0a24-b2ab-55d1", "type": "multiply", "value": 5},
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Random Cost (4d6)",
+        "id": "3005-fcc9-08ff-7b8b",
+        "collapsible": true,
+        "hidden": false,
+        "selectionEntries": [
+          {
+            "name": "d6",
+            "id": "2897-9760-dfbb-62c8",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "7f86-698b-8010-cf61", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "7c70-80b6-86f0-9de8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "d6",
+            "id": "2ded-865a-1c86-72fe",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "6664-0ccb-ae48-67e0", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "8ea0-d9a8-cef8-437b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "d6",
+            "id": "b148-3c4c-a2b0-e8a7",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "1ab9-58ed-0ffa-09d2", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "c6f1-6fb6-a4a5-0d0d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "d6",
+            "id": "d4f8-ba28-a652-b139",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "3e27-a24e-3627-ba70", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "bf8f-418f-db3b-e5de", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "costs": [
+              {"name": "Silver", "typeId": "3892-0a24-b2ab-55d1", "value": 1},
+              {"name": "XP", "typeId": "26cf-17c6-d1b5-65c7", "value": 0},
+              {"name": "Rating", "typeId": "7383-0160-b523-290f", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "3892-0a24-b2ab-55d1",
+                "type": "set",
+                "value": 0,
+                "conditions": [{"childId": "a95c-1038-a3bd-8178", "childName": "Stash", "field": "selections", "scope": "root-entry", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
+            ]
+          }
         ]
       }
     ]

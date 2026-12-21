@@ -26,8 +26,7 @@
         "import": true,
         "sortIndex": 1,
         "targetId": "ed0d-ef35-0edc-3e72",
-        "type": "selectionEntry",
-        "rules": [{"name": "Lord of the Cloister", "id": "cd6a-07ef-5012-8b8e", "description": "When this fighter is recruited, pick 2 skills for them.", "hidden": false}]
+        "type": "selectionEntry"
       },
       {
         "name": "Demonic Rot-Herald",
@@ -548,7 +547,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "1cf7-9f95-bb81-94c4",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 2 spells from {this} to be signature spells upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "eebc-c978-7ee5-c522", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -614,7 +614,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "1cf7-9f95-bb81-94c4",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 spell from {this} to be a signature spell upon recruiting this Fighter"}]
           },
           {
             "name": "Skills",
@@ -1267,7 +1268,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "1aa8-790c-5ce8-bfec",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 2 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "19b8-44be-6647-dc8c", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -1288,7 +1290,8 @@
               {"name": "Life", "$text": "7", "typeId": "c149-c58e-1146-bf30"}
             ]
           }
-        ]
+        ],
+        "rules": [{"name": "Lord of the Cloister", "id": "cd6a-07ef-5012-8b8e", "description": "When this fighter is recruited, pick 2 skills for them.", "hidden": false}]
       },
       {
         "name": "Demonic Rot-Herald",
@@ -1323,7 +1326,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "5c16-aa5f-3c41-c813",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 spell from {this} to be a signature spell upon recruiting this Fighter"}]
           },
           {
             "name": "Skills",
@@ -1477,7 +1481,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "1aa8-790c-5ce8-bfec",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "0a03-c8fc-1a31-707d", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],

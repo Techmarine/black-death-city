@@ -439,7 +439,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "16f0-5346-75ed-1ef8",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 2 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "8f43-b177-ed53-42c2", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -500,7 +501,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "16f0-5346-75ed-1ef8",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "5e7a-6443-98f1-9fec", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -558,7 +560,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "ae08-1be4-ef78-9045",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 2 spells from {this} to be signature spells upon recruiting this Fighter"}]
           },
           {
             "name": "Skills",
@@ -641,7 +644,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "ae08-1be4-ef78-9045",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 spell from {this} to be a signature spell upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "b4f2-1ec8-743f-6598", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -706,7 +710,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "2684-c7ea-01bc-7c40",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 spell from {this} to be a signature spell upon recruiting this Fighter"}]
           },
           {
             "name": "Skills",
@@ -800,7 +805,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "16f0-5346-75ed-1ef8",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "7da1-2c7f-2956-a3cf", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -885,7 +891,7 @@
           {
             "name": "Patch You Up [Action]",
             "id": "bec7-184c-0be5-63ef",
-            "description": "As an action, make a Willpower test for this fighter. If failed, the action\nends. If passed, pick a friendly fighter within 1\" of them. That fighter heals 1 life point.",
+            "description": "As an action, make a Willpower test for this fighter. If failed, the action ends. If passed, pick a friendly fighter within 1\" of them. That fighter heals 1 life point.",
             "hidden": false
           },
           {
@@ -1252,7 +1258,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "16f0-5346-75ed-1ef8",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "9136-c1bd-7e4c-955e", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],

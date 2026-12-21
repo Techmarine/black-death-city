@@ -468,7 +468,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "389a-204a-3041-15df",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 2 spells from {this} to be signature spells upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "5217-d191-0ea0-4a19", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -534,7 +535,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "bf15-1df7-b5a8-0fd9",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "29b4-f35a-f519-fea3", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -593,7 +595,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "bf15-1df7-b5a8-0fd9",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 2 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "2d8e-8345-b394-1a9b", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -656,7 +659,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "bf15-1df7-b5a8-0fd9",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "b6ed-7be4-c083-5b24", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -705,7 +709,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "d33b-0f69-d9b1-53c5",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 spell from {this} to be a signature spell upon recruiting this Fighter"}]
           },
           {
             "name": "Wargear",
@@ -816,7 +821,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "389a-204a-3041-15df",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 spell from {this} to be a signature spell upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "45ad-1e2f-c100-92ef", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -963,7 +969,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "bf15-1df7-b5a8-0fd9",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "b9f9-5770-1244-e46a", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],

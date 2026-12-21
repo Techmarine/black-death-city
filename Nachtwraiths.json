@@ -137,6 +137,36 @@
                           {"name": "Level", "$text": "1", "typeId": "02c7-ec87-4a97-e948"}
                         ]
                       }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Blood Moon",
+                        "id": "9987-8924-21d0-46a5",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "modifiers": [
+                          {
+                            "affects": "entries.forces.recursive.7a14-b9e5-8753-9d26.profiles.Fighter Scroll",
+                            "field": "6512-20c9-bd6f-ace9",
+                            "scope": "roster",
+                            "type": "increment",
+                            "value": 1,
+                            "repeats": [
+                              {
+                                "childId": "9987-8924-21d0-46a5",
+                                "childName": "Blood Moon",
+                                "field": "selections",
+                                "repeats": 1,
+                                "roundUp": false,
+                                "scope": "parent",
+                                "shared": true,
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
                     ]
                   }
                 ]
@@ -448,7 +478,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "eac2-2840-87f7-a4dc",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 2 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "7f17-aac2-92b6-dbda", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -521,7 +552,8 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "45b7-9326-1c37-3c19",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 2 spells from {this} to be signature spells upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "5a04-e862-e369-e404", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -602,7 +634,8 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "45b7-9326-1c37-3c19",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 spell from {this} to be a signature spell upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "9691-15a4-3985-88ac", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -1023,11 +1056,15 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "eac2-2840-87f7-a4dc",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "48f8-a2b7-f64b-3676", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
-        "infoLinks": [{"name": "Ethereal", "id": "a049-c1a9-1d68-ae37", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"}],
+        "infoLinks": [
+          {"name": "Ethereal", "id": "a049-c1a9-1d68-ae37", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"},
+          {"name": "Immortal Champion", "id": "79cb-bed9-32a5-0251", "hidden": false, "targetId": "0e3c-1c39-961d-2bba", "type": "rule"}
+        ],
         "profiles": [
           {
             "name": "Wraith Champion",
@@ -1045,8 +1082,7 @@
               {"name": "Life", "$text": "5", "typeId": "c149-c58e-1146-bf30"}
             ]
           }
-        ],
-        "rules": [{"name": "Immortal Champion", "id": "1c1d-5c2c-b673-fd18", "description": "When this fighter is recruited, pick 1 skill for them.", "hidden": false}]
+        ]
       },
       {
         "name": "Banshee",
@@ -1130,7 +1166,8 @@
         "id": "5eb0-b2ce-2892-3506",
         "description": "The closest visible enemy fighter within 9\" is the target. Roll a dice for this fighter and add its Willpower value to the result. The commanding player of the target does the same for their fighter. If the result for this fighter is equal or higher than the result for the target, the target suffers d3 damage.",
         "hidden": false
-      }
+      },
+      {"name": "Immortal Champion", "id": "0e3c-1c39-961d-2bba", "description": "When this fighter is recruited, pick 1 skill for them.", "hidden": false}
     ],
     "sharedSelectionEntries": [
       {
@@ -1203,7 +1240,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "eac2-2840-87f7-a4dc",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {
             "name": "Campaign Entries",
@@ -1215,6 +1253,10 @@
             "infoLinks": [{"name": "Ethereal", "id": "2711-95ed-6962-4478", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"}],
             "rules": [{"name": "Immortal Champion", "id": "82d7-901c-dada-a1fd", "description": "When this fighter is recruited, pick 1 skill for them.", "hidden": false}]
           }
+        ],
+        "infoLinks": [
+          {"name": "Ethereal", "id": "2fbd-4e3f-501f-f019", "hidden": false, "targetId": "da24-2963-c3d7-4a30", "type": "rule"},
+          {"name": "Immortal Champion", "id": "f734-a9e1-5111-42f0", "hidden": false, "targetId": "0e3c-1c39-961d-2bba", "type": "rule"}
         ],
         "profiles": [
           {
@@ -1284,7 +1326,8 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "986d-fd9d-8b1b-46ed",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 2 spells from {this} to be signature spells upon recruiting this Fighter"}]
           }
         ],
         "infoLinks": [
@@ -1395,7 +1438,8 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "986d-fd9d-8b1b-46ed",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 spell from {this} to be a signature spell upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "acc3-2de1-372b-4166", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],

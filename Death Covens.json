@@ -421,7 +421,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "f97c-4e5c-40f6-9a78",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 spell from {this} to be a signature spell upon recruiting this Fighter"}]
           },
           {
             "name": "Skills",
@@ -494,7 +495,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "40b0-45f3-5797-d09c",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 2 spells from {this} to be signature spells upon recruiting this Fighter"}]
           },
           {
             "name": "Skills",
@@ -568,7 +570,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "d24e-b6fe-9b74-971c",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {
             "name": "Lycanfell Beast",
@@ -646,7 +649,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "d24e-b6fe-9b74-971c",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 2 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "b32a-8f26-6e6b-8b8a", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -706,7 +710,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "f97c-4e5c-40f6-9a78",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 spell from {this} to be a signature spell upon recruiting this Fighter"}]
           },
           {
             "name": "Skills",
@@ -781,7 +786,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "d24e-b6fe-9b74-971c",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "fc20-0933-d58e-3267", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
@@ -964,7 +970,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "40b0-45f3-5797-d09c",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 spell from {this} to be a signature spell upon recruiting this Fighter"}]
           },
           {
             "name": "Skills",
@@ -1037,7 +1044,8 @@
             "import": true,
             "sortIndex": 2,
             "targetId": "d24e-b6fe-9b74-971c",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "16e0-c736-02c6-97d9", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],
