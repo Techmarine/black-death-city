@@ -431,7 +431,8 @@
             "import": true,
             "sortIndex": 3,
             "targetId": "d24e-b6fe-9b74-971c",
-            "type": "selectionEntryGroup"
+            "type": "selectionEntryGroup",
+            "modifiers": [{"field": "info", "type": "add", "value": "Pick 1 {this} upon recruiting this Fighter"}]
           },
           {"name": "Campaign Entries", "id": "cb84-1e30-b4f8-fda9", "hidden": false, "import": true, "targetId": "cf00-8410-fa92-bc1e", "type": "selectionEntryGroup"}
         ],

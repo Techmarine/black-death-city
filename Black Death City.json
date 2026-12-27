@@ -165,7 +165,19 @@
       {"name": "Aura Spell", "id": "7360-70b3-4075-6143", "hidden": false},
       {"name": "Human", "id": "ff34-5a7f-0dde-1f4b", "hidden": false},
       {"name": "Aristocrat", "id": "a86d-3138-99c0-5732", "hidden": false},
-      {"name": "Wizard", "id": "7a14-b9e5-8753-9d26", "hidden": false},
+      {
+        "name": "Wizard",
+        "id": "7a14-b9e5-8753-9d26",
+        "hidden": false,
+        "rules": [
+          {
+            "name": "Miscasts",
+            "id": "329d-c4aa-1a62-498e",
+            "description": "Spells have a chance of **miscasting**. If 1 dice was rolled for the casting roll, the spell miscasts on a roll of a natural 1.\nIf 2 or more dice were rolled, the spell miscasts if any of the dice share the same result (a \"double\").\nIf the spell miscasts, make a **miscast roll** on the table below:\n|2d6|Miscast Roll|\n|---|:--|\n|2|**Inferno of Sorcery**: The spell **fails** and the caster is immediately taken down. Before the caster is removed from the battlefield, centre the blast template on them. All other fighters within the area suffer d6 damage.|\n|3-5|**Arcane Explosion**: The spell **fails**. In addition, centre the blast template on the caster. All fighters within the area suffer d3 damage.|\n|6-7|**Drained Magic**: The spell **fails**. The caster cannot use arcane actions for the rest of the battle.|\n|8+|**Uncontrolled Burst of Power**: The caster suffers d3 damage. If they are not taken down, the spell is **critically cast**.|",
+            "hidden": false
+          }
+        ]
+      },
       {"name": "Priest", "id": "d285-085c-9b0e-8cfb", "hidden": false},
       {"name": "Ogre", "id": "3491-ebed-2a64-f450", "hidden": false},
       {"name": "Dog", "id": "e55f-24f6-9c36-7e48", "hidden": false},
@@ -820,6 +832,12 @@
         "name": "Sweep",
         "id": "80fc-4601-7fa2-f002",
         "description": "*(Critical hits also deal 1 damage to another enemy fighter within 2\" of the attacker)*\nIf a fighter suffers damage from a critical hit made with this weapon. The commanding player of the fighter making the attack can pick another enemy fighter within 2\" of their fighter. That enemy fighter suffers 1 damage.",
+        "hidden": false
+      },
+      {
+        "name": "Aftermath Sequence",
+        "id": "04f5-bfd7-9e53-5599",
+        "description": "1. Seize Holdings & Upgrade Stronghold\n    - The winner of the battle rolls on the Holdings table and picks one of the options:\n        - Seize the Prize\n        - Seize Enemy Holding\n        - Stand Ground\n    - Update Battles Fought Tally and upgrade Stronghold\n\n\n2. Determine Injuries\n\n\n3. Earn Experience and Advances\n    - Earn Experience:\n          - +d6 for Surviving\n          - +d6 Lessons Learned\n          - +5 Taking an Enemy Down\n          - +x Scenario Bonus Experience\n    - Roll Advancement for each new Rank\n\n\n4. Explore the City\n    - Assemble a scouting party (not taken down Fighters):\n          - 1 Leader or Champion\n          - 1-3 Henchmen\n          - 0-1 Beast\n    - Roll Exploration\n\n\n5. Collect Income\n    - Collect Income\n    - Ransack Holdings\n    - Claim Treasures\n\n\n6. Downtime\n    - Recuperate Injuries\n    - Recruit Fighters\n    - Retire Fighters\n    - Buy/Sell/Change Wargear and Items\n    - Leech fighters\n    - Other Activities\n\n\n7. Update Warband Roster",
         "hidden": false
       }
     ],
@@ -1651,6 +1669,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Warband Info", "id": "f2e9-ba9b-4e85-7199", "hidden": false, "primary": true, "targetId": "f530-d041-55c2-c05b"}],
+        "infoLinks": [{"name": "Aftermath Sequence", "id": "d3c0-b975-b9ec-6e4e", "hidden": false, "targetId": "04f5-bfd7-9e53-5599", "type": "rule"}],
         "modifierGroups": [
           {
             "type": "and",
@@ -6741,7 +6760,7 @@
               {"name": "Range", "$text": "28", "typeId": "f227-9a6c-ccc3-cd45"},
               {"name": "Attacks", "$text": "1", "typeId": "c6c8-c109-b266-f754"},
               {"name": "Rend", "$text": "-1", "typeId": "bcf7-cf90-2cae-088f"},
-              {"name": "Damage", "$text": "1", "typeId": "8490-6720-799a-d1e9"},
+              {"name": "Damage", "$text": "d3", "typeId": "8490-6720-799a-d1e9"},
               {"name": "Critical Damage", "$text": "d6", "typeId": "1cab-b575-f89b-7741"},
               {"name": "Weapon Traits", "$text": "Heavy, Two-handed", "typeId": "a727-f7da-c245-5268"}
             ]
