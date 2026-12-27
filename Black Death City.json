@@ -1601,6 +1601,7 @@
             "value": 1,
             "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 7}]
           },
+          {"field": "info", "type": "add", "value": "add d6 {this} upon recruiting this Fighter"},
           {
             "field": "annotation",
             "position": 1,
@@ -1613,28 +1614,120 @@
             "position": 1,
             "type": "increment",
             "value": 1,
-            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 20}],
-            "repeats": [
-              {
-                "childId": "0bed-4f34-c3d1-d2dd",
-                "childName": "Experience",
-                "field": "selections",
-                "repeats": 1,
-                "roundUp": false,
-                "scope": "parent",
-                "shared": true,
-                "value": 10
-              }
-            ]
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 20}]
           },
           {
             "field": "annotation",
             "position": 1,
-            "type": "decrement",
+            "type": "increment",
             "value": 1,
-            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 20}]
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 30}]
           },
-          {"field": "info", "type": "add", "value": "add d6 {this} upon recruiting this Fighter"}
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 40}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 50}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 60}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 80}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 100}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 120}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 140}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 160}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 180}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 200}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 240}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 280}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 320}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 400}]
+          },
+          {
+            "field": "annotation",
+            "position": 1,
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 100}]
+          }
         ]
       },
       {
