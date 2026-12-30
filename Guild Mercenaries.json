@@ -1448,6 +1448,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "e4a0-f2ca-e223-cc01", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Rallying Cry",
@@ -1463,6 +1464,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "c14a-a882-1984-8e2f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Point Blank Shot",
@@ -1478,6 +1480,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "f98d-569d-3ad6-44df", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Crackshot",
@@ -1493,6 +1496,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "29f2-e9c3-7efe-1502", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Feint",
@@ -1508,6 +1512,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "89e2-d8b2-0108-6b6b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Explorer’s Instincts",
@@ -1523,6 +1528,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "2e91-b4ed-cc1e-2543", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Right On Time",
@@ -2229,6 +2235,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "1b7e-4c8c-355f-a5ec", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [{"name": "Blackpowder Specialist", "id": "8384-2fc1-ce85-4c7d", "description": "You can re-roll misfire rolls made for this fighter.", "hidden": false}]
           },
           {
@@ -2237,6 +2244,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "8518-026d-9c6e-d594", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "modifiers": [
               {
                 "affects": "profiles.Fighter Scroll",
@@ -2273,6 +2281,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "4053-ce96-f794-a81b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "modifiers": [{"affects": "entries.profiles.Ranged Weapon", "field": "f227-9a6c-ccc3-cd45", "position": "", "scope": "root-entry", "type": "increment", "value": 3}],
             "rules": [
               {
@@ -2289,6 +2298,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "dd0a-4800-cecb-56cc", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "modifiers": [
               {"affects": "entries.profiles.Melee Weapon", "field": "f457-d95e-2518-ddad", "position": "", "scope": "root-entry", "type": "increment", "value": 1},
               {"affects": "entries.profiles.Melee Weapon", "field": "0b2a-1a62-9dad-e51f", "join": "+", "position": 2, "scope": "root-entry", "type": "append", "value": 1}
@@ -2308,6 +2318,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "f918-2002-4414-4981", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Blessed by the Saints",
@@ -2323,6 +2334,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "cd11-3441-09a2-b6d4", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Stand Ground",

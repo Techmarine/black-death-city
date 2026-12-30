@@ -1398,6 +1398,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "f51f-b430-5394-9489", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Purveyor of Poisons",
@@ -1413,6 +1414,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "1476-a098-367d-b4fe", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Dirty Fighter",
@@ -1428,6 +1430,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "4879-a339-0a0b-a05a", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Attack! Attack!",
@@ -1443,6 +1446,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "3177-f547-47f9-2a5a", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Too Cunning to Die",
@@ -1458,6 +1462,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "f691-0dc1-bf5a-0b72", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Master of Dark Science",
@@ -1473,6 +1478,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "0b07-2293-5e8b-f80c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "From Unseen Quarter",
@@ -1496,6 +1502,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "95bb-90e9-6db9-93db", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [{"name": "Impetuous", "id": "5819-5c19-83b9-044b", "description": "You can re-roll **charge rolls** made for this fighter.", "hidden": false}]
           },
           {
@@ -1504,6 +1511,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "dee9-4f18-0ddc-c4fc", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Wall Scrambler",
@@ -1519,6 +1527,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "cf83-bf46-be11-69fb", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Ambush",
@@ -1534,6 +1543,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "0185-7603-b73a-e1e9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Escape Artist",
@@ -1549,6 +1559,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "bf33-6819-3f63-6f71", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Back Stabber",
@@ -1564,6 +1575,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "71b8-993d-0063-905e", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Shadow Lurker",

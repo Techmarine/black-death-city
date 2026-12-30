@@ -28,14 +28,6 @@
               {"childId": "b736-8a1d-7bd8-8f1b", "childName": "Warband Info", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}
             ]
           }
-        ],
-        "rules": [
-          {
-            "name": "Two-handed Melee Weapons",
-            "id": "3108-2e5e-393f-23b7",
-            "description": "A fighter can be equipped with a *held item* and a *two-handed* melee weapon (eg. a Spear and Shield), however, subtract 1 from the Attacks value of the fighter's *two-handed* melee weapons.",
-            "hidden": false
-          }
         ]
       },
       {
@@ -154,6 +146,14 @@
                 ]
               }
             ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Two-Handed Weapons and Held Items",
+            "id": "3108-2e5e-393f-23b7",
+            "description": "A fighter cannot be equipped with a *held item* and a *two-handed* weapon, unless the weapon is a *polearm*, (eg. a Spear and Shield).",
+            "hidden": false
           }
         ]
       },
@@ -939,6 +939,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "constraints": [{"id": "ea42-356b-cc52-d4c4", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "rules": [
           {
             "name": "Dual-weapon Wielder",
@@ -954,6 +955,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "constraints": [{"id": "9082-262a-0154-cd8f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "infoLinks": [{"name": "Duellist", "id": "8ae6-d5f8-36cf-c097", "hidden": false, "targetId": "573f-5b00-2489-dbcd", "type": "rule"}]
       },
       {
@@ -962,6 +964,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "constraints": [{"id": "0270-55e2-cea1-b227", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "rules": [
           {
             "name": "Fast Learner",
@@ -977,6 +980,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "constraints": [{"id": "719b-c143-9fa8-4a90", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "rules": [
           {
             "name": "Great Weapon Master",
@@ -992,6 +996,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "constraints": [{"id": "e7ab-d947-21b1-6b95", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "rules": [
           {
             "name": "Shooting Drills",
@@ -1007,6 +1012,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "constraints": [{"id": "c1bd-3b3d-c119-8f8c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "rules": [
           {
             "name": "Steady Aim",
@@ -1022,6 +1028,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "constraints": [{"id": "b6df-5d80-88f3-604e", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "rules": [
           {
             "name": "Tough Bastard",
@@ -1037,6 +1044,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "constraints": [{"id": "b059-2bc1-b613-de9d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "rules": [
           {
             "name": "Unshakeable",
@@ -1195,7 +1203,7 @@
               {"name": "Rend", "$text": "", "typeId": "f48c-351f-2957-da29"},
               {"name": "Damage", "$text": "1", "typeId": "f457-d95e-2518-ddad"},
               {"name": "Critical Damage", "$text": "d3", "typeId": "0b2a-1a62-9dad-e51f"},
-              {"name": "Weapon Traits", "$text": "Brace, Two-handed", "typeId": "2397-722e-6b58-da62"}
+              {"name": "Weapon Traits", "$text": "Brace, Polearm, Two-handed", "typeId": "2397-722e-6b58-da62"}
             ]
           }
         ]
@@ -1720,13 +1728,6 @@
             "type": "increment",
             "value": 1,
             "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 400}]
-          },
-          {
-            "field": "annotation",
-            "position": 1,
-            "type": "increment",
-            "value": 1,
-            "conditions": [{"childId": "0bed-4f34-c3d1-d2dd", "childName": "Experience", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 100}]
           }
         ]
       },
@@ -2817,7 +2818,6 @@
         "constraints": [{"id": "8efa-018a-a7ab-3927", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "modifiers": [
           {"field": "category", "scope": "parent", "type": "add", "value": "69a7-1a88-d493-5847"},
-          {"field": "category", "scope": "parent", "type": "remove", "value": "f44d-d057-3822-ad30"},
           {"field": "category", "scope": "parent", "type": "unset-primary", "value": "f44d-d057-3822-ad30"},
           {"field": "category", "scope": "parent", "type": "set-primary", "value": "69a7-1a88-d493-5847"},
           {
@@ -3674,7 +3674,7 @@
             ],
             "selectionEntries": [
               {
-                "name": "Poison",
+                "name": "2:The Accursed",
                 "id": "af09-4a98-c77e-eb35",
                 "hidden": false,
                 "import": true,
@@ -3699,40 +3699,22 @@
                       }
                     ]
                   }
-                ]
+                ],
+                "rules": [{"name": "The Accursed", "id": "5d1a-8a2b-0146-85a1", "description": "It has the *Poison* weapon trait.", "hidden": false}]
               },
               {
-                "name": "Rend",
+                "name": "3:The Unholy",
                 "id": "cb4e-2e4a-0bc8-6cba",
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
                 "modifiers": [
                   {"affects": "profiles.Melee Weapon", "field": "f48c-351f-2957-da29", "join": ", ", "scope": "parent", "type": "decrement", "value": 1},
+                  {"affects": "profiles.Melee Weapon", "field": "name", "scope": "parent", "type": "set", "value": "The Unholy"},
                   {
-                    "affects": "profiles.Melee Weapon",
-                    "field": "name",
-                    "scope": "parent",
+                    "field": "hidden",
                     "type": "set",
-                    "value": "The Unholy",
-                    "conditions": [
-                      {
-                        "childId": "dc67-e196-dec6-5e42",
-                        "childName": "Guild Mercenaries",
-                        "field": "selections",
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "affects": "profiles.Melee Weapon",
-                    "field": "name",
-                    "scope": "parent",
-                    "type": "set",
-                    "value": "The Argent",
+                    "value": true,
                     "conditions": [
                       {
                         "childId": "dc67-e196-dec6-5e42",
@@ -3746,10 +3728,10 @@
                     ]
                   }
                 ],
-                "rules": [{"name": "Rend", "id": "cd3d-be66-8185-d0d1", "description": "Increase the Rend value by 1.", "hidden": false}]
+                "rules": [{"name": "The Unholy", "id": "cd3d-be66-8185-d0d1", "description": "Increase the Rend value by 1.", "hidden": false}]
               },
               {
-                "name": "Frenzied",
+                "name": "4:The Frenzied",
                 "id": "8de4-7a06-46c5-6499",
                 "hidden": false,
                 "import": true,
@@ -3773,10 +3755,10 @@
                     ]
                   }
                 ],
-                "rules": [{"name": "Frenzied", "id": "77c3-68f8-3c06-2bd6", "description": "Add 3 to charge rolls for fighters equipped with this weapon.", "hidden": false}]
+                "rules": [{"name": "The Frenzied", "id": "77c3-68f8-3c06-2bd6", "description": "Add 3 to charge rolls for fighters equipped with this weapon.", "hidden": false}]
               },
               {
-                "name": "Shrouded",
+                "name": "5:The Shrouded",
                 "id": "be80-8c31-080c-afb1",
                 "hidden": false,
                 "import": true,
@@ -3802,7 +3784,7 @@
                 ],
                 "rules": [
                   {
-                    "name": "Shrouded",
+                    "name": "The Shrouded",
                     "id": "5399-f33a-5a76-1125",
                     "description": "Subtract 1 from melee attack rolls that target a fighter equipped with this weapon.",
                     "hidden": false
@@ -3810,7 +3792,7 @@
                 ]
               },
               {
-                "name": "Plaguewrought",
+                "name": "6:The Plaguewrought",
                 "id": "d122-e7f6-d9d9-3247",
                 "hidden": false,
                 "import": true,
@@ -3836,7 +3818,7 @@
                 ],
                 "rules": [
                   {
-                    "name": "Plaguewrought",
+                    "name": "The Plaguewrought",
                     "id": "9366-ab46-1825-bcb0",
                     "description": "When making injury rolls for a fighter taken down with this weapon, they gain 1 level of Black Rot in addition to the injury roll.",
                     "hidden": false
@@ -3844,7 +3826,7 @@
                 ]
               },
               {
-                "name": "Wrap",
+                "name": "1:The Spectral",
                 "id": "1f9c-b119-5f4c-a060",
                 "hidden": false,
                 "import": true,
@@ -3869,10 +3851,11 @@
                       }
                     ]
                   }
-                ]
+                ],
+                "rules": [{"name": "The Spectral", "id": "7768-5788-8753-7893", "description": "It has the *Wrap* weapon trait. ", "hidden": false}]
               },
               {
-                "name": "Guard",
+                "name": "1:The Hallowed",
                 "id": "8245-22af-f558-fc14",
                 "hidden": false,
                 "import": true,
@@ -3897,10 +3880,11 @@
                   },
                   {"affects": "profiles.Melee Weapon", "field": "name", "scope": "parent", "type": "set", "value": "The Hallowed"},
                   {"affects": "profiles.Melee Weapon", "field": "2397-722e-6b58-da62", "join": ", ", "scope": "parent", "type": "append", "value": "Guard"}
-                ]
+                ],
+                "rules": [{"name": "The Hallowed", "id": "e57f-28eb-6104-2c8b", "description": "It has the *Guard* weapon trait.", "hidden": false}]
               },
               {
-                "name": "Attacks",
+                "name": "2:The Quicksilver",
                 "id": "5e3c-af64-6f56-3d1e",
                 "hidden": false,
                 "import": true,
@@ -3925,10 +3909,10 @@
                     ]
                   }
                 ],
-                "rules": [{"name": "Attacks", "id": "6cfa-8ec1-20fb-1cc9", "description": "Increase the Attacks value to 4.", "hidden": false}]
+                "rules": [{"name": "The Quicksilver", "id": "6cfa-8ec1-20fb-1cc9", "description": "Increase the Attacks value to 4.", "hidden": false}]
               },
               {
-                "name": "Critical Damage",
+                "name": "4:The Righteous",
                 "id": "ac83-d483-0c86-fee0",
                 "hidden": false,
                 "import": true,
@@ -3953,10 +3937,10 @@
                     ]
                   }
                 ],
-                "rules": [{"name": "Critical Damage", "id": "287d-18ce-ef3b-a2c8", "description": "Increase the Critical Damage value by 1.", "hidden": false}]
+                "rules": [{"name": "The Righteous", "id": "287d-18ce-ef3b-a2c8", "description": "Increase the Critical Damage value by 1.", "hidden": false}]
               },
               {
-                "name": "Pious",
+                "name": "5:The Pious",
                 "id": "24df-9abe-589f-cbf5",
                 "hidden": false,
                 "import": true,
@@ -3980,10 +3964,10 @@
                   },
                   {"affects": "profiles.Melee Weapon", "field": "name", "scope": "parent", "type": "set", "value": "The Pious"}
                 ],
-                "rules": [{"name": "Pious", "id": "2697-6b3c-dc98-3a8a", "description": "A fighter cannot be poisoned while they are equipped with this weapon.", "hidden": false}]
+                "rules": [{"name": "The Pious", "id": "2697-6b3c-dc98-3a8a", "description": "A fighter cannot be poisoned while they are equipped with this weapon.", "hidden": false}]
               },
               {
-                "name": "Saint-blessed",
+                "name": "6:The Saint-blessed",
                 "id": "7a08-b716-3f6a-87e1",
                 "hidden": false,
                 "import": true,
@@ -4009,40 +3993,26 @@
                 ],
                 "rules": [
                   {
-                    "name": "Saint-blessed",
+                    "name": "The Saint-blessed",
                     "id": "03e4-800c-b91f-ae53",
                     "description": "Each time a fighter equipped with this weapon activates, they can heal 1 life.",
                     "hidden": false
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "name": "2nd Property",
-            "id": "7fc4-c413-ec58-4ec1",
-            "hidden": false,
-            "constraints": [
-              {"id": "27fc-c5a7-61ae-61c5-min", "field": "selections", "scope": "self", "shared": true, "type": "min", "value": 1},
-              {"id": "27fc-c5a7-61ae-61c5-max", "field": "selections", "scope": "self", "shared": true, "type": "max", "value": 1}
-            ],
-            "selectionEntries": [
+              },
               {
-                "name": "Bludgeon",
-                "id": "5c4d-b8eb-1b62-53af",
+                "name": "3:The Argent",
+                "id": "4dc4-5574-4e00-a043",
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "infoLinks": [{"name": "Bludgeon", "id": "2a69-94e2-b234-8052", "hidden": false, "targetId": "e735-0c28-3ed6-3845", "type": "rule"}],
                 "modifiers": [
-                  {"affects": "profiles.Melee Weapon", "field": "2397-722e-6b58-da62", "join": ", ", "scope": "parent", "type": "append", "value": "Bludgeon"},
+                  {"affects": "profiles.Melee Weapon", "field": "f48c-351f-2957-da29", "join": ", ", "scope": "parent", "type": "decrement", "value": 1},
+                  {"affects": "profiles.Melee Weapon", "field": "name", "scope": "parent", "type": "set", "value": "The Argent"},
                   {
-                    "affects": "profiles.Melee Weapon",
-                    "field": "name",
-                    "join": " ",
-                    "scope": "parent",
-                    "type": "append",
-                    "value": "Mace",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
                     "conditions": [
                       {
                         "childId": "dc67-e196-dec6-5e42",
@@ -4054,46 +4024,67 @@
                         "value": 1
                       }
                     ]
-                  },
+                  }
+                ],
+                "rules": [{"name": "The Argent", "id": "230e-1f4c-4b17-794b", "description": "Increase the Rend value by 1.", "hidden": false}]
+              }
+            ]
+          },
+          {
+            "name": "2nd Property",
+            "id": "7fc4-c413-ec58-4ec1",
+            "hidden": false,
+            "constraints": [
+              {"id": "27fc-c5a7-61ae-61c5-min", "field": "selections", "scope": "self", "shared": true, "type": "min", "value": 1},
+              {"id": "27fc-c5a7-61ae-61c5-max", "field": "selections", "scope": "self", "shared": true, "type": "max", "value": 1}
+            ],
+            "modifiers": [{"field": "info", "type": "add", "value": "Greatblade option is located in Two-handed weapons section."}],
+            "selectionEntries": [
+              {
+                "name": "2:Smiter",
+                "id": "5c4d-b8eb-1b62-53af",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "infoLinks": [{"name": "Bludgeon", "id": "2a69-94e2-b234-8052", "hidden": false, "targetId": "e735-0c28-3ed6-3845", "type": "rule"}],
+                "modifiers": [
+                  {"affects": "profiles.Melee Weapon", "field": "2397-722e-6b58-da62", "join": ", ", "scope": "parent", "type": "append", "value": "Bludgeon"},
                   {
                     "field": "hidden",
                     "type": "set",
                     "value": true,
-                    "conditions": [
+                    "conditionGroups": [
                       {
-                        "childId": "e786-2ecc-b278-e346",
-                        "childName": "Relic Two-handed Melee Weapons",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "e786-2ecc-b278-e346",
+                            "childName": "Relic Two-handed Melee Weapons",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "dc67-e196-dec6-5e42",
+                            "childName": "Guild Mercenaries",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          }
+                        ]
                       }
                     ]
                   },
-                  {
-                    "affects": "profiles.Melee Weapon",
-                    "field": "name",
-                    "join": " ",
-                    "scope": "parent",
-                    "type": "append",
-                    "value": "Smiter",
-                    "conditions": [
-                      {
-                        "childId": "dc67-e196-dec6-5e42",
-                        "childName": "Guild Mercenaries",
-                        "field": "selections",
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
+                  {"affects": "profiles.Melee Weapon", "field": "name", "join": " ", "scope": "parent", "type": "append", "value": "Smiter"}
+                ],
+                "rules": [{"name": "Smiter", "id": "153c-9432-062d-dfcd", "description": "It has the Bludgeon weapon trait.", "hidden": false}]
               },
               {
-                "name": "Attacks",
+                "name": "2:Reaper",
                 "id": "176f-d7a1-cae8-680d",
                 "hidden": false,
                 "import": true,
@@ -4105,23 +4096,37 @@
                     "field": "hidden",
                     "type": "set",
                     "value": true,
-                    "conditions": [
+                    "conditionGroups": [
                       {
-                        "childId": "e786-2ecc-b278-e346",
-                        "childName": "Relic Two-handed Melee Weapons",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "e786-2ecc-b278-e346",
+                            "childName": "Relic Two-handed Melee Weapons",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "dc67-e196-dec6-5e42",
+                            "childName": "Guild Mercenaries",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
                       }
                     ]
                   }
                 ],
-                "rules": [{"name": "Attacks", "id": "6750-2213-de56-7530", "description": "Increase the Attacks value to 4.", "hidden": false}]
+                "rules": [{"name": "Reaper", "id": "6750-2213-de56-7530", "description": "Increase the Attacks value to 4.", "hidden": false}]
               },
               {
-                "name": "Two-handed and Unwieldy",
+                "name": "3:Greatblade",
                 "id": "da48-ca42-e53f-c6a5",
                 "hidden": false,
                 "import": true,
@@ -4157,7 +4162,7 @@
                 ],
                 "rules": [
                   {
-                    "name": "Two-handed and Unwieldy",
+                    "name": "Greatblade",
                     "id": "59f5-0a30-2cc8-030b",
                     "description": "- It has the Two-handed and Unwieldy weapon traits.\n- Increase the Damage and Critical Damage values by 1.",
                     "hidden": false
@@ -4165,7 +4170,7 @@
                 ]
               },
               {
-                "name": "Critical Damage",
+                "name": "4:Blasphemy",
                 "id": "4268-b4a3-9630-4f24",
                 "hidden": false,
                 "import": true,
@@ -4204,10 +4209,10 @@
                     ]
                   }
                 ],
-                "rules": [{"name": "Critical Damage", "id": "1dde-2732-2a2c-a307", "description": "Increase the Critical Damage value by 1.", "hidden": false}]
+                "rules": [{"name": "Blasphemy", "id": "1dde-2732-2a2c-a307", "description": "Increase the Critical Damage value by 1.", "hidden": false}]
               },
               {
-                "name": "Witchslayer",
+                "name": "5:Witchslayer",
                 "id": "8565-e00c-da2b-f13d",
                 "hidden": false,
                 "import": true,
@@ -4255,7 +4260,7 @@
                 ]
               },
               {
-                "name": "Soul-drinker",
+                "name": "6:Soul-drinker",
                 "id": "224c-64a9-6aea-f0e7",
                 "hidden": false,
                 "import": true,
@@ -4303,7 +4308,7 @@
                 ]
               },
               {
-                "name": "Brace",
+                "name": "1:Defender",
                 "id": "3c0a-1f5a-30e4-dc65",
                 "hidden": false,
                 "import": true,
@@ -4342,10 +4347,11 @@
                   },
                   {"affects": "profiles.Melee Weapon", "field": "2397-722e-6b58-da62", "join": ", ", "scope": "parent", "type": "append", "value": "Brace"},
                   {"affects": "profiles.Melee Weapon", "field": "name", "join": " ", "scope": "parent", "type": "append", "value": "Defender"}
-                ]
+                ],
+                "rules": [{"name": "Defender", "id": "9d78-fd4c-bc5f-033e", "description": "It has the Brace weapon trait.", "hidden": false}]
               },
               {
-                "name": "Exorcism",
+                "name": "4:Exorcism",
                 "id": "0a7f-59b6-4f8f-8d95",
                 "hidden": false,
                 "import": true,
@@ -4393,7 +4399,7 @@
                 ]
               },
               {
-                "name": "Demonsbane",
+                "name": "5:Demonsbane",
                 "id": "2b82-959e-2b25-e5fb",
                 "hidden": false,
                 "import": true,
@@ -4441,7 +4447,7 @@
                 ]
               },
               {
-                "name": "Martyr",
+                "name": "6:Martyr",
                 "id": "27bd-87dc-0c52-fb62",
                 "hidden": false,
                 "import": true,
@@ -4487,6 +4493,49 @@
                     "hidden": false
                   }
                 ]
+              },
+              {
+                "name": "1:Mace",
+                "id": "44a7-5bff-0fed-db24",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "infoLinks": [{"name": "Bludgeon", "id": "aa8f-08b7-5b68-134f", "hidden": false, "targetId": "e735-0c28-3ed6-3845", "type": "rule"}],
+                "modifiers": [
+                  {"affects": "profiles.Melee Weapon", "field": "2397-722e-6b58-da62", "join": ", ", "scope": "parent", "type": "append", "value": "Bludgeon"},
+                  {"affects": "profiles.Melee Weapon", "field": "name", "join": " ", "scope": "parent", "type": "append", "value": "Mace"},
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "e786-2ecc-b278-e346",
+                            "childName": "Relic Two-handed Melee Weapons",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "dc67-e196-dec6-5e42",
+                            "childName": "Guild Mercenaries",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "rules": [{"name": "Mace", "id": "5058-070c-9296-d47e", "description": "It has the Bludgeon weapon trait.", "hidden": false}]
               }
             ]
           }
@@ -4583,6 +4632,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "a12a-d5e6-03de-1756", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "3451-dede-fd14-bdfb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Witchfire",
@@ -4610,6 +4660,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Cantrip Spell", "id": "1431-4130-989b-cf71", "hidden": false, "primary": false, "targetId": "dc87-ec46-e9ec-57d9"}],
+        "constraints": [{"id": "cdac-e61d-be87-468c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Twilight Translocation",
@@ -4637,6 +4688,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "1fce-897a-1362-70c9", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "265f-6f43-7155-7e52", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Sanguine Spear",
@@ -4664,6 +4716,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Cantrip Spell", "id": "a5a2-de19-8f90-d0af", "hidden": false, "primary": false, "targetId": "dc87-ec46-e9ec-57d9"}],
+        "constraints": [{"id": "df7a-5e0d-1119-5baf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Recall",
@@ -4691,6 +4744,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Summon Spell", "id": "768a-4f06-6bde-7f7f", "hidden": false, "primary": false, "targetId": "200f-0093-e878-2e53"}],
+        "constraints": [{"id": "9be5-3320-edb9-3b80", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Raise Zombie",
@@ -4718,6 +4772,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Summon Spell", "id": "e2e3-f68f-c79c-bd3a", "hidden": false, "primary": false, "targetId": "200f-0093-e878-2e53"}],
+        "constraints": [{"id": "b514-faf7-cac7-90d8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Raise Skeleton",
@@ -4745,6 +4800,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "9983-a8f6-077b-6b04", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "3266-0687-2621-1e0d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Ethereal Armour",
@@ -4772,6 +4828,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "d149-6828-ba47-c4b1", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "1378-0645-efd5-1038", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Draw Blood",
@@ -4799,6 +4856,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "404e-0c40-117a-b89f", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "1a71-8eb6-cde3-d86c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Death Blast",
@@ -4826,6 +4884,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "e4a4-0682-ac1f-3846", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "3b98-2783-4d09-a81b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Cursed Blades",
@@ -4853,6 +4912,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Hex Spell", "id": "4c88-d07b-d2fd-35ee", "hidden": false, "primary": false, "targetId": "c357-e647-ba26-1723"}],
+        "constraints": [{"id": "bcc7-22f3-a6a0-839a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Bat Scream",
@@ -4880,6 +4940,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "53b0-836c-c230-3da9", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "4d06-15fa-22f3-1c4a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Balefire",
@@ -4907,6 +4968,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "f9ff-059e-f46a-bc25", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "d137-cbcf-740e-5ef9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Arcane Missile",
@@ -4934,6 +4996,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "ab70-bfe3-32c0-9e9d", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "5c63-369c-999f-f058", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Bless Thy Blade",
@@ -4961,6 +5024,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Aura Spell", "id": "50b3-03c6-ec88-75e7", "hidden": false, "primary": false, "targetId": "7360-70b3-4075-6143"}],
+        "constraints": [{"id": "4064-ec4b-ac7c-0b38", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Consecrated Ground",
@@ -4992,6 +5056,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Cantrip Spell", "id": "261e-16e8-77bc-8515", "hidden": false, "primary": false, "targetId": "dc87-ec46-e9ec-57d9"}],
+        "constraints": [{"id": "8c20-d33d-9137-5c83", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Eldritch Barrier",
@@ -5019,6 +5084,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "9e25-cbe1-1e9d-95ab", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "3d21-3032-3597-4010", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Flaming Weapon",
@@ -5046,6 +5112,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Aura Spell", "id": "98f9-55d5-6e73-9341", "hidden": false, "primary": false, "targetId": "7360-70b3-4075-6143"}],
+        "constraints": [{"id": "4f9e-5e59-3cdb-1195", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Godspeed",
@@ -5073,6 +5140,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Healing Spell", "id": "d83b-843b-a8df-7c87", "hidden": false, "primary": false, "targetId": "3fec-3970-09cb-4412"}],
+        "constraints": [{"id": "95cf-b641-624c-dbc1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Healing Essence",
@@ -5100,6 +5168,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Aura Spell", "id": "f1b7-e536-8c70-41f2", "hidden": false, "primary": false, "targetId": "7360-70b3-4075-6143"}],
+        "constraints": [{"id": "67fb-955e-213b-ab64", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Holy Strength",
@@ -5127,6 +5196,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Hex Spell", "id": "e282-a147-8272-b760", "hidden": false, "primary": false, "targetId": "c357-e647-ba26-1723"}],
+        "constraints": [{"id": "597a-e93e-b701-7574", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Silence",
@@ -5154,6 +5224,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "449c-5c82-9795-cede", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "d57a-1385-0b00-2586", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Torrent of Fire",
@@ -5181,6 +5252,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "f178-1890-a8c1-2b62", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "ff06-3c2b-3417-01d0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Umbral Vortex",
@@ -5208,6 +5280,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "d5f5-fb14-22bf-095c", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "2db2-9471-a596-8d85", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Will of the Saint",
@@ -5235,6 +5308,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "b995-255e-a334-68b6", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "374d-b22e-af67-0025", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Bouncing Blast",
@@ -5262,6 +5336,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "ce8a-156d-290d-fcca", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "b527-1902-7271-eccf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Chain Lightning",
@@ -5293,6 +5368,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Healing Spell", "id": "0806-9f7a-ec4f-2395", "hidden": false, "primary": false, "targetId": "3fec-3970-09cb-4412"}],
+        "constraints": [{"id": "3870-6bd0-b948-739d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Dark Vitality",
@@ -5316,6 +5392,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Hex Spell", "id": "d403-fa32-40cf-331f", "hidden": false, "primary": false, "targetId": "c357-e647-ba26-1723"}],
+        "constraints": [{"id": "eae7-1b88-4ea0-b1d9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Doom",
@@ -5343,6 +5420,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "146a-c462-4838-e7c5", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "a670-18a8-00ec-9dfe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Fetid Blades",
@@ -5370,6 +5448,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Aura Spell", "id": "9f32-6515-6ab7-5663", "hidden": false, "primary": false, "targetId": "7360-70b3-4075-6143"}],
+        "constraints": [{"id": "7888-cfbe-8c03-c768", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Gathering Shadows",
@@ -5397,6 +5476,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "84b5-936d-45c5-384a", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "76e2-d6ae-9116-978d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Plague Bomb",
@@ -5424,6 +5504,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Aura Spell", "id": "cc33-9264-8beb-1ae1", "hidden": false, "primary": false, "targetId": "7360-70b3-4075-6143"}],
+        "constraints": [{"id": "ce9a-050e-b5b7-3f6a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Rabid Fervour",
@@ -5451,6 +5532,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Hex Spell", "id": "ec4b-7707-3683-6548", "hidden": false, "primary": false, "targetId": "c357-e647-ba26-1723"}],
+        "constraints": [{"id": "8e3b-92a9-c282-3b07", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Rotten Armour",
@@ -5478,6 +5560,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Cantrip Spell", "id": "1f79-65cb-8293-5386", "hidden": false, "primary": false, "targetId": "dc87-ec46-e9ec-57d9"}],
+        "constraints": [{"id": "e0b2-48c3-c340-6c7b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Shadow Leap",
@@ -5505,6 +5588,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "16d3-b174-6b2a-1c32", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "6452-ba4c-7bae-88a6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Spray of Vomit",
@@ -5532,6 +5616,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Cantrip Spell", "id": "e3d6-45b4-9451-1a56", "hidden": false, "primary": false, "targetId": "dc87-ec46-e9ec-57d9"}],
+        "constraints": [{"id": "ab5b-6451-8d7f-5c34", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Tunnel from Below",
@@ -5559,6 +5644,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "6939-e95c-61f4-cb53", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "1864-c8a1-ef79-8f40", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Black Bile",
@@ -5590,6 +5676,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Hex Spell", "id": "4271-b4f3-4216-8543", "hidden": false, "primary": false, "targetId": "c357-e647-ba26-1723"}],
+        "constraints": [{"id": "4838-2147-b8ff-6853", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Black Mire",
@@ -5617,6 +5704,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "0ee4-f89d-c856-8a5e", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "fa5f-5fa0-d0fa-9989", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Demonic Strength",
@@ -5644,6 +5732,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "a6ea-c3f9-069d-b740", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "0cc6-a43b-76ae-9844", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Erupting Sores",
@@ -5671,6 +5760,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Cantrip Spell", "id": "7ddb-1c31-9487-181d", "hidden": false, "primary": false, "targetId": "dc87-ec46-e9ec-57d9"}],
+        "constraints": [{"id": "f3d9-e7ee-fb31-070a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Plague Pit",
@@ -5698,6 +5788,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Hex Spell", "id": "35c2-f260-d1da-77b4", "hidden": false, "primary": false, "targetId": "c357-e647-ba26-1723"}],
+        "constraints": [{"id": "3b28-b50a-29db-e35b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Plague Wind",
@@ -5725,6 +5816,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "7398-4a54-5664-454e", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "6235-8ea8-715d-49ce", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Protective Shroud",
@@ -5752,6 +5844,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "c795-9374-43db-7e70", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "e2dd-6a64-a27f-f569", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Putrid Blessing",
@@ -5779,6 +5872,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Healing Spell", "id": "cdcc-4b6d-1a42-df26", "hidden": false, "primary": false, "targetId": "3fec-3970-09cb-4412"}],
+        "constraints": [{"id": "eb14-dd84-c34b-98a5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Rain of Filth",
@@ -5806,6 +5900,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Hex Spell", "id": "f02f-5278-6f79-2856", "hidden": false, "primary": false, "targetId": "c357-e647-ba26-1723"}],
+        "constraints": [{"id": "9262-2c23-b669-5204", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Rotten Insides",
@@ -5833,6 +5928,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Summon Spell", "id": "27b9-0227-701c-946f", "hidden": false, "primary": false, "targetId": "200f-0093-e878-2e53"}],
+        "constraints": [{"id": "7e0b-96ff-287d-4848", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Summon Rotling",
@@ -5860,6 +5956,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "d797-2989-15e3-4064", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "f87e-e187-8525-4aa7", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Swollen Form",
@@ -7876,8 +7973,8 @@
               {"name": "Range", "$text": "18", "typeId": "f227-9a6c-ccc3-cd45"},
               {"name": "Attacks", "$text": "1", "typeId": "c6c8-c109-b266-f754"},
               {"name": "Rend", "$text": "-1", "typeId": "bcf7-cf90-2cae-088f"},
-              {"name": "Damage", "$text": "1", "typeId": "8490-6720-799a-d1e9"},
-              {"name": "Critical Damage", "$text": "d6", "typeId": "1cab-b575-f89b-7741"},
+              {"name": "Damage", "$text": "2", "typeId": "8490-6720-799a-d1e9"},
+              {"name": "Critical Damage", "$text": "d6+1", "typeId": "1cab-b575-f89b-7741"},
               {"name": "Weapon Traits", "$text": "Misfire, Reload, Two-handed", "typeId": "a727-f7da-c245-5268"}
             ]
           }
@@ -8880,6 +8977,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Cantrip Spell", "id": "f2c6-8e05-96f6-9b27", "hidden": false, "primary": false, "targetId": "dc87-ec46-e9ec-57d9"}],
+        "constraints": [{"id": "e223-a3db-1ac0-12e3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Spectral Summons",
@@ -8907,6 +9005,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "c060-9fce-3570-9dd4", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "4e72-9b7e-baac-c926", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Phantom Blade",
@@ -8934,6 +9033,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Enchant Spell", "id": "5061-8a1a-7a23-167d", "hidden": false, "primary": false, "targetId": "85b8-21da-3137-c295"}],
+        "constraints": [{"id": "3292-9cbb-705b-f33a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Will o' Wisps",
@@ -8961,6 +9061,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Aura Spell", "id": "e884-6d69-9959-71af", "hidden": false, "primary": false, "targetId": "7360-70b3-4075-6143"}],
+        "constraints": [{"id": "658d-edf0-0524-8c43", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Fell Wind",
@@ -8988,6 +9089,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "6b79-4cf7-990b-f029", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "ef96-1788-4a45-8f74", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Transference of Essence",
@@ -9015,6 +9117,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "56d3-60de-d3de-4932", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "4683-6e80-830d-741e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Infernal Flames",
@@ -9042,6 +9145,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Healing Spell", "id": "7261-06b2-54bf-0505", "hidden": false, "primary": false, "targetId": "3fec-3970-09cb-4412"}],
+        "constraints": [{"id": "62c1-c1c2-8ca9-8ef0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Pale Light Blessing",
@@ -9069,6 +9173,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Hex Spell", "id": "ab74-dca4-cc78-077f", "hidden": false, "primary": false, "targetId": "c357-e647-ba26-1723"}],
+        "constraints": [{"id": "a931-39f1-81cd-8299", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Chill To The Bone",
@@ -9096,6 +9201,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Attack Spell", "id": "d131-652a-2555-2d29", "hidden": false, "primary": false, "targetId": "2c8a-6af4-b3f9-2c4f"}],
+        "constraints": [{"id": "b444-2157-c6ea-33eb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Piercing Shard",
@@ -9123,6 +9229,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Aura Spell", "id": "21d6-5d44-8bb2-8c1d", "hidden": false, "primary": false, "targetId": "7360-70b3-4075-6143"}],
+        "constraints": [{"id": "6bd5-0038-28cf-387d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Phantasmal Mist",
@@ -9150,6 +9257,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Hex Spell", "id": "94f8-f7a1-0561-179e", "hidden": false, "primary": false, "targetId": "c357-e647-ba26-1723"}],
+        "constraints": [{"id": "3371-4675-5f9f-b624", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Petrify",
@@ -9177,6 +9285,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Aura Spell", "id": "957f-16a3-3d26-11dc", "hidden": false, "primary": false, "targetId": "7360-70b3-4075-6143"}],
+        "constraints": [{"id": "54cc-ab83-6110-9475", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "profiles": [
           {
             "name": "Eldritch Moonlight",
@@ -9627,11 +9736,6 @@
             "type": "upgrade",
             "constraints": [{"id": "a66b-3d95-ae89-9e24", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "modifiers": [
-              {"field": "category", "scope": "root-entry", "type": "remove", "value": "69a7-1a88-d493-5847"},
-              {"field": "category", "scope": "root-entry", "type": "remove", "value": "f44d-d057-3822-ad30"},
-              {"field": "category", "scope": "root-entry", "type": "remove", "value": "2594-e088-657e-98c8"},
-              {"field": "category", "scope": "root-entry", "type": "remove", "value": "eea3-65a8-e483-ad71"},
-              {"field": "category", "scope": "root-entry", "type": "remove", "value": "054d-3052-d990-09f1"},
               {"field": "category", "scope": "root-entry", "type": "add", "value": "2a0a-98b7-ff29-d924"},
               {"field": "category", "scope": "root-entry", "type": "unset-primary", "value": "69a7-1a88-d493-5847"},
               {"field": "category", "scope": "root-entry", "type": "unset-primary", "value": "f44d-d057-3822-ad30"},
@@ -9639,7 +9743,8 @@
               {"field": "category", "scope": "root-entry", "type": "unset-primary", "value": "eea3-65a8-e483-ad71"},
               {"field": "category", "scope": "root-entry", "type": "unset-primary", "value": "054d-3052-d990-09f1"},
               {"field": "category", "scope": "root-entry", "type": "set-primary", "value": "2a0a-98b7-ff29-d924"}
-            ]
+            ],
+            "selectionEntries": [{"name": "Battles Tally", "id": "5d28-2825-450c-7440", "hidden": false, "import": true, "type": "upgrade"}]
           }
         ]
       },
@@ -10000,7 +10105,6 @@
         "name": "Lore of Necromancy",
         "id": "40b0-45f3-5797-d09c",
         "hidden": false,
-        "constraints": [{"id": "cc57-a86b-fd08-1901", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
           {
             "name": "Witchfire",
@@ -10068,7 +10172,6 @@
         "name": "Lore of Blood",
         "id": "f97c-4e5c-40f6-9a78",
         "hidden": false,
-        "constraints": [{"id": "42da-276d-a861-1f50", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
           {
             "name": "Draw Blood",
@@ -10222,7 +10325,6 @@
         "name": "Lore of the Saints",
         "id": "2684-c7ea-01bc-7c40",
         "hidden": false,
-        "constraints": [{"id": "dcd5-a247-09e3-ea22", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
           {
             "name": "Healing Essence",
@@ -10290,7 +10392,6 @@
         "name": "Lore of Sanctioned Magic",
         "id": "ae08-1be4-ef78-9045",
         "hidden": false,
-        "constraints": [{"id": "757f-94c8-b722-8ba0", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
           {
             "name": "Arcane Missile",
@@ -10358,7 +10459,6 @@
         "name": "Lore of the Under-Tunnels",
         "id": "d33b-0f69-d9b1-53c5",
         "hidden": false,
-        "constraints": [{"id": "1c94-a18f-f12d-f403", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
           {
             "name": "Shadow Leap",
@@ -10426,7 +10526,6 @@
         "name": "Lore of Poxes",
         "id": "389a-204a-3041-15df",
         "hidden": false,
-        "constraints": [{"id": "2859-f2cb-fb41-d0cf", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
           {
             "name": "Spray of Vomit",
@@ -10494,7 +10593,6 @@
         "name": "Lore of Blessed Maggots",
         "id": "1cf7-9f95-bb81-94c4",
         "hidden": false,
-        "constraints": [{"id": "6a45-5af8-4947-4792", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
           {
             "name": "Swollen Form",
@@ -10562,7 +10660,6 @@
         "name": "Demonic Lore of Rot",
         "id": "5c16-aa5f-3c41-c813",
         "hidden": false,
-        "constraints": [{"id": "0f4d-6e95-02bc-4e69", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
           {
             "name": "Summon Rotling",
@@ -11031,7 +11128,6 @@
         "name": "Lore of the Dark Moon",
         "id": "45b7-9326-1c37-3c19",
         "hidden": false,
-        "constraints": [{"id": "21d7-288a-6892-46ae", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
           {
             "name": "Spectral Summons",
@@ -11099,7 +11195,6 @@
         "name": "Lore of the Pale Moon",
         "id": "986d-fd9d-8b1b-46ed",
         "hidden": false,
-        "constraints": [{"id": "6425-e0f4-1ec9-d9e3", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
           {
             "name": "Pale Light Blessing",

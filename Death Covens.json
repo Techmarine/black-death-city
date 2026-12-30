@@ -115,11 +115,7 @@
                     "typeId": "d530-27f7-854e-3a88",
                     "typeName": "Origin",
                     "characteristics": [
-                      {
-                        "name": "Leader",
-                        "$text": "**Leader**: You must recruit a **Barrow Lord** to lead your warband at the start of the campaign.",
-                        "typeId": "7d47-e888-6003-11c3"
-                      },
+                      {"name": "Leader", "$text": "You must recruit a **Barrow Lord** to lead your warband at the start of the campaign.", "typeId": "7d47-e888-6003-11c3"},
                       {"name": "Stronghold", "$text": "You begin the campaign with the **Ancient Barrows** stronghold.", "typeId": "c519-23f5-a727-b90e"},
                       {"name": "Special Rules", "$text": "", "typeId": "d243-483c-36ae-4248"}
                     ]
@@ -2292,6 +2288,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "181d-975d-3e6a-15ac", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Cloud of Bats",
@@ -2307,6 +2304,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "82e4-3e64-e3a2-274c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Mesmeric Gaze",
@@ -2322,6 +2320,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "9923-5a41-ab8f-2afa", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "modifiers": [
               {
                 "affects": "self.entries.profiles.Melee Weapon",
@@ -2341,6 +2340,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "1d34-43a2-2c38-1681", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Supernatural Healing",
@@ -2356,6 +2356,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "e998-f1c1-e275-8d37", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Leech Blood",
@@ -2371,6 +2372,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "ea5b-47f2-319c-c880", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Relentless Attacker",
@@ -2394,6 +2396,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "642c-0ca2-f06a-3ccd", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Death March",
@@ -2409,6 +2412,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "529f-1760-6caf-41c4", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Rise Again",
@@ -2424,6 +2428,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "da54-31f0-7fe5-2ddd", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "modifiers": [{"affects": "entries.profiles.Melee Weapon", "field": "0b2a-1a62-9dad-e51f", "join": "+", "position": 2, "scope": "root-entry", "type": "append", "value": 1}],
             "rules": [{"name": "Chill Touch", "id": "0e5b-1b2c-7031-7ac0", "description": "Add 1 to the Critical Damage value of this fighter’s melee weapons.", "hidden": false}]
           },
@@ -2433,6 +2438,10 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [
+              {"id": "6a72-dcc2-9eac-e14e", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1},
+              {"id": "f635-5a11-ee74-aa07", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}
+            ],
             "rules": [
               {
                 "name": "Dread Aura",
@@ -2448,6 +2457,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "cf16-ff23-0696-23de", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Drag Down Into the Earth",
@@ -2463,6 +2473,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "f87d-82ee-41d7-e13b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "modifiers": [
               {
                 "field": "hidden",

@@ -2175,6 +2175,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "f5e0-dcfa-8efa-d52d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Phantom Strike",
@@ -2190,6 +2191,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "2fec-5099-573b-8583", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Shepherd the Lost",
@@ -2205,6 +2207,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "f1f1-8020-7b5f-c9c5", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Feed on Pain",
@@ -2220,6 +2223,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "4079-e8eb-5b9d-a492", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Ghastly Visage",
@@ -2235,6 +2239,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "1e92-8f1c-b042-9da3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "modifiers": [{"affects": "profiles.Fighter Scroll", "field": "f4c3-01af-1566-67e5", "scope": "root-entry", "type": "set", "value": "4"}],
             "rules": [{"name": "Impervious to Steel", "id": "2aea-60cd-a494-f63d", "description": "This fighter has an Armour value of 4+.", "hidden": false}]
           },
@@ -2244,6 +2249,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "5a1b-a089-c51c-45eb", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Lead the Procession",
@@ -2267,6 +2273,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "314e-b35c-4cd3-595b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Lingering Essence",
@@ -2282,6 +2289,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "b479-d2b2-018a-9dc3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Rise from Below",
@@ -2297,6 +2305,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "e232-d75a-dfe2-247c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "modifiers": [
               {"affects": "self.entries.1eec-6d4b-b267-2887.profiles.Melee Weapon", "field": "5b07-00a6-1754-048e", "scope": "root-entry", "type": "increment", "value": 1},
               {"affects": "self.entries.6f39-0474-ee95-8962.profiles.Melee Weapon", "field": "5b07-00a6-1754-048e", "scope": "root-entry", "type": "increment", "value": 1}
@@ -2316,6 +2325,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "40a1-3141-5b28-33f7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Fade from Existence",
@@ -2331,6 +2341,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "6e67-1ba8-c9b9-e7c5", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "modifiers": [
               {
                 "field": "hidden",
@@ -2354,6 +2365,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "98ff-b83e-b023-604c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Incorporeal",

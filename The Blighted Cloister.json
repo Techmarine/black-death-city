@@ -1520,6 +1520,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "2bca-3809-d428-b65c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Shepherd the Afflicted",
@@ -1535,6 +1536,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "bb7c-81f0-fb08-7de2", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Demonic Conduit",
@@ -1550,6 +1552,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "2031-1888-83ad-9f73", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Rite of Contagion",
@@ -1565,6 +1568,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "2df2-0669-aa7b-04ec", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Last Rites",
@@ -1580,6 +1584,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "a7b5-b7b2-8f27-68d7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Unholy Sermon",
@@ -1595,6 +1600,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "a116-cf0f-4813-f9ef", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "The Black Benediction",
@@ -1618,6 +1624,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "5eee-999d-3691-73bf", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Infested with Maggots",
@@ -1633,6 +1640,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "b1db-9247-eb4a-7ddf", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Black Blood",
@@ -1648,6 +1656,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "224e-341a-8094-d3b3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Toxic Miasma",
@@ -1663,6 +1672,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "e067-c423-07c3-bfc6", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [{"name": "Shroud of Flies", "id": "db46-db59-ce02-104a", "description": "Subtract 1 from attack rolls that target this fighter.", "hidden": false}]
           },
           {
@@ -1671,6 +1681,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "9a4e-b943-2a00-14ea", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Vessel of Black Rot",
@@ -1686,6 +1697,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
+            "constraints": [{"id": "958e-81b2-415a-a0f1", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "rules": [
               {
                 "name": "Vector of Entropy",
