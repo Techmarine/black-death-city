@@ -207,7 +207,8 @@
       {"name": "Missing Next Battle", "id": "2a0a-98b7-ff29-d924", "hidden": false},
       {"name": "Random Move", "id": "df52-d6a4-831e-ea7c", "hidden": true},
       {"name": "Witch Hunter", "id": "370a-c285-e09a-c5c0", "hidden": false},
-      {"name": "Wraith", "id": "789f-c50d-0f39-81bf", "hidden": false}
+      {"name": "Wraith", "id": "789f-c50d-0f39-81bf", "hidden": false},
+      {"name": "Assume Command", "id": "cb0a-aa26-4048-36dc", "hidden": true}
     ],
     "costTypes": [
       {"name": "Silver", "id": "3892-0a24-b2ab-55d1", "defaultCostLimit": -1},
@@ -2820,11 +2821,21 @@
           {"field": "category", "scope": "parent", "type": "add", "value": "69a7-1a88-d493-5847"},
           {"field": "category", "scope": "parent", "type": "unset-primary", "value": "f44d-d057-3822-ad30"},
           {"field": "category", "scope": "parent", "type": "set-primary", "value": "69a7-1a88-d493-5847"},
+          {"field": "category", "scope": "parent", "type": "remove", "value": "f44d-d057-3822-ad30"},
+          {"field": "category", "scope": "parent", "type": "add", "value": "cb0a-aa26-4048-36dc"},
           {
             "field": "hidden",
             "type": "set",
             "value": true,
-            "conditions": [{"childId": "f44d-d057-3822-ad30", "childName": "Champion", "field": "selections", "scope": "parent", "shared": true, "type": "notInstanceOf", "value": 1}]
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {"childId": "f44d-d057-3822-ad30", "childName": "Champion", "field": "selections", "scope": "parent", "shared": true, "type": "notInstanceOf", "value": 1},
+                  {"childId": "cb0a-aa26-4048-36dc", "childName": "Assume Command", "field": "selections", "scope": "parent", "shared": true, "type": "notInstanceOf", "value": 1}
+                ]
+              }
+            ]
           }
         ],
         "rules": [
